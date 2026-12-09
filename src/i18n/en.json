@@ -336,5 +336,8 @@
   "part.paperDrum": "Paper drum",
   "ws.gl": "3D preview",
   "ws.glClose": "Close 3D",
-  "ws.glEmpty": "Place a part on the board first."
+  "ws.glEmpty": "Place a part on the board first.",
+  "mp.ak.date": "full moon ≈",
+  "mp.ak.bc": "BC",
+  "mp.ak.epoch": "Epoch: Freeth 2014 (FM1 = 12 May 205 BC, Julian calendar). The model is synchronised to the total lunar eclipse of 16 February 208 BC; it predicts the partial solar eclipse of 17 July 207 BC by itself."
 }
