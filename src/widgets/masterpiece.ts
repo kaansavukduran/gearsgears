@@ -1,5 +1,6 @@
 // Başyapıt figürleri: Pascaline, Fark Makinesi, integratör, güneyi gösteren araba, Antikythera.
 import { t } from "../i18n";
+import { whenNearAndIdle } from "../three/defer";
 import { paletteOf, type Palette } from "../workshop/render";
 import {
   pascalAdd, digitsValue, toDigits, ninesComplement, type CarryStep,
@@ -52,9 +53,11 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
   const pub: Pub = (s) => { state = s; dirty = true; gl?.wake(); };
   const inner = mountInner(ui, kind, onSolved, pub);
   const label = title ?? TITLE_KEY[kind];
+  let cancel = () => {};
   if (typeof IntersectionObserver !== "undefined") {
     glHost.innerHTML = `<p class="gg-note">${t("p3d.loading")}</p>`;
-    Promise.all([import("../three/mount3d"), import("../three/masters3d")]).then(([pl, ms]) => {
+    // Oynatıcı yalnız ekrana yaklaşınca ve tarayıcı boştayken yüklenir.
+    cancel = whenNearAndIdle(glHost, () => Promise.all([import("../three/mount3d"), import("../three/masters3d")]).then(([pl, ms]) => {
       if (dead) return;
       if (!pl.webglOk()) { glHost.remove(); return; }
       const model = ms.buildMaster3D(kind, label);
@@ -65,9 +68,9 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
         readout: () => state.read ?? "",
         dispose: () => model.dispose(),
       }, { fig: t("iso.vgl"), title: label });
-    }).catch((err) => { console.error(err); glHost.remove(); });
+    }).catch((err) => { console.error(err); glHost.remove(); }), "0px");
   } else glHost.remove();
-  return { destroy() { dead = true; inner.destroy(); gl?.destroy(); } };
+  return { destroy() { dead = true; cancel(); inner.destroy(); gl?.destroy(); } };
 }
 
 function mountInner(host: HTMLElement, kind: Masterpiece, onSolved: (() => void) | undefined, pub: Pub): Handle {

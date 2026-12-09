@@ -12,6 +12,7 @@ import { presetFor } from "./engine/presets";
 import { mountWorkshop, decodeMachine } from "./workshop/editor";
 import { mountSimple } from "./widgets/simple";
 import { mountMasterpiece, MASTERPIECE } from "./widgets/masterpiece";
+import { whenNearAndIdle } from "./three/defer";
 import { mountIsoMachine } from "./figures/mount-iso";
 import { stillOf } from "./figures/still";
 import { isDone, markDone } from "./workshop/progress";
@@ -177,11 +178,12 @@ function mountStationFigure(id: string) {
       if (view === "gl") {
         host.innerHTML = `<p class="gg-note p3d-wait">${tx("p3d.loading")}</p>`;
         // Three.js yalnız 3B görünüm açılınca yüklenir: ilk sayfa hafif kalır.
-        import("./three/mount3d").then((mod) => {
+        const cancel = whenNearAndIdle(host, () => import("./three/mount3d").then((mod) => {
           if (my !== token) return;
           if (!mod.webglOk()) { show("3d"); host.insertAdjacentHTML("afterbegin", `<p class="gg-note">${tx("p3d.nogl")}</p>`); return; }
           current = mod.mountMachine3D(host, fig.machine, opts);
-        }).catch((err) => { console.error(err); if (my === token) show("3d"); });
+        }).catch((err) => { console.error(err); if (my === token) show("3d"); }));
+        current = { destroy: cancel };
         return;
       }
       current = view === "3d" ? mountIsoMachine(host, fig.machine, opts) : mountWorkshop(host, { machine: fig.machine, readOnly: true });
