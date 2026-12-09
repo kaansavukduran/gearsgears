@@ -35,7 +35,7 @@ export function gearOutline(c: Plane, teeth: number, angle: number): Plane[] {
   return out;
 }
 
-function sawOutline(c: Plane, teeth: number, angle: number, R: number, depth: number, rise = 0.85): Plane[] {
+export function sawOutline(c: Plane, teeth: number, angle: number, R: number, depth: number, rise = 0.85): Plane[] {
   const out: Plane[] = [];
   for (let k = 0; k < teeth; k++) {
     const a = angle + (k * TAU) / teeth;
@@ -46,7 +46,7 @@ function sawOutline(c: Plane, teeth: number, angle: number, R: number, depth: nu
 }
 
 /** Kalınlığı olan düz çubuk (üstten iki yarım daire + iki kenar). */
-function barRing(a: Plane, b: Plane, w: number, steps = 8): Plane[] {
+export function barRing(a: Plane, b: Plane, w: number, steps = 8): Plane[] {
   const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
   const out: Plane[] = [];
   for (let i = 0; i <= steps; i++) out.push(polar(b, w / 2, ang - Math.PI / 2 + (Math.PI * i) / steps));
@@ -55,7 +55,7 @@ function barRing(a: Plane, b: Plane, w: number, steps = 8): Plane[] {
 }
 
 /** Malta haçı tekerleği: dış daire, 4 yarık ve kilit girintileri. */
-function genevaOutline(c: Plane, angle: number): Plane[] {
+export function genevaOutline(c: Plane, angle: number): Plane[] {
   const R = GENEVA_C * Math.cos(Math.PI / GENEVA_SLOTS);
   const slotIn = GENEVA_C - GENEVA_PIN - 2.5;
   const hw = 2.6;
@@ -93,7 +93,7 @@ function genevaOutline(c: Plane, angle: number): Plane[] {
   return out;
 }
 
-function tangents(ax: number, ay: number, ra: number, bx: number, by: number, rb: number, crossed: boolean) {
+export function tangents(ax: number, ay: number, ra: number, bx: number, by: number, rb: number, crossed: boolean) {
   const dx = bx - ax, dy = by - ay;
   const d = Math.hypot(dx, dy);
   const base = Math.atan2(dy, dx);

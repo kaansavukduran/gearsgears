@@ -60,8 +60,8 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   const vals: Record<string, number> = Object.fromEntries(params.map((p) => [p.key, p.value]));
   let solved = false;
   host.classList.add("sm");
-  host.innerHTML = `<div class="gg-view" role="group" aria-label="${t("iso.view")}"><button type="button" class="gg-btn" data-view="3d" aria-pressed="true">${t("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${t("iso.vSide")}</button></div>
-    <div class="sm-iso"></div><p class="sm-live" data-live></p><div class="ws-canvas" hidden><canvas role="img" aria-label="${t(`sm.k.${opts.kind}` as Key)}"></canvas></div>
+  host.innerHTML = `<div class="gg-view" role="group" aria-label="${t("iso.view")}"><button type="button" class="gg-btn" data-view="gl" aria-pressed="true">${t("iso.vgl")}</button><button type="button" class="gg-btn" data-view="3d" aria-pressed="false">${t("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${t("iso.vSide")}</button></div>
+    <div class="sm-gl"></div><div class="sm-iso" hidden></div><p class="sm-live" data-live></p><div class="ws-canvas" hidden><canvas role="img" aria-label="${t(`sm.k.${opts.kind}` as Key)}"></canvas></div>
     <div class="sm-controls">${params
       .map((p) => `<label class="ws-field">${t(p.label)} <input type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}" data-k="${p.key}"> <output data-o="${p.key}">${p.value} ${p.unit}</output></label>`)
       .join("")}
@@ -131,7 +131,30 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
     for (let x = 24; x < W - 20; x += 10) line(x, y, x - 6, y + 6, P.faint, 1);
   };
 
-  let view: "3d" | "2d" = "3d";
+  let view: "gl" | "3d" | "2d" = "gl";
+  const glHost = host.querySelector<HTMLElement>(".sm-gl")!;
+  let gl: { destroy(): void; wake(): void } | null = null;
+  let glLoading = false;
+  let glDirty = true;
+  // 3B (WebGL) görünüm: Three.js yalnız açılınca yüklenir.
+  const openGl = () => {
+    if (gl || glLoading) { gl?.wake(); return; }
+    glLoading = true;
+    glHost.innerHTML = `<p class="gg-note">${t("p3d.loading")}</p>`;
+    Promise.all([import("../three/mount3d"), import("../three/simple3d")]).then(([pl, sm]) => {
+      glLoading = false;
+      if (view !== "gl") { glHost.innerHTML = ""; return; }
+      if (!pl.webglOk()) { setView("3d"); return; }
+      const model = sm.buildSimple3D(opts.kind, LOAD_N);
+      gl = pl.mountScene(glHost, {
+        root: model.root, center: model.center, size: model.size, pickables: model.pickables,
+        timed: false, explodable: false,
+        step() { if (!glDirty) return false; glDirty = false; model.update(vals, { phase, angle, strokeT }); return true; },
+        readout: () => liveText() ?? "",
+        dispose: () => model.dispose(),
+      }, { fig: t("iso.vgl"), title: t(`sm.k.${opts.kind}` as Key) });
+    }).catch((err) => { console.error(err); glLoading = false; setView("3d"); });
+  };
   let iso: IsoSimple | null = null;
   const isoHost = host.querySelector<HTMLElement>(".sm-iso")!;
   const live = host.querySelector<HTMLElement>("[data-live]")!;
@@ -155,16 +178,20 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
     isoHost.querySelector("[data-moving]")!.innerHTML = iso.frame(vals, { phase, angle, strokeT });
     live.textContent = liveText();
   };
-  host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((b) => b.addEventListener("click", () => {
-    view = b.dataset.view as "3d" | "2d";
-    host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  const setView = (next: "gl" | "3d" | "2d") => {
+    view = next;
+    host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.view === next)));
+    glHost.hidden = view !== "gl";
+    if (view !== "gl" && gl) { gl.destroy(); gl = null; glHost.innerHTML = ""; }
     isoHost.hidden = view !== "3d";
     live.hidden = view !== "3d";
     (canvas.parentElement as HTMLElement).hidden = view !== "2d";
     if (view === "2d") resize(); else draw();
-  }));
+  };
+  host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view as "gl" | "3d" | "2d")));
 
   const draw = () => {
+    if (view === "gl") { glDirty = true; openGl(); return; }
     if (view === "3d") { drawIso(); return; }
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = P.card;
@@ -415,6 +442,7 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   return {
     destroy() {
       cancelAnimationFrame(raf);
+      gl?.destroy();
       rs.disconnect();
       themeObs.disconnect();
     },
