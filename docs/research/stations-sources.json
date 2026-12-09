@@ -1,0 +1,1094 @@
+[
+ {
+  "id": 1,
+  "name_en": "Lever",
+  "date": "Prehistoric use; law proven by Archimedes c. 3rd c. BC (On the Equilibrium of Planes, Book I, Props. 6-7)",
+  "place": "Syracuse (Archimedes)",
+  "people": "Prehistoric peoples; Archimedes",
+  "key_facts": [
+   "Law: magnitudes balance at distances reciprocally proportional to their weights (Book I, Props. 6-7)",
+   "'Give me a place to stand' quote is reported later by Pappus (Synagoge VIII), not Archimedes' own text",
+   "Prop. 7 proof considered incomplete (commensurable case only); some propositions' authenticity questioned (Berggren)"
+  ],
+  "status": "CONFIRMED",
+  "note": "Quote is anecdotal (via Pappus); prehistoric use has no specific date.",
+  "sources": [
+   {
+    "title": "Archimedes on statics",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_on_statics/",
+    "type": "secondary"
+   },
+   {
+    "title": "Archimedes' Law of the Lever",
+    "org": "NYU Courant (C. Rorres)",
+    "year": null,
+    "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Lever",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/lever",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name_en": "Wedge & inclined plane",
+  "date": "Prehistoric (stone wedges/axes); inclined plane analysed by Simon Stevin 1586",
+  "place": "Worldwide",
+  "people": "Prehistoric peoples; theory: Hero (wedge among five machines), Stevin (inclined plane)",
+  "key_facts": [
+   "Britannica: wedge used in prehistoric times to split logs and rocks; an axe is a wedge",
+   "Hero's five simple machines: lever, windlass, pulley, wedge, screw (no inclined plane)",
+   "Stevin derived mechanical advantage of the inclined plane in 1586"
+  ],
+  "status": "CONFIRMED",
+  "note": "No specific date possible; 'ramps for pyramids' is general, not tied to a specific source here.",
+  "sources": [
+   {
+    "title": "Simple machine",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/simple-machine",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Inclined plane",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Inclined_plane",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name_en": "Bow drill",
+  "date": "c. 7000-5500 BC (Mehrgarh drilled molars, 7,500-9,000 years old); bow inferred",
+  "place": "Mehrgarh, Balochistan, Pakistan",
+  "people": "Neolithic Indus-region farmers",
+  "key_facts": [
+   "Coppa et al. 2006 Nature: 11 drilled molar crowns from Mehrgarh, 7,500-9,000 years old",
+   "Flint drill heads likely from bead-making; use of a bow is an inference/experimental reconstruction"
+  ],
+  "status": "DISPUTED",
+  "note": "Bow drill as 'earliest evidence' is inferred; drilling technique (possibly bow) not directly preserved. Fire-making bow drills may be older but undocumented here.",
+  "sources": [
+   {
+    "title": "Early Neolithic tradition of dentistry (news/report)",
+    "org": "Nature",
+    "year": 2006,
+    "url": "https://www.nature.com/articles/440755a",
+    "type": "paper"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name_en": "Wheel and axle",
+  "date": "Mid-4th millennium BC; Ljubljana Marshes wheel c. 3200-3100 BC (5,100-5,350 yrs old); Bronocice pot 3500-3350 BC; Uruk pictographs c. 3300-3100 BC",
+  "place": "Mesopotamia, N. Caucasus, Central Europe (origin unresolved); wheel found Ljubljana Marshes, Slovenia",
+  "people": "Unknown",
+  "key_facts": [
+   "Ljubljana Marshes wheel: found 2002, ~20 km S of Ljubljana, ash wood with oak axle, radiocarbon 5,100-5,350 years old; held at City Museum of Ljubljana",
+   "Bronocice pot (Poland): earliest well-dated image of a wheeled vehicle, 3500-3350 BC",
+   "Origin of the wheeled vehicle unresolved between Mesopotamia and Central Europe"
+  ],
+  "status": "DISPUTED",
+  "note": "'~3500 BC Mesopotamia' as point of invention is traditional but disputed; earliest Mesopotamian evidence (Uruk pictographs) may be later than European evidence. Ljubljana wheel ~3150 BC is within range.",
+  "sources": [
+   {
+    "title": "Ljubljana Marshes Wheel",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "World's oldest wheel found in Slovenia",
+    "org": "Government of Slovenia (slovenia.si)",
+    "year": 2020,
+    "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+    "type": "secondary"
+   },
+   {
+    "title": "Bronocice pot",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Bronocice_pot",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name_en": "Potter's wheel",
+  "date": "Slow wheel/tournette c. 4500 BC Near East; fast wheel by Uruk period c. 3400 BC; stone wheel from Ur c. 3100 BC",
+  "place": "Mesopotamia / southern Levant",
+  "people": "Unknown",
+  "key_facts": [
+   "Tournettes in use c. 4500 BC in Near East",
+   "Fast wheel in use by Uruk phase c. 3400 BC",
+   "Cucuteni-Trypillia (Ukraine) claim of mid-5th millennium BC"
+  ],
+  "status": "CORRECTED",
+  "note": "'~3500 BC' fits the fast wheel; slow wheel is ~1,000 years earlier. Origin contested.",
+  "sources": [
+   {
+    "title": "Potter's wheel",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Potter's wheel",
+    "org": "Buckinghamshire Heritage Portal",
+    "year": null,
+    "url": "https://heritageportal.buckinghamshire.gov.uk/theme/tbc463",
+    "type": "secondary"
+   },
+   {
+    "title": "Mesopotamian Inventions",
+    "org": "World History Encyclopedia",
+    "year": null,
+    "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name_en": "Shaduf",
+  "date": "Earliest depiction: Akkadian-period cylinder seal c. 2200 BC (some say Sargon era, 24th-23rd c. BC); Egypt after 2000 BC (New Kingdom tomb of Ipuy, Thebes, c. 1250 BC)",
+  "place": "Mesopotamia; later Egypt",
+  "people": "Akkadian-period Mesopotamians",
+  "key_facts": [
+   "Akkadian seal depiction c. 2200 BC",
+   "Tomb of Ipuy (Apuy), Thebes, c. 1250 BC painting (Met facsimile)"
+  ],
+  "status": "CORRECTED",
+  "note": "Seal date is c. 2200 BC rather than ~2000 BC. Specific seal museum record not verified.",
+  "sources": [
+   {
+    "title": "Shadoof",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Shadoof",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Lever (mentions shaduf)",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/lever",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name_en": "Pulley",
+  "date": "Assyrian relief, Nimrud, reign of Ashurnasirpal II (883-859 BC), 9th c. BC; compound pulleys: Archimedes 3rd c. BC (Plutarch)",
+  "place": "Nimrud (Assyria); Syracuse",
+  "people": "Assyrians; Archimedes",
+  "key_facts": [
+   "British Museum panel from NW Palace Nimrud shows pulley with two ropes inside besieged fortress",
+   "Plutarch, Life of Marcellus 14: Archimedes drew a loaded three-masted royal merchant ship with compound pulleys"
+  ],
+  "status": "CONFIRMED",
+  "note": "Ship anecdote is from Plutarch (~300 years later), semi-legendary; ship name 'Syracusia' not confirmed in Plutarch passage.",
+  "sources": [
+   {
+    "title": "Wall panel (Nimrud siege relief)",
+    "org": "British Museum",
+    "year": null,
+    "url": "https://www.britishmuseum.org/collection/object/W_1849-0502-6",
+    "type": "museum"
+   },
+   {
+    "title": "Plutarch, Life of Marcellus 14-15",
+    "org": "NYU Courant Archimedes pages",
+    "year": null,
+    "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
+    "type": "primary"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name_en": "Windlass / capstan",
+  "date": "Ancient Greek period (listed by Hero of Alexandria, 1st c. AD, among five simple machines); attribution to Archimedes uncertain",
+  "place": "Greek world",
+  "people": "Unknown (sometimes attributed to Archimedes)",
+  "key_facts": [
+   "Hero's Mechanica lists lever, windlass, pulley, wedge, screw",
+   "Greeks/Romans apparently used handspikes, not cranks, on windlasses (Landels)"
+  ],
+  "status": "UNKNOWN",
+  "note": "No reliable origin date found; Archimedes attribution unsupported.",
+  "sources": [
+   {
+    "title": "Windlass",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Windlass",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Simple machine",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/simple-machine",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name_en": "Archimedes screw",
+  "date": "3rd c. BC (traditional, Archimedes); possible earlier Assyrian water screw under Sennacherib (704-681 BC) at Nineveh",
+  "place": "Syracuse/Alexandria; possibly Nineveh",
+  "people": "Archimedes (traditional); Sennacherib's engineers (Dalley hypothesis)",
+  "key_facts": [
+   "Dalley & Oleson 2003, Technology and Culture 'Sennacherib, Archimedes, and the Water Screw'",
+   "2024 engineering analysis: Sennacherib device would differ from Archimedes' screw"
+  ],
+  "status": "DISPUTED",
+  "note": "Sennacherib attribution is a minority hypothesis.",
+  "sources": [
+   {
+    "title": "Sennacherib, Archimedes, and the Water Screw",
+    "org": "Technology and Culture (Project MUSE)",
+    "year": 2003,
+    "url": "https://muse.jhu.edu/article/40151/",
+    "type": "paper"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name_en": "Ctesibius water clock",
+  "date": "fl. c. 270 BC",
+  "place": "Alexandria",
+  "people": "Ctesibius (Ktesibios)",
+  "key_facts": [
+   "Float carrying a pointer marked the hours (Britannica)",
+   "Rack on float turning a toothed wheel/drum described by Vitruvius",
+   "Float valve regulated inflow; Ctesibius' own works lost, known via Vitruvius and Hero"
+  ],
+  "status": "CONFIRMED",
+  "note": "Rack-and-pinion detail comes from Vitruvius' account, not Ctesibius' lost writings.",
+  "sources": [
+   {
+    "title": "Ctesibius of Alexandria",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://britannica.com/biography/Ctesibius-of-Alexandria",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Timekeeping in the Ancient World: Water-clocks",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name_en": "Earliest gears (Mechanical Problems)",
+  "date": "Late 4th-early 3rd c. BC",
+  "place": "Greece (Peripatetic school)",
+  "people": "Pseudo-Aristotle (a Peripatetic; Strato of Lampsacus and Archytas proposed)",
+  "key_facts": [
+   "Mentions wheels of bronze and iron/steel dedicated in temples turning in contrary directions",
+   "Traces mechanisms to lever, balance and circle"
+  ],
+  "status": "CONFIRMED",
+  "note": "Whether these 'wheels' were toothed gears or friction wheels is interpretive; 'earliest' status not established.",
+  "sources": [
+   {
+    "title": "Aristotle (pseudo), Mechanical Problems (Loeb transl.)",
+    "org": "LacusCurtius, Univ. of Chicago",
+    "year": null,
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Aristotle/Mechanica*.html",
+    "type": "primary"
+   },
+   {
+    "title": "A Study of the Peripatetic Mechanica",
+    "org": "University of Cambridge repository",
+    "year": null,
+    "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
+    "type": "paper"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name_en": "Saqiya",
+  "date": "Late 3rd c. BC (Callixenus, Ptolemy IV); pictorial evidence 2nd c. BC tomb painting; Oleson: compartmented wheel by 4th c. BC, saqiya a century later",
+  "place": "Ptolemaic Egypt (also claims for Iran, Kush, India)",
+  "people": "Unknown",
+  "key_facts": [
+   "Earliest pictorial evidence: 2nd c. BC Hellenistic tomb painting with yoked oxen",
+   "Oleson 2000, Handbook of Ancient Water Technology"
+  ],
+  "status": "DISPUTED",
+  "note": "Date and place of origin debated.",
+  "sources": [
+   {
+    "title": "Saqiyah",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Saqiyah",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name_en": "Antikythera mechanism",
+  "date": "Construction c. 2nd c. BC (letterforms 150-100 BC; Jones: anytime c. 225 BC to shipwreck c. 60 BC); eclipse dial epoch 205 BC (Carman & Evans 2014) or 178 BC (2022 proposal)",
+  "place": "Greek world (found Antikythera shipwreck)",
+  "people": "Unknown Hellenistic Greek maker",
+  "key_facts": [
+   "82 fragments, ~1/3 of device, 30 surviving bronze gears",
+   "Metonic dial: 235 lunar months (19 years)",
+   "Saros dial: 223 lunar months",
+   "Pin-and-slot gearing models lunar anomaly (Hipparchos' lunar theory)",
+   "Freeth et al. 2006 Nature 444:587-591; Freeth et al. 2021 Sci. Rep. 11 (doi 10.1038/s41598-021-84310-w)"
+  ],
+  "status": "CONFIRMED",
+  "note": "Construction date debated (see date).",
+  "sources": [
+   {
+    "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
+    "org": "Nature (via ADS)",
+    "year": 2006,
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "paper"
+   },
+   {
+    "title": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+    "org": "Scientific Reports (PMC)",
+    "year": 2021,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+    "type": "paper"
+   },
+   {
+    "title": "Experts recreate a mechanical Cosmos",
+    "org": "UCL",
+    "year": 2021,
+    "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+    "type": "secondary"
+   },
+   {
+    "title": "Epoch dates of the Antikythera Mechanism (ISAW Papers 17)",
+    "org": "NYU ISAW",
+    "year": 2020,
+    "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17",
+    "type": "paper"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name_en": "Vitruvian water mill",
+  "date": "c. 30-15 BC (De Architectura, Book X ch. 5)",
+  "place": "Roman Empire",
+  "people": "Vitruvius (describer)",
+  "key_facts": [
+   "Vertical wheel with paddles drives a vertical toothed drum meshing with a smaller horizontal toothed drum turning the millstone"
+  ],
+  "status": "UNKNOWN",
+  "note": "Vitruvius gives no tooth counts, so no gear ratio can be confirmed from the text. Any ratio is a modern reconstruction.",
+  "sources": [
+   {
+    "title": "Vitruvius, On Architecture 10.5",
+    "org": "Perseids (Morgan transl.)",
+    "year": null,
+    "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
+    "type": "primary"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name_en": "Cam-driven trip hammer (Han China)",
+  "date": "c. AD 20 (Huan Tan, Xinlun); Han funerary models",
+  "place": "Han China",
+  "people": "Unknown; described by Huan Tan",
+  "key_facts": [
+   "Needham: Huan Tan's text is earliest description of hydraulic trip hammer",
+   "Some scholars read early Han passages as water lever, not trip hammer; Han funerary wares support waterwheel-driven hammers"
+  ],
+  "status": "DISPUTED",
+  "note": "Interpretation of Huan Tan's text debated; cam mechanism not directly confirmed in text.",
+  "sources": [
+   {
+    "title": "Trip hammer",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Trip_hammer",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Huan Tan",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Huan_Tan",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name_en": "Hero's odometer (and Vitruvius')",
+  "date": "Vitruvius c. 27-15 BC; Hero 1st c. AD (Dioptra ch. 34)",
+  "place": "Rome; Alexandria",
+  "people": "Vitruvius; Hero of Alexandria",
+  "key_facts": [
+   "Vitruvius: 4-Roman-ft wheel turns 400 times per Roman mile; 400-tooth wheel drops one pebble per mile"
+  ],
+  "status": "CONFIRMED",
+  "note": "Archimedes attribution is dubious; ancient construction debated.",
+  "sources": [
+   {
+    "title": "The Odometer of Vitruvius",
+    "org": "Museo Galileo",
+    "year": null,
+    "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
+    "type": "museum"
+   },
+   {
+    "title": "Odometer",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://britannica.com/EBchecked/topic/425201/odometer",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name_en": "Hero's programmable cart",
+  "date": "c. AD 60 (Hero fl. c. AD 10-70)",
+  "place": "Alexandria",
+  "people": "Hero of Alexandria",
+  "key_facts": [
+   "Falling weight pulls a rope wound around the axle; pegs change winding direction to program path",
+   "Noel Sharkey (Sheffield, 2007) called it a programmable robot"
+  ],
+  "status": "CONFIRMED",
+  "note": "'Programmable robot' framing is modern (Sharkey).",
+  "sources": [
+   {
+    "title": "Robots of Ages Past",
+    "org": "AramcoWorld",
+    "year": 2019,
+    "url": "https://www.aramcoworld.com/articles/2019/robots-of-ages-past",
+    "type": "secondary"
+   },
+   {
+    "title": "Heron of Alexandria",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name_en": "South-pointing chariot",
+  "date": "AD 235 (Ma Jun)",
+  "place": "Wei kingdom, China",
+  "people": "Ma Jun",
+  "key_facts": [
+   "Non-magnetic; direction kept by gearing",
+   "Differential-gear mechanism is a modern interpretation (e.g. Lanchester model c. 1950, Science Museum: conjectural)",
+   "Earlier legendary attributions (Yellow Emperor etc.) not credible"
+  ],
+  "status": "DISPUTED",
+  "note": "Ma Jun real; internal mechanism (differential) is a modern reconstruction, not documented.",
+  "sources": [
+   {
+    "title": "Chinese 'South-pointing' chariot (Lanchester model)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co55656/chinese-south-pointing-chariot",
+    "type": "museum"
+   },
+   {
+    "title": "South-pointing chariot",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name_en": "Su Song's astronomical clock tower",
+  "date": "Ordered 1086; wooden pilot model 1088; bronze cast by 1090; completed 1094; treatise Xinyi Xiangfayao 1092 (printed 1094)",
+  "place": "Kaifeng (Bianjing), Song China",
+  "people": "Su Song (with Han Gonglian)",
+  "key_facts": [
+   "Water-wheel with 36 scoops and water-balance escapement",
+   "Chain drive (tian ti) - Britannica: waterwheel and chain drive",
+   "~35-40 ft tall; dismantled by Jurchen 1127"
+  ],
+  "status": "CORRECTED",
+  "note": "Tower completed 1094 (1088 = model, 1092 = treatise).",
+  "sources": [
+   {
+    "title": "Su Song",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Su-Song",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Scale model of Su Song's Water-Balance Escapement",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name_en": "Post windmill (Europe)",
+  "date": "1185 (Weedley, Yorkshire; Templar inventory)",
+  "place": "Weedley, East Yorkshire, England",
+  "people": "Unknown",
+  "key_facts": [
+   "Earliest certain European windmill reference 1185; earlier less certain 12th c. references exist"
+  ],
+  "status": "CONFIRMED",
+  "note": "Type (post mill) assumed.",
+  "sources": [
+   {
+    "title": "What do dendrochronology and other timber-dating methods tell us about the history of English post mills?",
+    "org": "UCL Discovery",
+    "year": null,
+    "url": "https://discovery.ucl.ac.uk/10186932/1/What%20do%20dendrochronology%20and%20other%20timber-dating%20methods%20tell%20us%20about%20the%20history%20of%20english%20post%20mills%20.pdf",
+    "type": "paper"
+   },
+   {
+    "title": "Weedley windmill site",
+    "org": "Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/library/index/?which=8434",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name_en": "Al-Jazari's Book of Ingenious Mechanical Devices",
+  "date": "1206",
+  "place": "Diyarbakır (Artuqid court), Upper Mesopotamia",
+  "people": "Ismail al-Jazari",
+  "key_facts": [
+   "Describes ~50 devices (counts vary by source)",
+   "Crank-connecting rod in water-raising machine; camshaft; segmental gear"
+  ],
+  "status": "DISPUTED",
+  "note": "1206 confirmed; 'first' claims (crankshaft, camshaft, segmental gear) contested - earlier precedents (Banu Musa, Hellenistic cams).",
+  "sources": [
+   {
+    "title": "Medieval robots? ... Ismail al-Jazari",
+    "org": "National Geographic",
+    "year": null,
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
+    "type": "secondary"
+   },
+   {
+    "title": "Ismail al-Jazari",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name_en": "Verge-and-foliot mechanical clock",
+  "date": "Late 13th c. (Britannica: 13th-c. Europe); Oxford source: early 14th c.",
+  "place": "Europe",
+  "people": "Unknown",
+  "key_facts": [
+   "Dominant escapement from late 13th to late 17th c."
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Verge escapement",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/verge-escapement",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "How early turret clocks worked",
+    "org": "University of Bristol",
+    "year": null,
+    "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "name_en": "De Dondi's Astrarium",
+  "date": "1348-1364 (completed 1364)",
+  "place": "Padua",
+  "people": "Giovanni de' Dondi",
+  "key_facts": [
+   "16 years' work",
+   "Oval/near-elliptical wheels for irregular planetary motions",
+   "Original lost; 12 manuscript copies survive; 107 wheels and pinions (other counts differ)"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Giovanni Dondi's Astrarium, 1364",
+    "org": "Oxford Cabinet",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "name_en": "Spring-driven clock and fusee",
+  "date": "c. 1430 (Burgunderuhr, Philip the Good; stylistic date; Oxford: c. 1435); earliest dated fusee clock Jacob Zech 1525",
+  "place": "Burgundy; Prague (Zech)",
+  "people": "Unknown maker for Philip the Good",
+  "key_facts": [
+   "Earliest surviving spring-driven clock with fusee: Burgunderuhr, Germanisches Nationalmuseum",
+   "Fusee-like device in 1405 crossbow manuscript"
+  ],
+  "status": "CONFIRMED",
+  "note": "'Earliest dated' = Zech 1525; the c. 1430 clock is not inscribed.",
+  "sources": [
+   {
+    "title": "The key to miniaturisation: the Fusee, early 15th century",
+    "org": "Oxford Cabinet",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/15166",
+    "type": "museum"
+   },
+   {
+    "title": "Fusee (horology)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name_en": "Geneva drive / stopwork",
+  "date": "UNKNOWN (often stated 17th-18th c.)",
+  "place": "Watchmaking (Geneva named)",
+  "people": "Unknown",
+  "key_facts": [
+   "Limits mainspring winding to avoid extreme torque"
+  ],
+  "status": "UNKNOWN",
+  "note": "No reliable origin date found.",
+  "sources": [
+   {
+    "title": "Insight: The Triumph of the Maltese Cross",
+    "org": "Watches By SJX",
+    "year": 2026,
+    "url": "https://watchesbysjx.com/2026/10/insight-maltese-cross.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Stopwork",
+    "org": "Horopedia",
+    "year": null,
+    "url": "https://horopedia.org/stopwork/",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name_en": "Schickard's calculating clock",
+  "date": "1623 (letter to Kepler 20 Sept 1623; Kepler's copy burned, letter 25 Feb 1624)",
+  "place": "Tübingen",
+  "people": "Wilhelm Schickard; built by Johann Pfister",
+  "key_facts": [
+   "Rediscovered 1957 (Franz Hammer); rebuilt 1960 by von Freytag-Löringhoff"
+  ],
+  "status": "CONFIRMED",
+  "note": "Machines lost; reconstruction from sketches.",
+  "sources": [
+   {
+    "title": "Wilhelm Schickard",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
+    "type": "secondary"
+   },
+   {
+    "title": "Wilhelm Schickard",
+    "org": "IEEE Computer Society",
+    "year": null,
+    "url": "https://history.computer.org/schickard.html",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "name_en": "Pascaline",
+  "date": "1642 (designed); about 20 sold by 1654 (Britannica: 50 built)",
+  "place": "Rouen / Paris",
+  "people": "Blaise Pascal",
+  "key_facts": [
+   "Sautoir is the carry mechanism",
+   "Subtraction by nines' complement",
+   "9 survive (some sources say 8); 4 at Musée des Arts et Métiers"
+  ],
+  "status": "CORRECTED",
+  "note": "Number built: ~50 per Britannica, ~20 sold by 1654 per others.",
+  "sources": [
+   {
+    "title": "Pascal's arithmetic machine (Pascaline)",
+    "org": "Musée des Arts et Métiers via Google Arts & Culture",
+    "year": null,
+    "url": "https://artsandculture.google.com/asset/pascal-s-arithmetic-machine-later-known-as-the-pascaline-blaise-pascal/gAFw--kWgYsJ6A",
+    "type": "museum"
+   },
+   {
+    "title": "Pascaline",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Pascaline",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "name_en": "Pendulum clock and anchor escapement",
+  "date": "Huygens: invented late 1656 (25 Dec 1656), patent 16 June 1657, built by Salomon Coster; anchor escapement: Wadham College clock 1670 (Joseph Knibb), Clement c. 1680, Hooke claim",
+  "place": "The Hague; London/Oxford",
+  "people": "Christiaan Huygens, Salomon Coster; William Clement / Robert Hooke / Joseph Knibb",
+  "key_facts": [
+   "Oldest pendulum clock, Coster 1657, Museum Boerhaave",
+   "Seconds pendulum length ~0.994 m (993.6 mm at standard gravity)"
+  ],
+  "status": "DISPUTED",
+  "note": "Anchor escapement invention priority disputed.",
+  "sources": [
+   {
+    "title": "Huygens patents first pendulum clock",
+    "org": "APS News",
+    "year": 2017,
+    "url": "https://www.aps.org/apsnews/2017/06/huygens-patents-first-pendulum-clock",
+    "type": "secondary"
+   },
+   {
+    "title": "European Clocks in the 17th and 18th Century",
+    "org": "The Met",
+    "year": null,
+    "url": "https://www.metmuseum.org/en/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
+    "type": "museum"
+   },
+   {
+    "title": "Anchor escapement",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "name_en": "Leibniz stepped reckoner",
+  "date": "Designed 1671; first built 1673 (shown to Royal Society); surviving machine c. 1690-1694+",
+  "place": "Paris/London/Hanover",
+  "people": "Gottfried Wilhelm Leibniz",
+  "key_facts": [
+   "Stepped drum (Leibniz wheel)",
+   "One surviving machine at Gottfried Wilhelm Leibniz Bibliothek Hannover"
+  ],
+  "status": "CORRECTED",
+  "note": "Not 1671-1694 'designed'.",
+  "sources": [
+   {
+    "title": "Step Reckoner",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/Step-Reckoner",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Stepped reckoner",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "name_en": "Orrery",
+  "date": "Graham & Tompion c. 1704-1710; John Rowley 1712-1713",
+  "place": "London",
+  "people": "George Graham, Thomas Tompion; John Rowley",
+  "key_facts": [
+   "Rowley copy for Charles Boyle, 4th Earl of Orrery, held at Science Museum"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Orrery made by John Rowley for the Earl of Orrery",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "name_en": "Cylinder musical box",
+  "date": "1796 (Geneva Arts Society 15 Feb 1796)",
+  "place": "Geneva",
+  "people": "Antoine Favre (Favre-Salomon)",
+  "key_facts": [
+   "Music movement without bells or hammers, using tuned steel teeth"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Melodic Gold",
+    "org": "Museum für Musikautomaten Seewen",
+    "year": null,
+    "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "name_en": "Jacquard loom",
+  "date": "1804 (demonstrated 1801 per CHM)",
+  "place": "Lyon",
+  "people": "Joseph-Marie Jacquard",
+  "key_facts": [
+   "Punched cards; built on Vaucanson 1745"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "1801: Punched cards control Jacquard loom",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+    "type": "museum"
+   },
+   {
+    "title": "Jacquard loom",
+    "org": "Columbia University",
+    "year": null,
+    "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+    "type": "secondary"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "name_en": "Thomas arithmometer",
+  "date": "Patented 18 Nov 1820; manufactured from 1851",
+  "place": "Paris",
+  "people": "Charles Xavier Thomas de Colmar",
+  "key_facts": [
+   "Production until c. 1914-15"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Thomas Arithmometer",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/thomas-arithmometer:nmah_690692",
+    "type": "museum"
+   },
+   {
+    "title": "Arithmometer",
+    "org": "Oxford MHS",
+    "year": null,
+    "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "name_en": "Difference Engine",
+  "date": "Proposed 14 June 1822; No. 2 designed 1847-49; calculating section completed 1991, printer 2002",
+  "place": "London",
+  "people": "Charles Babbage; Science Museum",
+  "key_facts": [
+   "~4,000 parts, ~3 tons, 31-digit results"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Difference Engine No. 2",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+    "type": "museum"
+   },
+   {
+    "title": "A Modern Sequel",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/babbage/modernsequel/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "name_en": "Analytical Engine",
+  "date": "1834 onward (evolved 1833-1846); Lovelace notes 1843",
+  "place": "London",
+  "people": "Charles Babbage; Ada Lovelace",
+  "key_facts": [
+   "Menabrea memoir Oct 1842; Lovelace translation + Notes 1843 signed A.A.L."
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Sketch of the Analytical Engine",
+    "org": "York University",
+    "year": null,
+    "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
+    "type": "primary"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "name_en": "Kelvin tide-predicting machine",
+  "date": "1872 (built by A. Légé & Co.); 1873 second model",
+  "place": "London",
+  "people": "William Thomson (Lord Kelvin)",
+  "key_facts": [
+   "Combined 10 tidal components; year's tides in ~4 hours"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "William Thomson's Tide Predicting Machine, 1872",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "name_en": "Odhner arithmometer",
+  "date": "1873 first version; prototype 1875; 14 built 1877; serial production 1890",
+  "place": "St Petersburg",
+  "people": "Willgodt Odhner",
+  "key_facts": [
+   "Pinwheel replacing Leibniz drum"
+  ],
+  "status": "CONFIRMED",
+  "note": "1873/1874 patent not verified.",
+  "sources": [
+   {
+    "title": "Odhner Arithmometer",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "name_en": "Differential analyzer",
+  "date": "1931 (begun 1928)",
+  "place": "MIT",
+  "people": "Vannevar Bush, Harold Hazen",
+  "key_facts": [
+   "Journal of the Franklin Institute Oct 1931"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Vannevar E. Bush",
+    "org": "IEEE Computer Society",
+    "year": null,
+    "url": "https://history.computer.org/bush.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Bush's Analog Solution",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/revolution/story/143",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name_en": "Curta",
+  "date": "1948 (some say 1947); production to 1972",
+  "place": "Liechtenstein (Contina AG Mauren)",
+  "people": "Curt Herzstark",
+  "key_facts": [
+   "~140,000 made"
+  ],
+  "status": "CONFIRMED",
+  "note": "",
+  "sources": [
+   {
+    "title": "Curta Type I Calculating Machine",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
+    "type": "museum"
+   }
+  ]
+ }
+]
