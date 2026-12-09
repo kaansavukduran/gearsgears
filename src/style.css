@@ -182,3 +182,33 @@ a{color:var(--anatomy-strong)}
 .iso[data-theme="light"]{--anatomy-muted:#6b6b6f}
 [data-theme="light"] .gg-badge[data-status="DISPUTED"]{color:#b4232a;box-shadow:0 0 0 1px #b4232a}
 [data-theme="light"] .gg-badge[data-status="CONFIRMED"]{color:#1d6b40;box-shadow:0 0 0 1px #1d6b40}
+
+/* ---------- 3B oynatıcı (ibmpc müze oynatıcısı düzeni) ---------- */
+.p3d{position:relative;height:min(68vh,560px);min-height:340px;border-radius:12px;overflow:hidden;background:#17181b;
+  box-shadow:0 0 0 1px rgba(255,255,255,.09);color:#e9e5da;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.p3d[data-full="true"]{position:fixed;inset:0;height:auto;z-index:60;border-radius:0}
+body.p3d-lock{overflow:hidden}
+.p3d-canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}
+.p3d-canvas:focus-visible{box-shadow:inset 0 0 0 2px #6fd58f}
+.p3d-brand,.p3d-tools,.p3d-foot{position:absolute;background:rgba(28,29,33,.92);border:1px solid rgba(255,255,255,.09);border-radius:10px;backdrop-filter:blur(8px)}
+.p3d-brand{left:10px;top:10px;padding:7px 11px;max-width:min(46%,340px)}
+.p3d-brand strong{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p3d-brand span{color:#a7a294;font-size:12px}
+.p3d-tools{right:10px;top:10px;display:flex;gap:4px;padding:4px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(54% - 20px)}
+.p3d-tools button{font:500 13px/1 system-ui,sans-serif;color:#e9e5da;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);
+  border-radius:8px;padding:8px 11px;cursor:pointer;white-space:nowrap}
+.p3d-tools button:hover{background:rgba(255,255,255,.12)}
+.p3d-tools button:focus-visible{outline:2px solid #6fd58f;outline-offset:2px}
+.p3d-tools button[aria-pressed="true"]{border-color:#3f9a5c;background:rgba(111,213,143,.16)}
+.p3d-foot{left:10px;right:10px;bottom:10px;display:flex;justify-content:space-between;gap:10px;padding:7px 11px;font-size:12px}
+.p3d-hint{color:#a7a294}
+.p3d-read{font:12px ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color:#f3c969;text-align:right}
+.p3d-tip{position:absolute;pointer-events:none;background:#222328;border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:3px 8px;font-size:12px}
+.p3d-caption{margin:.5rem 0 0;color:var(--anatomy-text);font-size:13px}
+@media (max-width:620px){
+  .p3d{height:72vh}
+  .p3d-brand{max-width:calc(100% - 20px)}
+  .p3d-tools{top:auto;bottom:48px;left:10px;right:10px;max-width:none;justify-content:flex-start}
+  .p3d-tools button{padding:7px 9px;font-size:12px}
+  .p3d-hint{display:none}
+}

@@ -111,7 +111,7 @@ function station(id: string) {
   const era = ERAS.find((e) => e.id === s.era)!;
   const fig = presetFor(s.id);
   const figBody = fig
-    ? `${fig.kind === "machine" ? `<div class="gg-view" role="group" aria-label="${tx("iso.view")}"><button type="button" class="gg-btn" data-view="3d" aria-pressed="true">${tx("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${tx("iso.v2d")}</button></div>` : ""}<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
+    ? `${fig.kind === "machine" ? `<div class="gg-view" role="group" aria-label="${tx("iso.view")}"><button type="button" class="gg-btn" data-view="gl" aria-pressed="true">${tx("iso.vgl")}</button><button type="button" class="gg-btn" data-view="3d" aria-pressed="false">${tx("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${tx("iso.v2d")}</button></div>` : ""}<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
     : `<p class="gg-pending">${tx("station.noFigure")}</p>`;
   const mp = MASTERPIECE[s.id]
     ? `<h3 class="gg-h3">${tx("mp.title")}</h3><div class="gg-mp" id="station-mp"></div><p class="gg-note">${tx("mp.note")}</p>`
@@ -166,16 +166,28 @@ function mountStationFigure(id: string) {
   } else {
     const s = stationById(id)!;
     let current: { destroy(): void } | null = null;
-    const show = (view: "3d" | "2d") => {
+    let token = 0;
+    const show = (view: "gl" | "3d" | "2d") => {
+      const my = ++token;
       current?.destroy();
+      current = null;
       host.innerHTML = "";
-      current = view === "3d"
-        ? mountIsoMachine(host, fig.machine, { fig: `Fig ${s.n}`, title: pick(s.name), caption: pick(s.mechanism) })
-        : mountWorkshop(host, { machine: fig.machine, readOnly: true });
       for (const b of document.querySelectorAll<HTMLButtonElement>("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === view));
+      const opts = { fig: `Fig ${s.n}`, title: pick(s.name), caption: pick(s.mechanism) };
+      if (view === "gl") {
+        host.innerHTML = `<p class="gg-note p3d-wait">${tx("p3d.loading")}</p>`;
+        // Three.js yalnız 3B görünüm açılınca yüklenir: ilk sayfa hafif kalır.
+        import("./three/mount3d").then((mod) => {
+          if (my !== token) return;
+          if (!mod.webglOk()) { show("3d"); host.insertAdjacentHTML("afterbegin", `<p class="gg-note">${tx("p3d.nogl")}</p>`); return; }
+          current = mod.mountMachine3D(host, fig.machine, opts);
+        }).catch((err) => { console.error(err); if (my === token) show("3d"); });
+        return;
+      }
+      current = view === "3d" ? mountIsoMachine(host, fig.machine, opts) : mountWorkshop(host, { machine: fig.machine, readOnly: true });
     };
-    for (const b of document.querySelectorAll<HTMLButtonElement>("[data-view]")) b.addEventListener("click", () => show(b.dataset.view as "3d" | "2d"));
-    show("3d");
+    for (const b of document.querySelectorAll<HTMLButtonElement>("[data-view]")) b.addEventListener("click", () => show(b.dataset.view as "gl" | "3d" | "2d"));
+    show("gl");
     mounted.push({ destroy: () => current?.destroy() });
   }
 }
