@@ -5,7 +5,8 @@ import { ERAS, STATIONS, stationById } from "./data/stations";
 import { buildGearFigure, gearFigureSvg, drivenAngle, RATIO, Z1, Z2 } from "./figures/gear-pair";
 import { plateHtml } from "../kit/iso-kit";
 import SOURCES from "./data/sources.json";
-import { MAKING, MAKING_SOURCES, PART_KINDS, STATION_MAKING } from "./data/making";
+import { MAKING, MAKING_SOURCES, PART_KINDS, STATION_MAKING, MAKING_WIDGET } from "./data/making";
+import { mountMaking } from "./widgets/making";
 import { CONTENT } from "./content";
 import { presetFor } from "./engine/presets";
 import { mountWorkshop, decodeMachine } from "./workshop/editor";
@@ -27,6 +28,7 @@ function makingItem(i: number) {
     <h3>${esc(pick(m.title))} ${statusBadge(meta.status)}</h3>
     <p>${esc(pick(m.method))}</p>
     <p class="gg-make-changed"><b>${tx("making.changed")}:</b> ${esc(pick(m.changed))}</p>
+    ${MAKING_WIDGET[i] ? `<details class="gg-try"><summary>${tx("making.try")}</summary><div class="gg-mk" data-mk="${MAKING_WIDGET[i]}"></div></details>` : ""}
     <details><summary>${tx("station.sources")}</summary>${sourceList(meta.sources)}</details>
   </li>`;
 }
@@ -299,6 +301,16 @@ function render() {
   if (!page) mountHero();
   if (page === "station" && arg) mountStationFigure(arg);
   if (page === "workshop") mountWorkshopPage(arg, sub);
+  // yapım figürleri: açılınca kur
+  for (const d of app.querySelectorAll<HTMLDetailsElement>("details.gg-try")) {
+    d.addEventListener("toggle", () => {
+      const host = d.querySelector<HTMLElement>("[data-mk]");
+      if (d.open && host && !host.dataset.ready) {
+        host.dataset.ready = "1";
+        mounted.push(mountMaking(host, host.dataset.mk as "dividing"));
+      }
+    });
+  }
 }
 
 app.addEventListener("click", (e) => {

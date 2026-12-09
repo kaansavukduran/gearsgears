@@ -98,3 +98,5 @@ a{color:var(--anatomy-strong)}
 .sm-read{font:12px var(--anatomy-mono);margin:6px 0 0}
 @media (max-width:900px){.ws{grid-template-columns:1fr;grid-template-areas:"canvas" "bar" "tools" "side"}.ws-tools{flex-direction:row;flex-wrap:wrap}}
 .gg-main:has(#workshop){width:min(1180px,100% - 32px)}
+.gg-try summary{color:var(--anatomy-strong);cursor:pointer;font-size:13px}
+.gg-mk{margin-top:8px}

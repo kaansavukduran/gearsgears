@@ -164,3 +164,16 @@ describe("solver", () => {
     expect(counterValue(m, s, 0.35).value % 10).toBe(3);
   });
 });
+
+import { divide, temperAt } from "../src/widgets/making";
+describe("making widgets", () => {
+  it("dividing plate finds a circle and step", () => {
+    expect(divide(30)).toEqual({ circle: 60, step: 2 });
+    expect(divide(48)).toEqual({ circle: 48, step: 1 });
+    expect(divide(7)).toEqual({ circle: 84, step: 12 });
+    expect(divide(11)).toBeNull();
+  });
+  it("temper colour: springs are blue near 290 °C", () => {
+    expect(temperAt(295).en).toBe("Dark blue");
+  });
+});
