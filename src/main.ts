@@ -12,6 +12,8 @@ import { presetFor } from "./engine/presets";
 import { mountWorkshop, decodeMachine } from "./workshop/editor";
 import { mountSimple } from "./widgets/simple";
 import { mountMasterpiece, MASTERPIECE } from "./widgets/masterpiece";
+import { mountIsoMachine } from "./figures/mount-iso";
+import { stillOf } from "./figures/still";
 import { isDone, markDone } from "./workshop/progress";
 
 type Src = { title: string; org: string | null; year: number | string | null; url: string; type: string };
@@ -109,7 +111,7 @@ function station(id: string) {
   const era = ERAS.find((e) => e.id === s.era)!;
   const fig = presetFor(s.id);
   const figBody = fig
-    ? `<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
+    ? `${fig.kind === "machine" ? `<div class="gg-view" role="group" aria-label="${tx("iso.view")}"><button type="button" class="gg-btn" data-view="3d" aria-pressed="true">${tx("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${tx("iso.v2d")}</button></div>` : ""}<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
     : `<p class="gg-pending">${tx("station.noFigure")}</p>`;
   const mp = MASTERPIECE[s.id]
     ? `<h3 class="gg-h3">${tx("mp.title")}</h3><div class="gg-mp" id="station-mp"></div><p class="gg-note">${tx("mp.note")}</p>`
@@ -136,6 +138,7 @@ function station(id: string) {
     ${section("station.code", c ? `<p class="gg-prose">${codeHtml(pick(c.code))}</p>` : `<p><code>${esc(pick(s.code))}</code></p>`)}
     ${section("station.making", (STATION_MAKING[s.id]?.length ? `<ol class="gg-makes">${STATION_MAKING[s.id]!.map(makingItem).join("")}</ol>` : `<p class="gg-pending">${tx("making.empty")}</p>`) + `<p><a href="#/making">${tx("making.atlas")} →</a></p>`)}
     ${section("station.task", taskBody)}
+    <p class="gg-printlink"><a class="gg-btn gg-link" href="#/print/${s.id}">${tx("print.sheet")} →</a></p>
     ${section("station.sources", `<p class="gg-note">${tx("sources.note")}</p>` + sourceList(((SOURCES as Record<string, { sources: Src[] }>)[String(s.n)]?.sources) ?? []))}
     <nav class="gg-pager">
       ${prev ? `<a href="#/station/${prev.id}">← ${tx("station.prev")}: ${esc(pick(prev.name))}</a>` : "<span></span>"}
@@ -161,7 +164,19 @@ function mountStationFigure(id: string) {
     const target = task?.check.kind === "lift" ? task.check.advantage : undefined;
     mounted.push(mountSimple(host, { kind: fig.simple, target, onSolved: () => markDone(id) }));
   } else {
-    mounted.push(mountWorkshop(host, { machine: fig.machine, readOnly: true }));
+    const s = stationById(id)!;
+    let current: { destroy(): void } | null = null;
+    const show = (view: "3d" | "2d") => {
+      current?.destroy();
+      host.innerHTML = "";
+      current = view === "3d"
+        ? mountIsoMachine(host, fig.machine, { fig: `Fig ${s.n}`, title: pick(s.name), caption: pick(s.mechanism) })
+        : mountWorkshop(host, { machine: fig.machine, readOnly: true });
+      for (const b of document.querySelectorAll<HTMLButtonElement>("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === view));
+    };
+    for (const b of document.querySelectorAll<HTMLButtonElement>("[data-view]")) b.addEventListener("click", () => show(b.dataset.view as "3d" | "2d"));
+    show("3d");
+    mounted.push({ destroy: () => current?.destroy() });
   }
 }
 
@@ -287,6 +302,47 @@ function mountHero() {
   };
 }
 
+/* ---------- A4 basılı sayfalar ---------- */
+
+function sheet(id: string) {
+  const s = stationById(id);
+  if (!s) return "";
+  const c = CONTENT[s.id];
+  const era = ERAS.find((e) => e.id === s.era)!;
+  const fig = stillOf(s.id, pick(s.name));
+  const meta = (SOURCES as Record<string, { status: string; sources: Src[] }>)[String(s.n)];
+  const makes = (STATION_MAKING[s.id] ?? []).map((i) => {
+    const m = MAKING[i]!;
+    return `<li><b>${esc(pick(m.title))}</b> <span class="sh-date">${esc(pick(m.date))}</span><br>${esc(pick(m.method))} <i>${tx("making.changed")}:</i> ${esc(pick(m.changed))}</li>`;
+  }).join("");
+  const src = (meta?.sources ?? []).slice(0, 4).map((x) => `<li>${esc(x.title)} · ${esc(x.org ?? "")}${x.year ? ` · ${esc(String(x.year))}` : ""} <span class="sh-url">${esc(x.url.replace(/^https?:\/\//, ""))}</span></li>`).join("");
+  return `<article class="sheet iso" data-theme="light">
+    <header class="sh-head"><span>GearsGears · ${tx("era")} ${era.id} · ${esc(pick(era.name))}</span><span>${String(s.n).padStart(2, "0")} / ${STATIONS.length}</span></header>
+    <h1 class="sh-title"><span class="sh-num">${String(s.n).padStart(2, "0")}</span>${esc(pick(s.name))}</h1>
+    <dl class="sh-facts">
+      <div><dt>${tx("station.date")}</dt><dd>${esc(pick(s.date))}</dd></div>
+      <div><dt>${tx("station.place")}</dt><dd>${esc(pick(s.place))}</dd></div>
+      <div><dt>${tx("station.mechanism")}</dt><dd>${esc(pick(s.mechanism))}</dd></div>
+      <div><dt>${tx("print.code")}</dt><dd>${esc(pick(s.code))}</dd></div>
+    </dl>
+    ${fig ? `<figure class="sh-fig">${fig.svg}<figcaption>${fig.readout ? `<span>${esc(fig.readout)}</span>` : ""}<span>${tx("print.parts")}: ${fig.parts.map(esc).join(" · ")}</span></figcaption></figure>` : ""}
+    <div class="sh-cols">
+      <section><h2>${tx("station.context")}</h2><p>${c ? esc(pick(c.context)) : ""}</p>
+        <h2>${tx("station.how")}</h2><ol>${c ? c.how.map((h) => `<li>${esc(pick(h))}</li>`).join("") : ""}</ol></section>
+      <section><h2>${tx("station.code")}</h2><p>${c ? codeHtml(pick(c.code)) : esc(pick(s.code))}</p>
+        ${c?.task ? `<h2>${tx("station.task")}</h2><p>${esc(pick(c.task.goal))}</p>` : ""}
+        ${makes ? `<h2>${tx("station.making")}</h2><ul class="sh-makes">${makes}</ul>` : ""}</section>
+    </div>
+    <footer class="sh-foot"><h2>${tx("station.sources")} · ${esc(t(`status.${meta?.status ?? s.status}` as Key))}</h2><ul>${src}</ul><p>${tx("print.note")}</p></footer>
+  </article>`;
+}
+
+function printPage(arg?: string) {
+  const ids = arg === "all" || !arg ? STATIONS.map((s) => s.id) : stationById(arg) ? [arg] : [];
+  const back = arg && arg !== "all" ? `<a href="#/station/${arg}">← ${esc(pick(stationById(arg)!.name))}</a> · ` : "";
+  return `<div class="sh-bar">${back}<button type="button" class="gg-btn" data-action="print">${tx("print.go")}</button> <a class="gg-btn gg-link" href="#/print/all">${tx("print.all")}</a> <span class="gg-note">${tx("print.tip")}</span></div>${ids.map(sheet).join("")}`;
+}
+
 function render() {
   stopFigure?.();
   stopFigure = null;
@@ -301,12 +357,19 @@ function render() {
   else if (page === "station" && arg) body = station(arg);
   else if (page === "making") (body = makingAtlas()), (active = "making");
   else if (page === "workshop") (body = workshopPage(arg, sub)), (active = "workshop");
+  else if (page === "print") (body = printPage(arg)), (active = "print");
   else body = `<p>${tx("notfound")}</p>`;
   app.innerHTML = shell(body, active);
-  document.title = page === "station" && arg && stationById(arg) ? `${pick(stationById(arg)!.name)} · GearsGears` : "GearsGears";
+  document.title = page === "print" ? `GearsGears · A4` : page === "station" && arg && stationById(arg) ? `${pick(stationById(arg)!.name)} · GearsGears` : "GearsGears";
   if (!page) mountHero();
   if (page === "station" && arg) mountStationFigure(arg);
   if (page === "workshop") mountWorkshopPage(arg, sub);
+  if (page === "print") {
+    // A4 = 297 mm = 1122.5 CSS px. Taşan sayfa sıkılaştırılır.
+    for (const el of app.querySelectorAll<HTMLElement>(".sheet")) {
+      for (const cls of ["sh-tight", "sh-tighter"]) if (el.getBoundingClientRect().height > 1123) el.classList.add(cls);
+    }
+  }
   // yapım figürleri: açılınca kur
   for (const d of app.querySelectorAll<HTMLDetailsElement>("details.gg-try")) {
     d.addEventListener("toggle", () => {
@@ -334,6 +397,8 @@ app.addEventListener("click", (e) => {
     url.searchParams.delete("lang");
     history.replaceState(null, "", url);
     render();
+  } else if (btn.dataset.action === "print") {
+    window.print();
   } else if (btn.dataset.action === "theme") {
     const body = document.body;
     const next = body.dataset.theme === "light" ? "dark" : "light";

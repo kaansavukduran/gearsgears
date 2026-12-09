@@ -2,6 +2,8 @@
 // Model ideal (sürtünmesiz): mekanik avantaj (MA) = yük / kuvvet.
 import { t, type Key } from "../i18n";
 import { paletteOf, type Palette } from "../workshop/render";
+import { figureSvg } from "../../kit/iso-kit";
+import { buildIsoSimple, type IsoSimple } from "../figures/iso-simple";
 
 export type SimpleKind = "lever" | "incline" | "pulley-block" | "wheel-axle" | "flywheel" | "bow-drill";
 
@@ -11,7 +13,7 @@ export interface SimpleOptions {
   onSolved?: () => void;
 }
 
-const LOAD_N = 300; // yük, newton
+export const LOAD_N = 300; // yük, newton
 
 interface Param {
   key: string;
@@ -33,7 +35,7 @@ export function simpleMA(kind: SimpleKind, p: Record<string, number>): number {
   }
 }
 
-function paramsOf(kind: SimpleKind): Param[] {
+export function paramsOf(kind: SimpleKind): Param[] {
   switch (kind) {
     case "lever": return [
       { key: "effort", label: "sm.effortArm", min: 10, max: 200, step: 5, value: 100, unit: "cm" },
@@ -58,7 +60,8 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   const vals: Record<string, number> = Object.fromEntries(params.map((p) => [p.key, p.value]));
   let solved = false;
   host.classList.add("sm");
-  host.innerHTML = `<div class="ws-canvas"><canvas></canvas></div>
+  host.innerHTML = `<div class="gg-view" role="group" aria-label="${t("iso.view")}"><button type="button" class="gg-btn" data-view="3d" aria-pressed="true">${t("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${t("iso.vSide")}</button></div>
+    <div class="sm-iso"></div><p class="sm-live" data-live></p><div class="ws-canvas" hidden><canvas></canvas></div>
     <div class="sm-controls">${params
       .map((p) => `<label class="ws-field">${t(p.label)} <input type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}" data-k="${p.key}"> <output data-o="${p.key}">${p.value} ${p.unit}</output></label>`)
       .join("")}
@@ -128,7 +131,41 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
     for (let x = 24; x < W - 20; x += 10) line(x, y, x - 6, y + 6, P.faint, 1);
   };
 
+  let view: "3d" | "2d" = "3d";
+  let iso: IsoSimple | null = null;
+  const isoHost = host.querySelector<HTMLElement>(".sm-iso")!;
+  const live = host.querySelector<HTMLElement>("[data-live]")!;
+  const liveText = () => {
+    const ma = simpleMA(opts.kind, vals);
+    const effort = LOAD_N / ma;
+    switch (opts.kind) {
+      case "lever": return `${t("sm.load")} ${LOAD_N} N · ${t("sm.force")} ${effort.toFixed(0)} N`;
+      case "incline": return `${t("sm.force")}: ${effort.toFixed(0)} N`;
+      case "pulley-block": return `${t("sm.force")}: ${effort.toFixed(0)} N · ${t("sm.ropePull")} = ${vals.strands} × ${t("sm.liftHeight")}`;
+      case "wheel-axle": return `${t("sm.force")}: ${effort.toFixed(0)} N`;
+      case "flywheel": return `ω = ${spin.toFixed(2)} rad/s`;
+      case "bow-drill": return `${t("sm.turnsPerStroke")}: ${(280 / (2 * Math.PI * vals.spindle!)).toFixed(1)}`;
+    }
+  };
+  const drawIso = () => {
+    if (!iso) {
+      iso = buildIsoSimple(opts.kind, LOAD_N);
+      isoHost.innerHTML = figureSvg({ width: iso.width, height: iso.height, label: t(`sm.k.${opts.kind}` as Key), body: `<g>${iso.base}</g><g data-moving></g>` });
+    }
+    isoHost.querySelector("[data-moving]")!.innerHTML = iso.frame(vals, { phase, angle, strokeT });
+    live.textContent = liveText();
+  };
+  host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((b) => b.addEventListener("click", () => {
+    view = b.dataset.view as "3d" | "2d";
+    host.querySelectorAll<HTMLButtonElement>("[data-view]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    isoHost.hidden = view !== "3d";
+    live.hidden = view !== "3d";
+    (canvas.parentElement as HTMLElement).hidden = view !== "2d";
+    if (view === "2d") resize(); else draw();
+  }));
+
   const draw = () => {
+    if (view === "3d") { drawIso(); return; }
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = P.card;
     ctx.fillRect(0, 0, W, H);
