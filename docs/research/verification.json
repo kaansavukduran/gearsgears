@@ -1,1248 +1,1765 @@
 {
  "accessed": "2026-12-09",
+ "method": "Fetched every cited URL through the session proxy with 20 allowed hosts; added English Wikipedia pages as a secondary check. Claims compared by a reading pass; quotes are verbatim from the fetched text.",
+ "fetch": [
+  {
+   "kind": "st",
+   "n": 1,
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_on_statics/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 1,
+   "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 1,
+   "url": "https://www.britannica.com/technology/lever",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 2,
+   "url": "https://www.britannica.com/technology/simple-machine",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/Inclined_plane",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 3,
+   "url": "https://www.nature.com/articles/440755a",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 4,
+   "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/Bronocice_pot",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 5,
+   "url": "https://heritageportal.buckinghamshire.gov.uk/theme/tbc463",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 5,
+   "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/Shadoof",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 6,
+   "url": "https://www.britannica.com/technology/lever",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 7,
+   "url": "https://www.britishmuseum.org/collection/object/W_1849-0502-6",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 7,
+   "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/Windlass",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 8,
+   "url": "https://www.britannica.com/technology/simple-machine",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 9,
+   "url": "https://muse.jhu.edu/article/40151/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 10,
+   "url": "https://britannica.com/biography/Ctesibius-of-Alexandria",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 10,
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 11,
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Aristotle/Mechanica*.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 11,
+   "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Saqiyah",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 13,
+   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 13,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 13,
+   "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 13,
+   "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 14,
+   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
+   "result": "unreadable: 502"
+  },
+  {
+   "kind": "st",
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/Trip_hammer",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/Huan_Tan",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 16,
+   "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 16,
+   "url": "https://britannica.com/EBchecked/topic/425201/odometer",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 17,
+   "url": "https://www.aramcoworld.com/articles/2019/robots-of-ages-past",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 17,
+   "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 18,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co55656/chinese-south-pointing-chariot",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 18,
+   "url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 19,
+   "url": "https://www.britannica.com/biography/Su-Song",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 19,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 20,
+   "url": "https://discovery.ucl.ac.uk/10186932/1/What%20do%20dendrochronology%20and%20other%20timber-dating%20methods%20tell%20us%20about%20the%20history%20of%20english%20post%20mills%20.pdf",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 20,
+   "url": "https://new.millsarchive.org/library/index/?which=8434",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 21,
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 21,
+   "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 22,
+   "url": "https://www.britannica.com/technology/verge-escapement",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 22,
+   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 23,
+   "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+   "kind": "st",
+   "n": 24,
+   "url": "https://www.cabinet.ox.ac.uk/node/15166",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+   "kind": "st",
+   "n": 24,
+   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 25,
+   "url": "https://watchesbysjx.com/2026/10/insight-maltese-cross.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 25,
+   "url": "https://horopedia.org/stopwork/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 26,
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 26,
+   "url": "https://history.computer.org/schickard.html",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 27,
+   "url": "https://artsandculture.google.com/asset/pascal-s-arithmetic-machine-later-known-as-the-pascaline-blaise-pascal/gAFw--kWgYsJ6A",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 27,
+   "url": "https://en.wikipedia.org/wiki/Pascaline",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 28,
+   "url": "https://www.aps.org/apsnews/2017/06/huygens-patents-first-pendulum-clock",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 28,
+   "url": "https://www.metmuseum.org/en/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
+   "result": "unreadable: 429"
+  },
+  {
+   "kind": "st",
+   "n": 28,
+   "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 29,
+   "url": "https://www.britannica.com/technology/Step-Reckoner",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 29,
+   "url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 30,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 31,
+   "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 32,
+   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 32,
+   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 33,
+   "url": "https://si.edu/object/thomas-arithmometer:nmah_690692",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 33,
+   "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 34,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 34,
+   "url": "https://www.computerhistory.org/babbage/modernsequel/",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 35,
+   "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 36,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "st",
+   "n": 37,
+   "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "st",
+   "n": 38,
+   "url": "https://history.computer.org/bush.html",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 38,
+   "url": "https://www.computerhistory.org/revolution/story/143",
+   "result": 200
+  },
+  {
+   "kind": "st",
+   "n": 39,
+   "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 1,
+   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 1,
+   "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 1,
+   "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 2,
+   "url": "https://new.millsarchive.org/glossary/a-z-glossary/3411",
+   "result": "unreadable: 404"
+  },
+  {
+   "kind": "mk",
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/Watermill",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 2,
+   "url": "https://engr.psu.edu/MTAH/articles/vertical_waterwheel.htm",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 3,
+   "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 3,
+   "url": "https://www.britishmuseum.org/collection/object/H_1958-1006-2138",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 3,
+   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 4,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co484251",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 4,
+   "url": "https://www.roberthooke.org/life-times-h4.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 4,
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 5,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co2034/wheel-cutting-engine-1770-1785",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 6,
+   "url": "https://timeandnavigation.si.edu/multimedia-asset/dividing-engine",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 6,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60571",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 6,
+   "url": "https://gracesguide.co.uk/Jesse_Ramsden:_Circular_Dividing_Engines",
+   "result": "unreadable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  },
+  {
+   "kind": "mk",
+   "n": 7,
+   "url": "https://mysite.du.edu/~etuttle/tech/cycloid.htm",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 7,
+   "url": "https://en.wikipedia.org/wiki/Involute_gear",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 7,
+   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 8,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46508/brown-and-sharpe-first-universal-milling-machine-milling-machine",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 8,
+   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 9,
+   "url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 9,
+   "url": "https://gleason.com/en/operations/gleason-pfauter-maschinenfabrik-gmbh-ludwigsburg-germany/this-is-our-story",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 10,
+   "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 10,
+   "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 11,
+   "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 11,
+   "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Composite_bow",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 12,
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10216659/1/Reassessing%20the%20Evidence%20for%20the%20Composite%20Bow%20in%20Ancient%20Eurasia.pdf",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 13,
+   "url": "https://www.cabinet.ox.ac.uk/node/15166",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+   "kind": "mk",
+   "n": 13,
+   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 13,
+   "url": "https://www.frick.org/exhibitions/clocks/clocks",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 14,
+   "url": "https://en.wikipedia.org/wiki/Mainspring",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 14,
+   "url": "https://horopedia.org/?p=37180",
+   "result": "unreadable: 404"
+  },
+  {
+   "kind": "mk",
+   "n": 15,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557653/pre-balance-spring-era-watch-movement-by-thomas-tompion-c1671-verge-watch-movement",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 15,
+   "url": "https://www.metmuseum.org/art/collection/search/194081",
+   "result": "unreadable: 429"
+  },
+  {
+   "kind": "mk",
+   "n": 16,
+   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 16,
+   "url": "https://www.sheffieldmuseums.org.uk/whats-on/benjamin-huntsman-clock/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 17,
+   "url": "https://whgroup.org/our-story/2020/03/manufacturing-innovations",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 17,
+   "url": "https://en.wikipedia.org/wiki/Piano_wire",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 18,
+   "url": "https://gracesguide.co.uk/Obadiah_Elliot",
+   "result": "unreadable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  },
+  {
+   "kind": "mk",
+   "n": 18,
+   "url": "https://en.wikipedia.org/wiki/Leaf_spring",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 19,
+   "url": "https://humanist.de/rome/rts/wagon.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 19,
+   "url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 20,
+   "url": "https://www.metmuseum.org/art/collection/search/194095",
+   "result": "unreadable: 429"
+  },
+  {
+   "kind": "mk",
+   "n": 20,
+   "url": "https://en.wikipedia.org/wiki/Jewel_bearing",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 21,
+   "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 21,
+   "url": "https://en.wikipedia.org/wiki/Verneuil_method",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 22,
+   "url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 22,
+   "url": "https://www.machinery.co.uk/content/news/schaeffler-celebrates-125th-anniversary-of-ball-grinding-mill",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 23,
+   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.6.1-10.6.4",
+   "result": "unreadable: 502"
+  },
+  {
+   "kind": "mk",
+   "n": 24,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 24,
+   "url": "https://gracesguide.co.uk/Jesse_Ramsden",
+   "result": "unreadable: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  },
+  {
+   "kind": "mk",
+   "n": 25,
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 25,
+   "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 26,
+   "url": "https://digital.library.cornell.edu/catalog/ss:39357603",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 26,
+   "url": "https://egyptianexpedition.org/articles/two-pivots-of-the-7th-century-bce/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 27,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46289/wooden-pole-lathe",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 27,
+   "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 28,
+   "url": "https://www.finewoodworking.com/2026/11/04/in-defense-of-the-spring-pole-lathe",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 29,
+   "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 29,
+   "url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 30,
+   "url": "https://en.wikipedia.org/wiki/Ropewalk",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 30,
+   "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 31,
+   "url": "https://thedockyard.co.uk/master-ropemakers/about-us/our-buildings/",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 32,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46697",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 32,
+   "url": "https://historicengland.org.uk/research/results/reports/7165/THEPORTSMOUTHBLOCKMILLS-THESTARTOFAREVOLUTION",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 33,
+   "url": "https://link.springer.com/article/10.1007/s12520-023-01731-6",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 33,
+   "url": "https://ajaonline.org/wp-content/uploads/2011/04/AJA1134Amzallag_0.pdf",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 34,
+   "url": "https://www.britannica.com/technology/hand-tool/File",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 34,
+   "url": "https://ia600802.us.archive.org/29/items/ATreatiseOnFilesAndRasps1878/A%20Treatise%20on%20Files%20and%20Rasps%201878.pdf",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 35,
+   "url": "https://www.cabinet.ox.ac.uk/node/14826",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+  },
+  {
+   "kind": "mk",
+   "n": 35,
+   "url": "https://hmsjournal.org/index.php/home/article/download/242/231/231",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 36,
+   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 37,
+   "url": "https://newhallmill.uk/stone-nut-gear-wheel",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 37,
+   "url": "https://new.millsarchive.org/glossary/a-z-glossary/2854",
+   "result": "unreadable: 404"
+  },
+  {
+   "kind": "mk",
+   "n": 37,
+   "url": "https://cameo.mfa.org/wiki/Hornbeam",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 38,
+   "url": "https://www.britannica.com/art/music-box",
+   "result": "unreadable: 403"
+  },
+  {
+   "kind": "mk",
+   "n": 38,
+   "url": "https://www.mmdigest.com/Archives/Digests/199511/1995.11.15.05.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 39,
+   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "result": 200
+  },
+  {
+   "kind": "mk",
+   "n": 39,
+   "url": "https://www.si.edu/spotlight/punch-cards",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  },
+  {
+   "kind": "mk",
+   "n": 39,
+   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+  }
+ ],
+ "wikipedia": {
+  "3": "https://en.wikipedia.org/wiki/Bow_drill",
+  "9": "https://en.wikipedia.org/wiki/Archimedes'_screw",
+  "11": "https://en.wikipedia.org/wiki/Gear",
+  "14": "https://en.wikipedia.org/wiki/Watermill",
+  "16": "https://en.wikipedia.org/wiki/Odometer",
+  "19": "https://en.wikipedia.org/wiki/Su_Song",
+  "23": "https://en.wikipedia.org/wiki/Astrarium",
+  "30": "https://en.wikipedia.org/wiki/Orrery",
+  "31": "https://en.wikipedia.org/wiki/Music_box",
+  "33": "https://en.wikipedia.org/wiki/Arithmometer",
+  "35": "https://en.wikipedia.org/wiki/Analytical_engine",
+  "36": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+  "37": "https://en.wikipedia.org/wiki/Odhner_Arithmometer",
+  "39": "https://en.wikipedia.org/wiki/Curta",
+  "8": "https://en.wikipedia.org/wiki/Windlass",
+  "25": "https://en.wikipedia.org/wiki/Geneva_drive",
+  "15": "https://en.wikipedia.org/wiki/Trip_hammer",
+  "38": "https://en.wikipedia.org/wiki/Differential_analyser",
+  "28": "https://en.wikipedia.org/wiki/Pendulum_clock",
+  "22": "https://en.wikipedia.org/wiki/Verge_escapement",
+  "2": "https://en.wikipedia.org/wiki/Inclined_plane",
+  "7": "https://en.wikipedia.org/wiki/Pulley",
+  "6": "https://en.wikipedia.org/wiki/Shadoof",
+  "4": "https://en.wikipedia.org/wiki/Wheel",
+  "5": "https://en.wikipedia.org/wiki/Potter's_wheel",
+  "12": "https://en.wikipedia.org/wiki/Saqiyah",
+  "21": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+  "24": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+  "26": "https://en.wikipedia.org/wiki/Wilhelm_Schickard",
+  "17": "https://en.wikipedia.org/wiki/Hero_of_Alexandria",
+  "20": "https://en.wikipedia.org/wiki/Windmill",
+  "29": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+  "32": "https://en.wikipedia.org/wiki/Jacquard_machine",
+  "34": "https://en.wikipedia.org/wiki/Difference_engine",
+  "13": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+  "18": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+  "10": "https://en.wikipedia.org/wiki/Ctesibius",
+  "27": "https://en.wikipedia.org/wiki/Pascaline",
+  "1": "https://en.wikipedia.org/wiki/Lever"
+ },
  "stations": [
   {
    "n": 1,
-   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_on_statics/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
-  },
-  {
-   "n": 1,
-   "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
-  },
-  {
-   "n": 1,
-   "url": "https://www.britannica.com/technology/lever",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+   "id": "lever",
+   "claim_date": "Prehistory",
+   "claim_place": "Everywhere",
+   "verdict": "partly",
+   "evidence_quote": "Autumn Stanley argues that the digging stick can be considered the first lever, which would position prehistoric women as the inventors of lever technology. The next earliest known cultural evidence of the application of the lever mechanism dates back to the ancient Egypt",
+   "source_url": "https://en.wikipedia.org/wiki/Lever",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 2,
-   "url": "https://www.britannica.com/technology/simple-machine",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
-  },
-  {
-   "n": 2,
-   "url": "https://en.wikipedia.org/wiki/Inclined_plane",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+   "id": "wedge",
+   "claim_date": "Prehistory",
+   "claim_place": "Everywhere",
+   "verdict": "supported",
+   "evidence_quote": "Inclined planes have been used by people since prehistoric times to move heavy objects.",
+   "source_url": "https://en.wikipedia.org/wiki/Inclined_plane",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 3,
-   "url": "https://www.nature.com/articles/440755a",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+   "id": "bow-drill",
+   "claim_date": "c. 7000–5500 BC (Mehrgarh, indirect evidence)",
+   "claim_place": "Eurasia",
+   "verdict": "contradicted",
+   "evidence_quote": "In Pakistan it has been dated between the 5th–4th millenniums&nbsp;BCE.",
+   "source_url": "https://en.wikipedia.org/wiki/Bow_drill",
+   "suggested_fix_en": "5th–4th millennium BC (Pakistan / Indus region)",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 4,
-   "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 4,
-   "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 4,
-   "url": "https://en.wikipedia.org/wiki/Bronocice_pot",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "wheel",
+   "claim_date": "c. 3500–3150 BC",
+   "claim_place": "Mesopotamia or Central Europe (disputed)",
+   "verdict": "supported",
+   "evidence_quote": "either wheeled vehicles were invented independently in Europe and Mesopotamia, or else the technology was transferred from Europe to Mesopotamia.",
+   "source_url": "https://en.wikipedia.org/wiki/Bronocice_pot",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 5,
-   "url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 5,
-   "url": "https://heritageportal.buckinghamshire.gov.uk/theme/tbc463",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 5,
-   "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "potters-wheel",
+   "claim_date": "Slow wheel c. 4500 BC; fast wheel c. 3400 BC",
+   "claim_place": "Mesopotamia",
+   "verdict": "contradicted",
+   "evidence_quote": "Tournettes, in use around 3500 BC in the Near East , were turned slowly by hand or by foot while coiling a pot.",
+   "source_url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
+   "suggested_fix_en": "Slow wheel (tournette) c. 3500 BC (oldest find mid-5th millennium BC, Ukraine); fast wheel mid–late 3rd millennium BC",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 6,
-   "url": "https://en.wikipedia.org/wiki/Shadoof",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 6,
-   "url": "https://www.britannica.com/technology/lever",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+   "id": "shaduf",
+   "claim_date": "c. 2200 BC (Akkadian seal)",
+   "claim_place": "Mesopotamia; Egypt after 2000 BC",
+   "verdict": "supported",
+   "evidence_quote": "The earliest evidence of this technology is a cylindrical seal with a depiction of a shadoof dating back to about 2200 BCE.",
+   "source_url": "https://en.wikipedia.org/wiki/Shadoof",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 7,
-   "url": "https://www.britishmuseum.org/collection/object/W_1849-0502-6",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 7,
-   "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "pulley",
+   "claim_date": "9th c. BC (Nimrud relief)",
+   "claim_place": "Assyria",
+   "verdict": "contradicted",
+   "evidence_quote": "The earliest evidence of pulleys dates back to Ancient Egypt in the Twelfth Dynasty (1991–1802 BC) and Mesopotamia in the early 2nd millennium BC",
+   "source_url": "https://en.wikipedia.org/wiki/Pulley",
+   "suggested_fix_en": "Early 2nd millennium BC (Egypt, 12th Dynasty; Mesopotamia)",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 8,
-   "url": "https://en.wikipedia.org/wiki/Windlass",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 8,
-   "url": "https://www.britannica.com/technology/simple-machine",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+   "id": "windlass",
+   "claim_date": "Antiquity",
+   "claim_place": "Mediterranean",
+   "verdict": "supported",
+   "evidence_quote": "The Greek scientist Archimedes was the inventor of the windlass.",
+   "source_url": "https://en.wikipedia.org/wiki/Windlass",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 9,
-   "url": "https://muse.jhu.edu/article/40151/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "archimedes-screw",
+   "claim_date": "3rd c. BC",
+   "claim_place": "Syracuse, Alexandria",
+   "verdict": "supported",
+   "evidence_quote": "Archimedes of Syracuse is traditionally credited with inventing the water screw, but other academics argue Archimedes found the Egyptians already using the screw. The earliest mention of the screw is from between 250 and 220 BC",
+   "source_url": "https://en.wikipedia.org/wiki/Archimedes'_screw",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 10,
-   "url": "https://britannica.com/biography/Ctesibius-of-Alexandria",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 10,
-   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "ctesibius",
+   "claim_date": "c. 270 BC",
+   "claim_place": "Alexandria",
+   "verdict": "supported",
+   "evidence_quote": "Such a water clock dates back to the third century B.C. and was also attributed to Ctesibius.",
+   "source_url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 11,
-   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Aristotle/Mechanica*.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 11,
-   "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "first-gears",
+   "claim_date": "4th–3rd c. BC",
+   "claim_place": "Greek world",
+   "verdict": "partly",
+   "evidence_quote": "The earliest surviving gears date to 4th century BC China, during the Warring States period",
+   "source_url": "https://en.wikipedia.org/wiki/Gear",
+   "suggested_fix_en": "4th–3rd c. BC; Greek world (Aristotle c. 330 BC) and Warring States China (earliest surviving gears)",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 12,
-   "url": "https://en.wikipedia.org/wiki/Saqiyah",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "saqiya",
+   "claim_date": "Late 3rd c. BC (first written record)",
+   "claim_place": "Egypt, Iran, Kush or India (disputed)",
+   "verdict": "supported",
+   "evidence_quote": "the writings of Callixenus of Rhodes mention the use of a saqiya in the Ptolemaic Kingdom during the reign of Ptolemy IV Philopator in t",
+   "source_url": "https://en.wikipedia.org/wiki/Saqiyah",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 13,
-   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 13,
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 13,
-   "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 13,
-   "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "antikythera",
+   "claim_date": "c. 205–60 BC (date of making disputed)",
+   "claim_place": "Greek world",
+   "verdict": "partly",
+   "evidence_quote": "| created = 2nd century BC",
+   "source_url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 14,
-   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "water-mill",
+   "claim_date": "c. 27–15 BC (Vitruvius)",
+   "claim_place": "Rome",
+   "verdict": "partly",
+   "evidence_quote": "The Roman engineer Vitruvius has the first technical description of a watermill, dated to 40/10 BC",
+   "source_url": "https://en.wikipedia.org/wiki/Watermill",
+   "suggested_fix_en": "c. 40–10 BC (Vitruvius)",
+   "suggested_status": "ASSUMED"
   },
   {
    "n": 15,
-   "url": "https://en.wikipedia.org/wiki/Trip_hammer",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 15,
-   "url": "https://en.wikipedia.org/wiki/Huan_Tan",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "trip-hammer",
+   "claim_date": "c. AD 20 (Huan Tan)",
+   "claim_place": "Han China",
+   "verdict": "supported",
+   "evidence_quote": "the \"best statement\" the Xin Lun written by Huan Tan about 20 AD",
+   "source_url": "https://en.wikipedia.org/wiki/Trip_hammer",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 16,
-   "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 16,
-   "url": "https://britannica.com/EBchecked/topic/425201/odometer",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "odometer",
+   "claim_date": "1st c. BC (Vitruvius), 1st c. AD (Hero)",
+   "claim_place": "Alexandria",
+   "verdict": "supported",
+   "evidence_quote": "An odometer for measuring distance was first described by Vitruvius during the 1st century BC.",
+   "source_url": "https://en.wikipedia.org/wiki/Odometer",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 17,
-   "url": "https://www.aramcoworld.com/articles/2019/robots-of-ages-past",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 17,
-   "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "hero-cart",
+   "claim_date": "c. AD 60",
+   "claim_place": "Alexandria",
+   "verdict": "partly",
+   "evidence_quote": "scholarly estimates for Hero's dates range from 150 BC to 250 AD. Otto Neugebauer (1938) noted a lunar eclipse observed in Alexandria and Rome used as a hypothetical example in Hero's ''Dioptra'', and found that it best matched the details of an eclipse in 62 AD",
+   "source_url": "https://en.wikipedia.org/wiki/Hero_of_Alexandria",
+   "suggested_fix_en": "1st c. AD (c. AD 62 by eclipse dating; uncertain)",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 18,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co55656/chinese-south-pointing-chariot",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 18,
-   "url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "south-pointing",
+   "claim_date": "AD 235 (Ma Jun); the gearing is a modern reconstruction",
+   "claim_place": "China",
+   "verdict": "supported",
+   "evidence_quote": "But during the Qing-long reign period (233–237) the emperor Ming Di commissioned the scholar Ma Jun to construct one, and he duly succeeded.",
+   "source_url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 19,
-   "url": "https://www.britannica.com/biography/Su-Song",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 19,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "su-song",
+   "claim_date": "1088 model, completed 1094",
+   "claim_place": "Kaifeng",
+   "verdict": "supported",
+   "evidence_quote": "the wooden pilot model completed in 1088, the bronze components cast by 1090, while the wholly finished work was completed by 1094",
+   "source_url": "https://en.wikipedia.org/wiki/Su_Song",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 20,
-   "url": "https://discovery.ucl.ac.uk/10186932/1/What%20do%20dendrochronology%20and%20other%20timber-dating%20methods%20tell%20us%20about%20the%20history%20of%20english%20post%20mills%20.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 20,
-   "url": "https://new.millsarchive.org/library/index/?which=8434",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "windmill",
+   "claim_date": "1185 (first record, Yorkshire)",
+   "claim_place": "Europe",
+   "verdict": "supported",
+   "evidence_quote": "The earliest certain reference to a windmill in Northern Europe (assumed to have been of the vertical type) dates from 1185, in the former village of Weedley in Yorkshire",
+   "source_url": "https://en.wikipedia.org/wiki/Windmill",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 21,
-   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 21,
-   "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "al-jazari",
+   "claim_date": "1206",
+   "claim_place": "Diyarbakır (Artuqid court)",
+   "verdict": "partly",
+   "evidence_quote": "he served as chief engineer at the Artuklu Palace , the residence of the Mardin branch of the Artuqids",
+   "source_url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+   "suggested_fix_en": "",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 22,
-   "url": "https://www.britannica.com/technology/verge-escapement",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 22,
-   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "verge-clock",
+   "claim_date": "Late 13th c.",
+   "claim_place": "Europe",
+   "verdict": "supported",
+   "evidence_quote": "from the late-thirteenth century until the late-seventeenth century, the key mechanical mechanism was the verge and foliot escapement.",
+   "source_url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 23,
-   "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "astrarium",
+   "claim_date": "1348–1364",
+   "claim_place": "Padua",
+   "verdict": "partly",
+   "evidence_quote": "the earliest astrarium clock with an \"almost complete description and incontestable documentation\" to have survived is the astrarium completed in 1364 by Giovanni de' Dondi",
+   "source_url": "https://en.wikipedia.org/wiki/Astrarium",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 24,
-   "url": "https://www.cabinet.ox.ac.uk/node/15166",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 24,
-   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "spring-clock",
+   "claim_date": "c. 1430",
+   "claim_place": "Europe",
+   "verdict": "supported",
+   "evidence_quote": "the Burgunderuhr (Burgundy clock), a chamber clock whose iconography suggests that it was made for Philip the Good , Duke of Burgundy about 1430",
+   "source_url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 25,
-   "url": "https://watchesbysjx.com/2026/10/insight-maltese-cross.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 25,
-   "url": "https://horopedia.org/stopwork/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "geneva",
+   "claim_date": "Unknown (often said 17th–18th c.)",
+   "claim_place": "Watchmaking",
+   "verdict": "partly",
+   "evidence_quote": "The name, Geneva drive, is derived from the device's earliest application in mechanical watches, which were popularized in Geneva.",
+   "source_url": "https://en.wikipedia.org/wiki/Geneva_drive",
+   "suggested_fix_en": "",
+   "suggested_status": "ASSUMED"
   },
   {
    "n": 26,
-   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 26,
-   "url": "https://history.computer.org/schickard.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "schickard",
+   "claim_date": "1623",
+   "claim_place": "Tübingen",
+   "verdict": "supported",
+   "evidence_quote": "Schickard invented a calculating machine, the 'Rechenuhr', in 1623 .",
+   "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 27,
-   "url": "https://artsandculture.google.com/asset/pascal-s-arithmetic-machine-later-known-as-the-pascaline-blaise-pascal/gAFw--kWgYsJ6A",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 27,
-   "url": "https://en.wikipedia.org/wiki/Pascaline",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "pascaline",
+   "claim_date": "1642",
+   "claim_place": "Rouen, Paris",
+   "verdict": "supported",
+   "evidence_quote": "Pascal designed the machine in 1642. [ 5 ] After 50 prototypes , he presented the device to the public in 1645",
+   "source_url": "https://en.wikipedia.org/wiki/Pascaline",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 28,
-   "url": "https://www.aps.org/apsnews/2017/06/huygens-patents-first-pendulum-clock",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 28,
-   "url": "https://www.metmuseum.org/en/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 28,
-   "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "pendulum-clock",
+   "claim_date": "1656; anchor escapement 1670 (Wadham College clock)",
+   "claim_place": "The Hague, London",
+   "verdict": "contradicted",
+   "evidence_quote": "The oldest known anchor clock is Wadham College Clock , a tower clock built at Wadham College , Oxford , in 1670, probably by clockmaker Joseph Knibb .",
+   "source_url": "https://en.wikipedia.org/wiki/Anchor_escapement",
+   "suggested_fix_en": "Place: The Hague, Oxford (Wadham College) — replace London with Oxford",
+   "suggested_status": "DISPUTED"
   },
   {
    "n": 29,
-   "url": "https://www.britannica.com/technology/Step-Reckoner",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 29,
-   "url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "leibniz",
+   "claim_date": "1671 design, 1673 first model",
+   "claim_place": "Hanover, Paris",
+   "verdict": "partly",
+   "evidence_quote": "Leibniz got the idea for a calculating machine in 1672 in Paris, from a pedometer .",
+   "source_url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+   "suggested_fix_en": "Idea 1672 (Paris); wooden model presented 1673 (Royal Society, London); completed 1694",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 30,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "orrery",
+   "claim_date": "c. 1704–1713",
+   "claim_place": "London",
+   "verdict": "partly",
+   "evidence_quote": ":Orrery invented by Graham 1700",
+   "source_url": "https://en.wikipedia.org/wiki/Orrery",
+   "suggested_fix_en": "c. 1700–1713 (Graham/Tompion; Rowley's copy for the Earl of Orrery)",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 31,
-   "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "music-box",
+   "claim_date": "1796",
+   "claim_place": "Geneva",
+   "verdict": "supported",
+   "evidence_quote": "1796: Antoine Favre-Salomon, a clockmaker from Geneva replaced the stack of bells by a comb with multiple pre-tuned metallic notes",
+   "source_url": "https://en.wikipedia.org/wiki/Music_box",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 32,
-   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 32,
-   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "jacquard",
+   "claim_date": "1804",
+   "claim_place": "Lyon",
+   "verdict": "partly",
+   "evidence_quote": "In Lyon, France, Joseph Marie Jacquard (1752-1834) demonstrated in 1801 a loom",
+   "source_url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "suggested_fix_en": "1801 demonstrated, 1804 patented",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 33,
-   "url": "https://si.edu/object/thomas-arithmometer:nmah_690692",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 33,
-   "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "arithmometer",
+   "claim_date": "1820 patent, 1851 production",
+   "claim_place": "Paris",
+   "verdict": "supported",
+   "evidence_quote": "Patented in France by Thomas de Colmar in 1820 and manufactured from 1851 to 1915",
+   "source_url": "https://en.wikipedia.org/wiki/Arithmometer",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 34,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 34,
-   "url": "https://www.computerhistory.org/babbage/modernsequel/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "difference-engine",
+   "claim_date": "1822 proposal; No. 2 designed 1847–49, built 1991",
+   "claim_place": "London",
+   "verdict": "supported",
+   "evidence_quote": "The calculating section was finished in 1991 in time for the bicentenary of Babbage's birth, and the printing and stereotyping apparatus was completed in 2002.",
+   "source_url": "https://www.computerhistory.org/babbage/modernsequel/",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 35,
-   "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "analytical-engine",
+   "claim_date": "1834–1846 design; Lovelace notes 1843",
+   "claim_place": "London",
+   "verdict": "partly",
+   "evidence_quote": "It was first described in 1837 as the successor to Babbage's difference engine",
+   "source_url": "https://en.wikipedia.org/wiki/Analytical_engine",
+   "suggested_fix_en": "First described 1837; Lovelace notes 1843",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 36,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "tide-predictor",
+   "claim_date": "1872",
+   "claim_place": "Glasgow (design), London (build)",
+   "verdict": "supported",
+   "evidence_quote": "The first tide-predicting machine, designed and built in 1872–73",
+   "source_url": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 37,
-   "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "odhner",
+   "claim_date": "1873 first design, 1890 serial production",
+   "claim_place": "St Petersburg",
+   "verdict": "supported",
+   "evidence_quote": "invented in Russia in 1873 by W. T. Odhner, a Swedish immigrant. Its industrial production officially started in 1890 in Odhner's Saint Petersburg workshop.",
+   "source_url": "https://en.wikipedia.org/wiki/Odhner_Arithmometer",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 38,
-   "url": "https://history.computer.org/bush.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "n": 38,
-   "url": "https://www.computerhistory.org/revolution/story/143",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "differential-analyzer",
+   "claim_date": "1928–1931",
+   "claim_place": "MIT",
+   "verdict": "supported",
+   "evidence_quote": "Started in 1928 by Bush’s student Harold Hazen",
+   "source_url": "https://www.computerhistory.org/revolution/story/143",
+   "suggested_fix_en": "",
+   "suggested_status": "SOURCED"
   },
   {
    "n": 39,
-   "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "id": "curta",
+   "claim_date": "1947–1948",
+   "claim_place": "Liechtenstein",
+   "verdict": "partly",
+   "evidence_quote": "|introduced=1948 (Type I)1954 (Type II)",
+   "source_url": "https://en.wikipedia.org/wiki/Curta",
+   "suggested_fix_en": "1948 (Type I introduced; prototypes 1945)",
+   "suggested_status": "SOURCED"
   }
  ],
  "making": [
   {
-   "index": 0,
-   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 0,
-   "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 0,
-   "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 1,
-   "url": "https://new.millsarchive.org/glossary/a-z-glossary/3411",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 1,
-   "url": "https://en.wikipedia.org/wiki/Watermill",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 1,
-   "url": "https://engr.psu.edu/MTAH/articles/vertical_waterwheel.htm",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 2,
-   "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 2,
-   "url": "https://www.britishmuseum.org/collection/object/H_1958-1006-2138",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 2,
-   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 3,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co484251",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 3,
-   "url": "https://www.roberthooke.org/life-times-h4.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 3,
-   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 4,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co2034/wheel-cutting-engine-1770-1785",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 5,
-   "url": "https://timeandnavigation.si.edu/multimedia-asset/dividing-engine",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 5,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60571",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 5,
-   "url": "https://gracesguide.co.uk/Jesse_Ramsden:_Circular_Dividing_Engines",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 6,
-   "url": "https://mysite.du.edu/~etuttle/tech/cycloid.htm",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 6,
-   "url": "https://en.wikipedia.org/wiki/Involute_gear",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 6,
-   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 7,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46508/brown-and-sharpe-first-universal-milling-machine-milling-machine",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 7,
-   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 8,
-   "url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 8,
-   "url": "https://gleason.com/en/operations/gleason-pfauter-maschinenfabrik-gmbh-ludwigsburg-germany/this-is-our-story",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 9,
-   "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 9,
-   "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 10,
-   "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 10,
-   "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 11,
-   "url": "https://en.wikipedia.org/wiki/Composite_bow",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 11,
-   "url": "https://discovery.ucl.ac.uk/id/eprint/10216659/1/Reassessing%20the%20Evidence%20for%20the%20Composite%20Bow%20in%20Ancient%20Eurasia.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 12,
-   "url": "https://www.cabinet.ox.ac.uk/node/15166",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 12,
-   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 12,
-   "url": "https://www.frick.org/exhibitions/clocks/clocks",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 13,
-   "url": "https://en.wikipedia.org/wiki/Mainspring",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 13,
-   "url": "https://horopedia.org/?p=37180",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 14,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557653/pre-balance-spring-era-watch-movement-by-thomas-tompion-c1671-verge-watch-movement",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 14,
-   "url": "https://www.metmuseum.org/art/collection/search/194081",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 15,
-   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 15,
-   "url": "https://www.sheffieldmuseums.org.uk/whats-on/benjamin-huntsman-clock/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 16,
-   "url": "https://whgroup.org/our-story/2020/03/manufacturing-innovations",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 16,
-   "url": "https://en.wikipedia.org/wiki/Piano_wire",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 17,
-   "url": "https://gracesguide.co.uk/Obadiah_Elliot",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 17,
-   "url": "https://en.wikipedia.org/wiki/Leaf_spring",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 18,
-   "url": "https://humanist.de/rome/rts/wagon.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 18,
-   "url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 19,
-   "url": "https://www.metmuseum.org/art/collection/search/194095",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 19,
-   "url": "https://en.wikipedia.org/wiki/Jewel_bearing",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 20,
-   "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 20,
-   "url": "https://en.wikipedia.org/wiki/Verneuil_method",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 21,
-   "url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 21,
-   "url": "https://www.machinery.co.uk/content/news/schaeffler-celebrates-125th-anniversary-of-ball-grinding-mill",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 22,
-   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.6.1-10.6.4",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 23,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 23,
-   "url": "https://gracesguide.co.uk/Jesse_Ramsden",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 24,
-   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 24,
-   "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 25,
-   "url": "https://digital.library.cornell.edu/catalog/ss:39357603",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 25,
-   "url": "https://egyptianexpedition.org/articles/two-pivots-of-the-7th-century-bce/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 26,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46289/wooden-pole-lathe",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 26,
-   "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 27,
-   "url": "https://www.finewoodworking.com/2026/11/04/in-defense-of-the-spring-pole-lathe",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 28,
-   "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 28,
-   "url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 29,
-   "url": "https://en.wikipedia.org/wiki/Ropewalk",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 29,
-   "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 30,
-   "url": "https://thedockyard.co.uk/master-ropemakers/about-us/our-buildings/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 31,
-   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46697",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 31,
-   "url": "https://historicengland.org.uk/research/results/reports/7165/THEPORTSMOUTHBLOCKMILLS-THESTARTOFAREVOLUTION",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 32,
-   "url": "https://link.springer.com/article/10.1007/s12520-023-01731-6",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 32,
-   "url": "https://ajaonline.org/wp-content/uploads/2011/04/AJA1134Amzallag_0.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 33,
-   "url": "https://www.britannica.com/technology/hand-tool/File",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 33,
-   "url": "https://ia600802.us.archive.org/29/items/ATreatiseOnFilesAndRasps1878/A%20Treatise%20on%20Files%20and%20Rasps%201878.pdf",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 34,
-   "url": "https://www.cabinet.ox.ac.uk/node/14826",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 34,
-   "url": "https://hmsjournal.org/index.php/home/article/download/242/231/231",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 35,
-   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 36,
-   "url": "https://newhallmill.uk/stone-nut-gear-wheel",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 36,
-   "url": "https://new.millsarchive.org/glossary/a-z-glossary/2854",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 36,
-   "url": "https://cameo.mfa.org/wiki/Hornbeam",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 37,
-   "url": "https://www.britannica.com/art/music-box",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 37,
-   "url": "https://www.mmdigest.com/Archives/Digests/199511/1995.11.15.05.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 38,
-   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 38,
-   "url": "https://www.si.edu/spotlight/punch-cards",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
-  },
-  {
-   "index": 38,
-   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
-   "reachable": false,
-   "supports": "unreachable",
-   "evidence": "",
-   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+   "i": 1,
+   "title_en": "Antikythera bronze wheels",
+   "claim_date": "Late 2nd c. BC (debated)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+   "note": "Mapped file src/1065583d58.txt is empty (0 bytes)."
+  },
+  {
+   "i": 2,
+   "title_en": "Wooden cog wheel and lantern pinion",
+   "claim_date": "c. 40–10 BC (Vitruvius); medieval mills",
+   "verdict": "supported",
+   "evidence_quote": "The Roman engineer Vitruvius has the first technical description of a watermill, dated to 40/10 BC; the device is fitted with an undershot wheel and power is transmitted via a gearing mechanism",
+   "source_url": "https://en.wikipedia.org/wiki/Watermill",
+   "note": "Lantern pinion also supported: \"This large face wheel , set with pegs, in turn, turned a smaller wheel (such as a lantern gear ) known as a stone nut\". Changed-text claims (bronze to wood, metre-size wheels) not checked/not found."
+  },
+  {
+   "i": 3,
+   "title_en": "Blacksmith's clock wheel",
+   "claim_date": "1386 or earlier (Salisbury, disputed); examples c. 1520",
+   "verdict": "partly",
+   "evidence_quote": "new escape wheel forged, teeth marked out by hand, riveted onto existing second wheel",
+   "source_url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+   "note": "1386 date and dispute supported (\"Thought to date from about 1386\"; \"There are some doubts that the clock displayed in Salisbury Cathedral is actually the clock mentioned in 1386\"); frame is \"four-post wrought iron frame\". But the hand-marked teeth quote describes a later restoration/conversion replacement wheel, not original medieval practice. \"Examples c. 1520\" not found in either source (Bristol page has no relevant hits)."
+  },
+  {
+   "i": 4,
+   "title_en": "Wheel-cutting engine",
+   "claim_date": "1668–1672 (Humphrey Marsh, oldest surviving)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 5,
+   "title_en": "Catalogue-sold cutting engines",
+   "claim_date": "Dated example 1751; catalogues 1750s–1770s",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 6,
+   "title_en": "Ramsden's dividing engine",
+   "claim_date": "c. 1774–1775 (published 1777)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 7,
+   "title_en": "Theory of tooth shape",
+   "claim_date": "Cycloid: inventor unknown; Euler 1760s; Willis c. 1838",
+   "verdict": "partly",
+   "evidence_quote": "Leonhard Euler’s paper “De aptissima figura rotarum dentibus tribuenda” (1754–55) set out involute gearing, and a second paper followed in 1765.",
+   "source_url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "note": "\"Euler 1760s\" is only half right: source gives 1754–55 plus a 1765 paper. Willis c. 1838 supported (\"About 1838 Robert Willis introduced the 14½° pressure angle and the odontograph\"). Centre-distance tolerance supported by Involute_gear wiki (\"perpendicular to the generating line irrespective of the mounting distance of the gears\"). Also source: Desargues epicycloidal teeth c. 1644–49, de La Hire 1694 on involute.",
+   "suggested_fix_en": "Cycloid: inventor unknown; Euler 1754–55 and 1765; Willis c. 1838"
+  },
+  {
+   "i": 8,
+   "title_en": "Formed milling cutter",
+   "claim_date": "1864 patent, 1865 milling machine (J. R. Brown)",
+   "verdict": "partly",
+   "evidence_quote": "In 1864 Joseph R. Brown of Brown & Sharpe patented the formed, relieved gear cutter as US patent 45,294.",
+   "source_url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "note": "1864 patent supported; \"1865 milling machine\" and indexing-head description not found in source."
+  },
+  {
+   "i": 9,
+   "title_en": "Hobbing",
+   "claim_date": "1856 (Schiele patent); 1897 (Pfauter)",
+   "verdict": "partly",
+   "evidence_quote": "Mr. Christian Schiele, of Lancaster, England recorded British patent number 2896 in December of 1856.",
+   "source_url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
+   "note": "1856 Schiele supported; \"still the main method today\" supported (\"The hobbing process for making gears is still used today\"). Pfauter 1897 not found: source says \"The Pfauter patent appeared 31 years after the passing of Schiele\" (Schiele died 1869 -> 1900) and references \"Pfauter Patent of 1900\". Not changing the date without further checking (1897 may be the German filing)."
+  },
+  {
+   "i": 10,
+   "title_en": "Gear shaper",
+   "claim_date": "1896 (Fellows)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 11,
+   "title_en": "Gear grinding",
+   "claim_date": "1913–1918 (Maag, sources differ)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 12,
+   "title_en": "Bows and wooden springs",
+   "claim_date": "From the 2nd millennium BC (composite bow)",
+   "verdict": "partly",
+   "evidence_quote": "The composite bow likely originated in the Bronze Age , but it is unclear if it originated in the Early Bronze Age or the Late Bronze Age.",
+   "source_url": "https://en.wikipedia.org/wiki/Composite_bow",
+   "note": "Materials supported (\"Bow made from horn, wood, and sinew laminated together\"; \"laminated together with glue\"); Tutankhamun bows, d. 1324 BCE. \"From the 2nd millennium BC\" is consistent but source leaves earlier (Early Bronze Age) origin open. UCL PDF file (2c3f227d43.txt) is raw undecoded PDF bytes, unreadable.",
+   "suggested_fix_en": "Bronze Age (Early or Late Bronze Age, debated)"
+  },
+  {
+   "i": 13,
+   "title_en": "Steel mainspring and fusee",
+   "claim_date": "c. 1430–1435 (Burgundy clock)",
+   "verdict": "supported",
+   "evidence_quote": "The earliest existing clock with a fusee, also the earliest spring-powered clock, is the Burgunderuhr (Burgundy clock), a chamber clock whose iconography suggests that it was made for Philip the Good , Duke of Burgundy about 1430",
+   "source_url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "note": "Fusee function supported (\"equalizing the uneven pull of the mainspring as it ran down\"). Note: Mainspring wiki (record 14 source) does say something about making: \"The first mainsprings were made of steel without tempering or hardening processes.\" so \"Sources do not describe how these springs were made\" could be softened."
+  },
+  {
+   "i": 14,
+   "title_en": "Hand spring making",
+   "claim_date": "1780 text and 19th-c. manuals",
+   "verdict": "partly",
+   "evidence_quote": "The 18th century methods of making mainsprings are described by Berthoud [ 12 ] and Blakey [ 13 ]",
+   "source_url": "https://en.wikipedia.org/wiki/Mainspring",
+   "note": "Only confirms 18th-c. written methods (Berthoud, Blakey). The 1780 date, hammering wire to gauge, punching/filing ends, oil hardening, blue tempering and the \"oldest documented recipe\" claim are not in the source. Source also notes 15th-c. springs \"made of steel without tempering or hardening processes\", so the recipe is not the first info on spring making."
+  },
+  {
+   "i": 15,
+   "title_en": "Balance spring (hairspring)",
+   "claim_date": "1675 (Huygens published; Hooke's claim disputed)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 16,
+   "title_en": "Crucible steel",
+   "claim_date": "1740s (Huntsman)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 17,
+   "title_en": "Drawn spring wire",
+   "claim_date": "c. 1830–1834; heat-treatment patent 1853/1854",
+   "verdict": "partly",
+   "evidence_quote": "In 1834, the Webster & Horsfal firm of Birmingham , United Kingdom brought out a form of piano wire made from cast steel",
+   "source_url": "https://en.wikipedia.org/wiki/Piano_wire",
+   "note": "1834 supported (\"tempered high-carbon steel ... which replaced iron as the material starting in 1834\"). Heat-treatment patent 1853/1854 and drawing through dies not found in source. Source adds Martin Miller (Vienna) 1840."
+  },
+  {
+   "i": 18,
+   "title_en": "Leaf spring",
+   "claim_date": "Mid-17th c.; Elliott's patent 1804",
+   "verdict": "partly",
+   "evidence_quote": "\"Elliptical\" or \"full elliptical\" leaf springs, patented in 1804 by the British inventor Obadiah Elliott , referred to two circular arcs linked at their tips.",
+   "source_url": "https://en.wikipedia.org/wiki/Leaf_spring",
+   "note": "Mid-17th c. supported (\"The earliest known leaf springs began appearing on carriages in France in the mid-17th century\"). Source describes Elliott's patent as being on elliptical leaf springs (\"credited with inventing the modern leaf spring with his 1804 patent on elliptical leaf springs\"), which removed \"the need for a heavy perch\"; it does not say the patent covered only the mounting. Record's \"covered the mounting, not the leaf spring itself\" is unsupported/at odds with source.",
+   "suggested_fix_en": "Mid-17th c.; Elliott 1804 patent (elliptical springs)"
+  },
+  {
+   "i": 19,
+   "title_en": "Wooden axle and grease",
+   "claim_date": "Roman period",
+   "verdict": "not_found",
+   "evidence_quote": "",
+   "source_url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
+   "note": "No mention of Roman wooden axles, iron bushings, olive lees or pig fat. Only Roman item: wooden ball bearing from the Nemi ships (dated 40 BC)."
+  },
+  {
+   "i": 20,
+   "title_en": "Jewel bearing",
+   "claim_date": "1704 (English patent 371)",
+   "verdict": "supported",
+   "evidence_quote": "Jewel bearings were invented in 1704 for use in watches by Nicolas Fatio de Duillier , Peter Debaufre, and Jacob Debaufre, who received an English patent (no. 371) for the idea.",
+   "source_url": "https://en.wikipedia.org/wiki/Jewel_bearing",
+   "note": "Minor: source says natural jewels \"such as diamond , sapphire , ruby , and garnet\" were used, not ruby only; drilling/polishing not detailed (pivots \"made by grinding using diamond abrasive\")."
+  },
+  {
+   "i": 21,
+   "title_en": "Synthetic ruby",
+   "claim_date": "1902–1904 (Verneuil)",
+   "verdict": "supported",
+   "evidence_quote": "publicly announced his work in 1902, publishing details outlining the process in 1904.",
+   "source_url": "https://en.wikipedia.org/wiki/Verneuil_method",
+   "note": "Powder melted in oxyhydrogen flame supported. Note source also says the method was \"developed in late 1883\". Jewel_bearing wiki supports \"making jewelled bearings much cheaper\"."
+  },
+  {
+   "i": 22,
+   "title_en": "Ball bearing",
+   "claim_date": "1794 (Vaughan); 1883 (Fischer)",
+   "verdict": "partly",
+   "evidence_quote": "His design has the balls running inside deep grooves, and sealed in place with a stopper.",
+   "source_url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+   "note": "1794 patent supported; source says \"iron balls\" (patent title \"Iron ball bearings for carriage wheel-axles\"), not cast iron, and says nothing about brittleness. Fischer 1883 not in this source but supported by Bearing_(mechanical) wiki: \"In 1883, Friedrich Fischer , founder of FAG , developed an approach for milling and grinding balls of equal size and exact roundness\".",
+   "suggested_fix_en": "1794: iron balls running in grooves. 1883: Fischer's machine ground balls of equal size and exact roundness."
+  },
+  {
+   "i": 23,
+   "title_en": "Making an Archimedes' screw",
+   "claim_date": "1st c. BC (Vitruvius X.6)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 24,
+   "title_en": "Screw-cutting lathe",
+   "claim_date": "c. 1775 (Ramsden); c. 1797–1800 (Maudslay)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 25,
+   "title_en": "Thread standard",
+   "claim_date": "1841 (Whitworth); 1864 (Sellers)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 26,
+   "title_en": "Two-person strap lathe",
+   "claim_date": "c. 300 BC (Petosiris relief)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 27,
+   "title_en": "Pole lathe",
+   "claim_date": "By the 13th c.",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 28,
+   "title_en": "Treadle lathe with flywheel",
+   "claim_date": "17th c. (Moxon)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 29,
+   "title_en": "Slide rest and all-metal lathe",
+   "claim_date": "1772 (France); c. 1775 (Ramsden); c. 1797–1800 (Maudslay)",
+   "verdict": "partly",
+   "evidence_quote": "Maudslay did not invent the slide-rest (as others such as James Nasmyth have claimed), [ 6 ] and may not have been the first to combine a lead screw , slide-rest , and set of change gears all on one lathe ( Jesse Ramsden may have done that in 1775; evidence is scant)",
+   "source_url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
+   "note": "c. 1775 Ramsden and c. 1797–1800 Maudslay supported (\"early screw-cutting lathes of circa 1797 ... and 1800\"). \"1772 (France)\" not found (only 1772 in source is Verbruggen's horizontal boring machine at Woolwich). \"All-metal lathe\" not mentioned."
+  },
+  {
+   "i": 30,
+   "title_en": "Rope twisting",
+   "claim_date": "c. 4000–3500 BC (Egypt)",
+   "verdict": "partly",
+   "evidence_quote": "Natural fibres are short in length, and so have to be twisted together into different fibres, starting at different points along the construction, to hold each other together.",
+   "source_url": "https://en.wikipedia.org/wiki/Ropewalk",
+   "note": "General twisting hierarchy supported (also \"spun into yarn\"). Date c. 4000–3500 BC Egypt and papyrus ropes not found in source."
+  },
+  {
+   "i": 31,
+   "title_en": "Ropewalk",
+   "claim_date": "18th c. (Chatham, date disputed); steam 1836",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 32,
+   "title_en": "Block mills",
+   "claim_date": "1803–1808 (Portsmouth)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 33,
+   "title_en": "Lost-wax casting",
+   "claim_date": "Mid-5th millennium BC; Nahal Mishmar c. 4500–3800 BC",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 34,
+   "title_en": "File",
+   "claim_date": "By hand for centuries; machine c. 1750; common by mid-19th c.",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 35,
+   "title_en": "Wire drawing",
+   "claim_date": "1351 Augsburg, 1360 Nuremberg; water power 14th c.",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 36,
+   "title_en": "Crucible steel",
+   "claim_date": "1740s (Huntsman)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 37,
+   "title_en": "Millwright's wooden cogs",
+   "claim_date": "Middle Ages – 19th c.",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 38,
+   "title_en": "Music box cylinder",
+   "claim_date": "1796 (Favre, contested)",
+   "verdict": "unreadable",
+   "evidence_quote": "",
+   "source_url": "",
+   "note": "No readable source file."
+  },
+  {
+   "i": 39,
+   "title_en": "Jacquard cards",
+   "claim_date": "1804 patent; reliable after 1815",
+   "verdict": "partly",
+   "evidence_quote": "In Lyon, France, Joseph Marie Jacquard (1752-1834) demonstrated in 1801 a loom that enabled unskilled workers to weave complex patterns in silk",
+   "source_url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "note": "Source gives 1801 demonstration; 1804 patent and \"reliable after 1815\" not in source (not contradicted). Chain of cards supported: \"controlled by a chain of multiple cards punched with holes that determine which cords of the fabric warp should be raised for each pass of the shuttle\". Pasteboard and lacing not mentioned."
   }
- ],
- "corrections": []
+ ]
 }
