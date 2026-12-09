@@ -62,7 +62,7 @@ a{color:var(--anatomy-strong)}
 .gg-link{display:inline-block;text-decoration:none;margin-top:8px}
 .gg-fig{margin:8px 0}
 /* Atölye */
-.ws{display:grid;grid-template-columns:150px 1fr 260px;grid-template-areas:"tools canvas side" "tools bar side";gap:10px;align-items:start;position:relative}
+.ws{display:grid;grid-template-columns:150px 1fr 260px;grid-template-areas:"tools canvas side" "tools bar side" "tools gl side";gap:10px;align-items:start;position:relative}
 .ws-ro{display:block}
 .ws-tools{grid-area:tools;display:flex;flex-direction:column;gap:4px}
 .ws-tool{font:12px ui-sans-serif,system-ui,sans-serif;text-align:left;padding:6px 8px;background:var(--anatomy-card);color:var(--anatomy-text);border:0;box-shadow:0 0 0 1px var(--anatomy-faint);cursor:pointer}
@@ -74,6 +74,8 @@ a{color:var(--anatomy-strong)}
 .ws-bar{grid-area:bar;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
 .ws-ro-bar{margin-top:8px}
 .ws-readout{font:12px var(--anatomy-mono);color:var(--anatomy-text)}
+.ws-gl{grid-area:gl;min-width:0}
+.ws-gl[hidden]{display:none}
 .ws-side{grid-area:side;display:flex;flex-direction:column;gap:12px;font-size:13px}
 .ws-side h3,.ws-h{font-size:13px;color:var(--anatomy-strong);margin:0 0 6px}
 .ws-task,.ws-inspector,.ws-readouts{background:var(--anatomy-card);box-shadow:0 0 0 1px var(--anatomy-faint);padding:10px}
@@ -96,7 +98,7 @@ a{color:var(--anatomy-strong)}
 .sm-controls{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;margin-top:8px;font-size:13px}
 .sm-controls .ws-field{justify-content:flex-start}
 .sm-read{font:12px var(--anatomy-mono);margin:6px 0 0}
-@media (max-width:900px){.ws{grid-template-columns:1fr;grid-template-areas:"canvas" "bar" "tools" "side"}.ws-tools{flex-direction:row;flex-wrap:wrap}}
+@media (max-width:900px){.ws{grid-template-columns:1fr;grid-template-areas:"canvas" "bar" "gl" "tools" "side"}.ws-tools{flex-direction:row;flex-wrap:wrap}}
 .gg-main:has(#workshop){width:min(1180px,100% - 32px)}
 .gg-try summary{color:var(--anatomy-strong);cursor:pointer;font-size:13px}
 .gg-mk{margin-top:8px}
