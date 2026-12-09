@@ -277,5 +277,6 @@
   "print.go": "Yazdır / PDF kaydet",
   "print.all": "39 sayfanın hepsi",
   "print.tip": "Yazdırma penceresinde kâğıt: A4, kenar boşluğu: varsayılan, arka plan grafikleri: açık.",
-  "print.sheet": "A4 sayfası"
+  "print.sheet": "A4 sayfası",
+  "print.pdf": "Hazır PDF (39 sayfa, ~10 MB)"
 }
