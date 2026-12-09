@@ -2,7 +2,7 @@
 // kademeli tambur, Antikythera, güneyi gösteren araba, integratör, fuze, Jacquard, müzik kutusu,
 // Kelvin gelgit makinesi. Her model, 2B aracın yayınladığı durumdan (Live) beslenir.
 import { THREE, M, mat, box, cyl, group, shapeOf, circlePts, slab, paint, decal, rod, type Flat } from "./kit3d";
-import { weave, tideLevel, TIDE } from "../engine/masterpieces";
+import { weave, tideLevel, TIDE, sarosGlyph } from "../engine/masterpieces";
 import type { Masterpiece } from "../widgets/masterpiece";
 
 export type Live = Record<string, unknown> & { read?: string };
@@ -474,6 +474,15 @@ function antikythera(label: string): MasterModel {
       i ? g.lineTo(c + Math.cos(a) * r, c + Math.sin(a) * r) : g.moveTo(c + Math.cos(a) * r, c + Math.sin(a) * r);
     }
     g.stroke();
+    // Saros: glif noktaları (Σ ay: dolu, Η güneş: halka)
+    if (cells === 223) for (let k = 0; k < cells; k++) {
+      const e = sarosGlyph(k);
+      if (!e.lunar && !e.solar) continue;
+      const u = (k + 0.5) / cells, a = -Math.PI / 2 + TAU * turns * u, r = 22 + 92 * u;
+      const x = c + Math.cos(a) * r, y = c + Math.sin(a) * r;
+      if (e.lunar) { g.fillStyle = "#e8e1cc"; g.beginPath(); g.arc(x, y, 3.2, 0, TAU); g.fill(); }
+      if (e.solar) { g.strokeStyle = "#f3c969"; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 5.2, 0, TAU); g.stroke(); }
+    }
     g.fillStyle = "#2c1d0c"; g.font = "600 18px Georgia, serif"; g.textAlign = "center"; g.fillText(name, c, w - 10);
   });
   const backs: { ptr: THREE.Group; turns: number; cells: number; key: string }[] = [];

@@ -120,8 +120,14 @@ export const MOON_PER_YEAR = MOON_TRAIN.reduce((a, b) => a * b, 1);
 export const MONTHS_PER_YEAR = 235 / 19;
 /** Saros: 223 kavuşum ayı ≈ 242 düğüm ayı. Model bu oranı tam alır. */
 export const DRACONIC_PER_MONTH = 242 / 223;
-const SOLAR_LIMIT = (15.4 * Math.PI) / 180;
-const LUNAR_LIMIT = (12.2 * Math.PI) / 180;
+/**
+ * Tutulma olasılığı (EP) sınırları, düğüme açısal uzaklık. Kadran fiziksel sınırları değil, Babil EP şemasını
+ * izler: her tutulma mevsiminde bir ay EP'si, güneş EP'leri bunların alt kümesi (Freeth 2014, PMC4116162).
+ * Güneş sınırı kadran sayısına göre seçildi: kadranda 51 glif (38 ay, 28 güneş); model 51 glif (38 ay, 27 güneş).
+ */
+const SOLAR_LIMIT = (11 * Math.PI) / 180;
+/** Ardışık dolunaylar düğüme göre π(D−1) ≈ 30.7° kayar; yarısı sınır olunca her mevsimde tam bir ay EP'si olur. */
+const LUNAR_LIMIT = Math.PI * (DRACONIC_PER_MONTH - 1);
 /**
  * Dönem (epoch): Freeth 2014, PLOS ONE 9(7): e103275 (PMC4116162): "FM1 at -204 May-12" (MÖ 205),
  * eşleme tutulmaları "total lunar eclipse of -207 Feb-16" ve "partial solar eclipse of -206 Jul-17".
@@ -164,6 +170,12 @@ export function eclipseAt(month: number): { solar: boolean; lunar: boolean } {
   const fFull = fNew + Math.PI * DRACONIC_PER_MONTH;
   return { solar: near(fNew, SOLAR_LIMIT), lunar: near(fFull, LUNAR_LIMIT) };
 }
+
+/**
+ * Saros kadranı ayı m (0 tabanlı; glif numarası m + 1). Freeth'e göre kadran ayı dolunayla başlar (FM1):
+ * ay tutulması m'nin dolunayında, güneş tutulması ondan sonraki yeni ayda (modelde m + 1'in yeni ayı).
+ */
+export const sarosGlyph = (m: number) => ({ lunar: eclipseAt(m).lunar, solar: eclipseAt(m + 1).solar });
 
 /** Yıl cinsinden girişten kadran değerleri. */
 export function antikytheraAt(years: number) {
