@@ -8,9 +8,10 @@ import {
   chariotStep, pointerWorld, type Pose,
   antikytheraAt, eclipseAt, MONTHS_PER_YEAR,
   springTorque, fuseeRadius, fuseeOutput,
+  drumTeethEngaged, weave, CARD_PRESETS,
 } from "../engine/masterpieces";
 
-export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera" | "fusee";
+export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera" | "fusee" | "stepped" | "weave" | "musicbox";
 
 export const MASTERPIECE: Record<string, Masterpiece> = {
   antikythera: "antikythera",
@@ -19,6 +20,12 @@ export const MASTERPIECE: Record<string, Masterpiece> = {
   "difference-engine": "difference",
   "differential-analyzer": "integrator",
   "spring-clock": "fusee",
+  leibniz: "stepped",
+  arithmometer: "stepped",
+  odhner: "stepped",
+  curta: "stepped",
+  jacquard: "weave",
+  "music-box": "musicbox",
 };
 
 type Handle = { destroy(): void };
@@ -32,6 +39,9 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
     case "chariot": return canvasWidget(host, chariotSpec(), onSolved);
     case "antikythera": return canvasWidget(host, antikytheraSpec(), onSolved);
     case "fusee": return canvasWidget(host, fuseeSpec(), onSolved);
+    case "stepped": return canvasWidget(host, steppedSpec(), onSolved);
+    case "weave": return cards(host, "weave", onSolved);
+    case "musicbox": return cards(host, "music", onSolved);
   }
 }
 
@@ -195,18 +205,20 @@ type Spec = {
   read(): string;
   reset(): void;
   input?(el: HTMLInputElement | HTMLSelectElement): void;
-  click?(el: HTMLElement): void;
+  /** true dönerse oynatma başlar. */
+  click?(el: HTMLElement): boolean | void;
+  noPlay?: boolean;
   solved?(): boolean;
 };
 
 function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Handle {
   host.innerHTML = `<p class="mp-lead">${spec.lead}</p><div class="ws-canvas"><canvas role="img" aria-label="${spec.lead.replace(/"/g, "&quot;")}"></canvas></div>
-    <div class="sm-controls"><button type="button" class="gg-btn" data-play>${t("ws.play")}</button><button type="button" class="gg-btn" data-reset>${t("mp.reset")}</button>${spec.controls}</div>
+    <div class="sm-controls">${spec.noPlay ? "" : `<button type="button" class="gg-btn" data-play>${t("ws.play")}</button>`}<button type="button" class="gg-btn" data-reset>${t("mp.reset")}</button>${spec.controls}</div>
     <p class="sm-read" data-read aria-live="off"></p>`;
   const canvas = host.querySelector("canvas")!;
   const ctx = canvas.getContext("2d")!;
   const read = host.querySelector<HTMLElement>("[data-read]")!;
-  const playBtn = host.querySelector<HTMLButtonElement>("[data-play]")!;
+  const playBtn = host.querySelector<HTMLButtonElement>("[data-play]");
   let P = paletteOf(host);
   let raf = 0;
   let last = 0;
@@ -244,7 +256,7 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Han
   };
   const setPlaying = (on: boolean) => {
     playing = on;
-    playBtn.textContent = on ? t("ws.pause") : t("ws.play");
+    if (playBtn) playBtn.textContent = on ? t("ws.pause") : t("ws.play");
     cancelAnimationFrame(raf);
     if (on) {
       last = performance.now();
@@ -262,7 +274,7 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Han
     const el = e.target as HTMLElement;
     if (el.closest("[data-play]")) setPlaying(!playing);
     else if (el.closest("[data-reset]")) { setPlaying(false); spec.reset(); draw(); }
-    else { spec.click?.(el); draw(); }
+    else { if (spec.click?.(el) === true && !playing) setPlaying(true); draw(); }
   });
   const onInput = (e: Event) => { spec.input?.(e.target as HTMLInputElement); draw(); };
   host.addEventListener("input", onInput);
@@ -594,4 +606,187 @@ function fuseeSpec(): Spec {
       c.circle(X(u), Y(fuseeOutput(u, withFusee)), 3.5, P.strong, P.strong);
     },
   };
+}
+
+/* ---------- Kademeli tambur ---------- */
+
+function steppedSpec(): Spec {
+  const drums = [3, 2, 0]; // birler, onlar, yüzler
+  let shift = 0;
+  let result = 0;
+  let turnsReg = 0;
+  let pending = 0; // kalan tur (+ veya −)
+  let phase = 0;
+  const N = () => drums[0]! + drums[1]! * 10 + drums[2]! * 100;
+  const COLX = (j: number) => 560 - j * 46;
+  const digitBoxes = (c: Ctx, value: number, n: number, y: number, label: string, x0 = 0) => {
+    for (let j = 0; j < n; j++) {
+      const d = Math.floor(Math.abs(value) / 10 ** j) % 10;
+      const x = COLX(j + x0);
+      c.ctx.fillStyle = c.P.face; c.ctx.fillRect(x - 15, y - 13, 30, 26);
+      c.ctx.strokeStyle = c.P.faint; c.ctx.lineWidth = 1; c.ctx.strokeRect(x - 15, y - 13, 30, 26);
+      c.text(String(d), x, y, "center", c.P.strong, 16);
+    }
+    c.text(label, COLX(n - 1 + x0) - 26, y, "right", c.P.mid, 10);
+  };
+  return {
+    W: 600, H: 300, noPlay: true,
+    lead: t("mp.st.lead"),
+    controls: [2, 1, 0].map((i) => `<label class="ws-field">${t((["mp.pc.units", "mp.pc.tens", "mp.pc.hundreds"] as const)[i]!)} <input type="range" min="0" max="9" value="${drums[i]}" data-drum="${i}"> <output>${drums[i]}</output></label>`).join("") +
+      `<button type="button" class="gg-btn" data-turn="1">${t("mp.st.turn")} +1</button><button type="button" class="gg-btn" data-turn="-1">${t("mp.st.turn")} −1</button>
+       <button type="button" class="gg-btn" data-shift="1">${t("mp.st.shift")} ←</button><button type="button" class="gg-btn" data-shift="-1">${t("mp.st.shift")} →</button>`,
+    step(dt) {
+      if (!pending) return true;
+      phase += dt * 2.5;
+      if (phase >= 1) {
+        phase = 0;
+        const sgn = Math.sign(pending);
+        result = (result + sgn * N() * 10 ** shift + 1e8) % 1e8;
+        turnsReg = (turnsReg + sgn * 10 ** shift + 1e4) % 1e4;
+        pending -= sgn;
+        if (!pending) return true;
+      }
+    },
+    reset() { result = 0; turnsReg = 0; pending = 0; phase = 0; shift = 0; },
+    input(el) {
+      const i = (el as HTMLElement).dataset.drum;
+      if (i !== undefined) { drums[Number(i)] = drumTeethEngaged(Number(el.value)); el.parentElement!.querySelector("output")!.textContent = el.value; }
+    },
+    click(el) {
+      const tb = el.closest<HTMLElement>("[data-turn]");
+      const sb = el.closest<HTMLElement>("[data-shift]");
+      if (sb && !pending) shift = Math.max(0, Math.min(3, shift + Number(sb.dataset.shift)));
+      if (tb) { pending += Number(tb.dataset.turn); return true; }
+    },
+    solved: () => turnsReg > 0 && result === N() * turnsReg && turnsReg >= 10,
+    read: () => `N = ${N()} · ${t("mp.st.shiftWord")} = ${shift} · ${t("mp.st.turns")} = ${turnsReg} · ${t("mp.st.result")} = ${result}` + (result === N() * turnsReg && turnsReg ? ` = ${N()} × ${turnsReg} ✓` : ""),
+    draw(c) {
+      const { ctx, P } = c;
+      digitBoxes(c, result, 8, 34, t("mp.st.result"));
+      // Tamburlar: taşıyıcı kayması kadar sola
+      const top = 80, len = 135;
+      for (let i = 0; i < 3; i++) {
+        const x = COLX(i + shift);
+        const k = drums[i]!;
+        ctx.fillStyle = P.face; ctx.fillRect(x - 16, top, 32, len);
+        ctx.strokeStyle = P.hi; ctx.lineWidth = 1.2; ctx.strokeRect(x - 16, top, 32, len);
+        // 9 diş: boyları 1..9 birim; dönme ile yatay kayar
+        for (let tIdx = 1; tIdx <= 9; tIdx++) {
+          const u = ((tIdx / 10 + phase) % 1);
+          const tx = x - 14 + u * 28;
+          const h = (len - 10) * (tIdx / 9);
+          c.line(tx, top + len - 5 - h, tx, top + len - 5, tIdx <= k ? P.lit : P.mid, 2);
+        }
+        // pinyon: k dişe değecek yükseklikte
+        const py = top + len - 5 - (len - 10) * ((k - 0.5) / 9);
+        ctx.fillStyle = P.red; ctx.fillRect(x + 18, py - 4, 10, 8);
+        c.line(x + 28, py, x + 28, 34 + 13, P.faint, 1);
+        c.text(String(k), x, top + len + 14, "center", P.strong, 12);
+      }
+      c.text(t("mp.st.drums"), COLX(2 + shift) - 26, top + len / 2, "right", P.mid, 10);
+      digitBoxes(c, turnsReg, 4, 270, t("mp.st.turns"));
+      if (pending) c.text(`${t("mp.st.turning")} (${pending > 0 ? "+" : "−"}${Math.abs(pending)})`, 20, 270, "left", P.red, 10);
+    },
+  };
+}
+
+/* ---------- Delikli kart (Jacquard) ve pimli silindir (müzik kutusu) ---------- */
+
+const NOTE_HZ = [261.63, 293.66, 329.63, 349.23, 392.0, 440.0, 493.88, 523.25];
+const NOTE_NAMES = ["C", "D", "E", "F", "G", "A", "B", "C′"];
+/** Geleneksel ezgi (kamu malı): "Twinkle Twinkle Little Star" ilk dizesi. */
+const TWINKLE = [0, 0, 4, 4, 5, 5, 4, -1, 3, 3, 2, 2, 1, 1, 0, -1];
+
+function cards(host: HTMLElement, mode: "weave" | "music", onSolved?: () => void): Handle {
+  const rows = mode === "weave" ? 8 : 16;
+  const cols = 8;
+  let grid: boolean[][] = mode === "weave"
+    ? CARD_PRESETS.twill!.map((r) => [...r])
+    : TWINKLE.map((n) => Array.from({ length: cols }, (_, c) => c === n));
+  let cur = -1;
+  let timer = 0;
+  let audio: AudioContext | null = null;
+  const presets = mode === "weave"
+    ? Object.keys(CARD_PRESETS).map((k) => `<option value="${k}"${k === "twill" ? " selected" : ""}>${t(`mp.cd.p.${k}` as "mp.cd.p.plain")}</option>`).join("") + `<option value="clear">${t("mp.cd.clear")}</option>`
+    : `<option value="twinkle">${t("mp.cd.p.twinkle")}</option><option value="clear">${t("mp.cd.clear")}</option>`;
+  host.innerHTML = `
+    <p class="mp-lead">${t(mode === "weave" ? "mp.cd.leadWeave" : "mp.cd.leadMusic")}</p>
+    <div class="cd-wrap">
+      <div><p class="gg-note">${t(mode === "weave" ? "mp.cd.card" : "mp.cd.drum")}</p><div class="cd-grid" style="grid-template-columns:repeat(${cols},1fr)" role="grid"></div></div>
+      ${mode === "weave" ? `<div><p class="gg-note">${t("mp.cd.cloth")}</p><canvas class="cd-cloth" width="480" height="160" role="img" aria-label="${t("mp.cd.cloth")}"></canvas></div>` : ""}
+    </div>
+    <div class="sm-controls">
+      <button type="button" class="gg-btn" data-run>${t(mode === "weave" ? "mp.cd.runWeave" : "mp.cd.runMusic")}</button>
+      <label class="ws-field">${t("mp.cd.preset")} <select data-preset>${presets}</select></label>
+    </div>
+    <p class="sm-read" data-read aria-live="polite"></p>`;
+  const gridEl = host.querySelector<HTMLElement>(".cd-grid")!;
+  const read = host.querySelector<HTMLElement>("[data-read]")!;
+  const cloth = host.querySelector<HTMLCanvasElement>(".cd-cloth");
+  const renderGrid = () => {
+    gridEl.innerHTML = (mode === "music" ? NOTE_NAMES.map((n) => `<span class="cd-head">${n}</span>`).join("") : "") +
+      grid.map((row, r) => row.map((on, c) => `<button type="button" class="cd-cell${on ? " on" : ""}${r === cur ? " cur" : ""}" data-r="${r}" data-c="${c}" aria-pressed="${on}" aria-label="${r + 1}, ${c + 1}"></button>`).join("")).join("");
+  };
+  const drawCloth = (upto: number) => {
+    if (!cloth) return;
+    const ctx = cloth.getContext("2d")!;
+    const P = paletteOf(host);
+    const w = weave(grid, 3);
+    const cw = cloth.width / w[0]!.length, ch = cloth.height / w.length;
+    ctx.fillStyle = P.card; ctx.fillRect(0, 0, cloth.width, cloth.height);
+    w.forEach((row, r) => {
+      if (r > upto) return;
+      row.forEach((up, c) => {
+        ctx.fillStyle = up ? P.lit : P.blue;
+        ctx.fillRect(c * cw + 1, r * ch + 1, cw - 2, ch - 2);
+      });
+    });
+  };
+  const status = () => {
+    const holes = grid.flat().filter(Boolean).length;
+    read.textContent = mode === "weave" ? `${t("mp.cd.holes")}: ${holes} · ${t("mp.cd.rows")}: ${rows}` + (cur >= 0 ? ` · ${t("mp.cd.row")} ${cur + 1}` : "")
+      : `${t("mp.cd.pins")}: ${holes}` + (cur >= 0 ? ` · ${t("mp.cd.step")} ${cur + 1}/${rows}` : "");
+  };
+  const stop = () => { clearTimeout(timer); timer = 0; cur = -1; renderGrid(); drawCloth(rows); status(); };
+  const tone = (hz: number) => {
+    if (!audio) return;
+    const o = audio.createOscillator(), g = audio.createGain();
+    o.type = "triangle"; o.frequency.value = hz;
+    g.gain.setValueAtTime(0.18, audio.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.5);
+    o.connect(g).connect(audio.destination);
+    o.start(); o.stop(audio.currentTime + 0.5);
+  };
+  const run = () => {
+    cur++;
+    if (cur >= rows) { stop(); onSolved?.(); return; }
+    renderGrid(); drawCloth(cur); status();
+    if (mode === "music") grid[cur]!.forEach((on, c) => on && tone(NOTE_HZ[c]!));
+    timer = window.setTimeout(run, mode === "music" ? 300 : 260);
+  };
+  host.addEventListener("click", (e) => {
+    const el = e.target as HTMLElement;
+    const cell = el.closest<HTMLElement>(".cd-cell");
+    if (cell) {
+      const r = Number(cell.dataset.r), c = Number(cell.dataset.c);
+      grid[r]![c] = !grid[r]![c];
+      renderGrid(); drawCloth(timer ? cur : rows); status();
+    }
+    if (el.closest("[data-run]")) {
+      if (timer) { stop(); return; }
+      if (mode === "music" && typeof AudioContext !== "undefined") { audio ??= new AudioContext(); void audio.resume(); }
+      cur = -1; run();
+    }
+  });
+  host.addEventListener("change", (e) => {
+    const el = e.target as HTMLSelectElement;
+    if (!el.matches("[data-preset]")) return;
+    stop();
+    if (el.value === "clear") grid = grid.map((r) => r.map(() => false));
+    else if (el.value === "twinkle") grid = TWINKLE.map((n) => Array.from({ length: cols }, (_, c) => c === n));
+    else grid = CARD_PRESETS[el.value]!.map((r) => [...r]);
+    renderGrid(); drawCloth(rows); status();
+  });
+  renderGrid(); drawCloth(rows); status();
+  return { destroy() { clearTimeout(timer); void audio?.close(); } };
 }

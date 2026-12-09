@@ -89,3 +89,21 @@ describe("Fuze", () => {
     expect(fuseeRadius(1)).toBeCloseTo(2, 12);
   });
 });
+
+import { multiplyPlan, weave, CARD_PRESETS } from "../src/engine/masterpieces";
+describe("Kademeli tambur", () => {
+  it("çarpma = kaydır + tekrarlı toplama", () => {
+    for (const [n, m] of [[23, 4], [125, 37], [999, 909]]) {
+      const r = multiplyPlan(n, m);
+      expect(r.result).toBe(n * m);
+      expect(r.turns).toBe(String(m).split("").reduce((a, c) => a + Number(c), 0));
+    }
+  });
+});
+describe("Delikli kart", () => {
+  it("dokuma deseni kartı tekrarlar", () => {
+    const w = weave(CARD_PRESETS.twill!, 3);
+    expect(w[0]!.length).toBe(24);
+    expect(w[2]![9]).toBe(CARD_PRESETS.twill![2]![1]);
+  });
+});

@@ -158,3 +158,35 @@ export const springTorque = (u: number) => 1 - 0.5 * u;
 export const fuseeRadius = (u: number, rMin = 1) => rMin / springTorque(u);
 /** Çıkış torku (göreli). Fuze yoksa yarıçap sabit rMin. */
 export const fuseeOutput = (u: number, withFusee: boolean) => springTorque(u) * (withFusee ? fuseeRadius(u) : 1);
+
+/* ---------- Kademeli tambur ---------- */
+
+/** Tamburda 9 diş vardır, boyları farklıdır. Pinyon k konumunda durursa bir tur k dişe değer: k ekler. */
+export const drumTeethEngaged = (k: number) => Math.max(0, Math.min(9, Math.round(k)));
+
+/** n × m: çarpanın her hanesi için taşıyıcı kaydırılır ve o hane kadar krank çevrilir. */
+export function multiplyPlan(n: number, m: number) {
+  const plan: { shift: number; turns: number }[] = [];
+  let result = 0;
+  let turns = 0;
+  String(m).split("").reverse().forEach((ch, shift) => {
+    const k = Number(ch);
+    if (k) plan.push({ shift, turns: k });
+    result += n * k * 10 ** shift;
+    turns += k;
+  });
+  return { plan, result, turns };
+}
+
+/* ---------- Delikli kart / pimli silindir ---------- */
+
+/** Kart satırı: true = delik. Delik olan kanca ipliği kaldırır: çözgü (warp) üstte görünür. */
+export function weave(cards: boolean[][], repeatX = 1) {
+  return cards.map((row) => Array.from({ length: row.length * repeatX }, (_, i) => row[i % row.length]!));
+}
+
+export const CARD_PRESETS: Record<string, boolean[][]> = {
+  plain: Array.from({ length: 8 }, (_, r) => Array.from({ length: 8 }, (_, c) => (r + c) % 2 === 0)),
+  twill: Array.from({ length: 8 }, (_, r) => Array.from({ length: 8 }, (_, c) => (c - r + 8) % 4 < 2)),
+  diamond: Array.from({ length: 8 }, (_, r) => Array.from({ length: 8 }, (_, c) => Math.abs(c - 3.5) + Math.abs(r - 3.5) < 3.5 && Math.abs(c - 3.5) + Math.abs(r - 3.5) > 1.5)),
+};
