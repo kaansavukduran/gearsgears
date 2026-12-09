@@ -155,7 +155,7 @@ let mounted: { destroy(): void }[] = [];
 
 function mountStationFigure(id: string) {
   const mpHost = document.getElementById("station-mp");
-  if (mpHost && MASTERPIECE[id]) mounted.push(mountMasterpiece(mpHost, MASTERPIECE[id]!));
+  if (mpHost && MASTERPIECE[id]) mounted.push(mountMasterpiece(mpHost, MASTERPIECE[id]!, undefined, pick(stationById(id)!.name)));
   const host = document.getElementById("station-fig");
   const fig = presetFor(id);
   if (!host || !fig) return;

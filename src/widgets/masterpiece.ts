@@ -31,20 +31,57 @@ export const MASTERPIECE: Record<string, Masterpiece> = {
 };
 
 type Handle = { destroy(): void };
+/** 2B aracın o anki durumu; 3B model bununla sürülür. */
+export type Live = Record<string, unknown> & { read?: string };
+type Pub = (s: Live) => void;
 
-export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?: () => void): Handle {
+const TITLE_KEY: Record<Masterpiece, string> = {
+  pascaline: "Pascaline", difference: "Difference Engine", integrator: "Integrator", chariot: "South-pointing chariot",
+  antikythera: "Antikythera", fusee: "Fusee", stepped: "Stepped drum", weave: "Jacquard", musicbox: "Music box", tide: "Tide predictor",
+};
+
+export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?: () => void, title?: string): Handle {
   host.classList.add("mp");
+  host.innerHTML = `<div class="mp-gl"></div><div class="mp-ui"></div>`;
+  const glHost = host.querySelector<HTMLElement>(".mp-gl")!;
+  const ui = host.querySelector<HTMLElement>(".mp-ui")!;
+  let state: Live = {};
+  let dirty = true;
+  let gl: { destroy(): void; wake(): void } | null = null;
+  let dead = false;
+  const pub: Pub = (s) => { state = s; dirty = true; gl?.wake(); };
+  const inner = mountInner(ui, kind, onSolved, pub);
+  const label = title ?? TITLE_KEY[kind];
+  if (typeof IntersectionObserver !== "undefined") {
+    glHost.innerHTML = `<p class="gg-note">${t("p3d.loading")}</p>`;
+    Promise.all([import("../three/mount3d"), import("../three/masters3d")]).then(([pl, ms]) => {
+      if (dead) return;
+      if (!pl.webglOk()) { glHost.remove(); return; }
+      const model = ms.buildMaster3D(kind, label);
+      gl = pl.mountScene(glHost, {
+        root: model.root, center: model.center, size: model.size, pickables: model.pickables,
+        timed: false, explodable: false,
+        step(dt) { const d = dirty; dirty = false; return model.apply(state, dt) || d; },
+        readout: () => state.read ?? "",
+        dispose: () => model.dispose(),
+      }, { fig: t("iso.vgl"), title: label });
+    }).catch((err) => { console.error(err); glHost.remove(); });
+  } else glHost.remove();
+  return { destroy() { dead = true; inner.destroy(); gl?.destroy(); } };
+}
+
+function mountInner(host: HTMLElement, kind: Masterpiece, onSolved: (() => void) | undefined, pub: Pub): Handle {
   switch (kind) {
-    case "pascaline": return pascaline(host, onSolved);
-    case "difference": return difference(host, onSolved);
-    case "integrator": return canvasWidget(host, integratorSpec(), onSolved);
-    case "chariot": return canvasWidget(host, chariotSpec(), onSolved);
-    case "antikythera": return canvasWidget(host, antikytheraSpec(), onSolved);
-    case "fusee": return canvasWidget(host, fuseeSpec(), onSolved);
-    case "stepped": return canvasWidget(host, steppedSpec(), onSolved);
-    case "weave": return cards(host, "weave", onSolved);
-    case "musicbox": return cards(host, "music", onSolved);
-    case "tide": return canvasWidget(host, tideSpec(), onSolved);
+    case "pascaline": return pascaline(host, onSolved, pub);
+    case "difference": return difference(host, onSolved, pub);
+    case "integrator": return canvasWidget(host, integratorSpec(), onSolved, pub);
+    case "chariot": return canvasWidget(host, chariotSpec(), onSolved, pub);
+    case "antikythera": return canvasWidget(host, antikytheraSpec(), onSolved, pub);
+    case "fusee": return canvasWidget(host, fuseeSpec(), onSolved, pub);
+    case "stepped": return canvasWidget(host, steppedSpec(), onSolved, pub);
+    case "weave": return cards(host, "weave", onSolved, pub);
+    case "musicbox": return cards(host, "music", onSolved, pub);
+    case "tide": return canvasWidget(host, tideSpec(), onSolved, pub);
   }
 }
 
@@ -60,7 +97,7 @@ function wheelSvg(d: number) {
   return `<svg viewBox="-22 -22 44 44" class="pc-svg" aria-hidden="true"><g class="pc-rot" style="transform:rotate(${-d * 36}deg)"><circle r="20" class="pc-rim"/>${spokes}<line x1="0" y1="0" x2="0" y2="-20" class="pc-mark"/></g><circle r="3" class="pc-hub"/></svg>`;
 }
 
-function pascaline(host: HTMLElement, onSolved?: () => void): Handle {
+function pascaline(host: HTMLElement, onSolved: (() => void) | undefined, pub: Pub): Handle {
   const N = 4;
   let digits = toDigits(0, N);
   let queue: CarryStep[] = [];
@@ -96,6 +133,7 @@ function pascaline(host: HTMLElement, onSolved?: () => void): Handle {
     }).join("");
     const v = digitsValue(digits);
     read.textContent = `${t("mp.pc.value")}: ${v}` + (comp ? ` · ${t("mp.pc.compWin")}: ${digitsValue(ninesComplement(digits))}` : "") + (log.length ? ` · ${log.slice(-3).join(" · ")}` : "");
+    pub({ digits: [...digits], carry, read: `${t("mp.pc.value")}: ${v}` });
   };
   const tick = () => {
     const s = queue.shift();
@@ -132,7 +170,7 @@ function pascaline(host: HTMLElement, onSolved?: () => void): Handle {
 
 /* ---------- Fark Makinesi ---------- */
 
-function difference(host: HTMLElement, onSolved?: () => void): Handle {
+function difference(host: HTMLElement, onSolved: (() => void) | undefined, pub: Pub): Handle {
   let poly: PolyId = "square";
   let cols: number[] = [];
   let x = 0;
@@ -164,6 +202,7 @@ function difference(host: HTMLElement, onSolved?: () => void): Handle {
     const f = POLYS[poly].f;
     tableEl.innerHTML = rows.slice(-8).map((r) => `<li><code>x=${r.x}</code> <b>${r.v}</b> ${r.v === f(r.x) ? "✓" : "✗"}</li>`).join("");
     read.textContent = `${t("mp.de.read")} ${POLYS[poly].label}, x = ${x}. ${t("mp.de.adds")}: ${x * (cols.length - 1)}.`;
+    pub({ cols: [...cols], x, read: `${POLYS[poly].label} · x = ${x} · f(x) = ${cols[0]}` });
   };
   const crank = (n: number) => {
     if (n <= 0) { flash = -1; render(); timer = 0; return; }
@@ -212,9 +251,11 @@ type Spec = {
   click?(el: HTMLElement): boolean | void;
   noPlay?: boolean;
   solved?(): boolean;
+  /** 3B model için durum. */
+  live?(): Live;
 };
 
-function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Handle {
+function canvasWidget(host: HTMLElement, spec: Spec, onSolved: (() => void) | undefined, pub: Pub): Handle {
   host.innerHTML = `<p class="mp-lead">${spec.lead}</p><div class="ws-canvas"><canvas role="img" aria-label="${spec.lead.replace(/"/g, "&quot;")}"></canvas></div>
     <div class="sm-controls">${spec.noPlay ? "" : `<button type="button" class="gg-btn" data-play>${t("ws.play")}</button>`}<button type="button" class="gg-btn" data-reset>${t("mp.reset")}</button>${spec.controls}</div>
     <p class="sm-read" data-read aria-live="off"></p>`;
@@ -247,6 +288,7 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Han
     ctx.fillRect(0, 0, spec.W, spec.H);
     spec.draw(c);
     read.textContent = spec.read();
+    pub({ ...spec.live?.(), read: read.textContent });
     if (!solvedOnce && spec.solved?.()) { solvedOnce = true; onSolved?.(); }
   };
   const resize = () => {
@@ -314,6 +356,10 @@ function integratorSpec(): Spec {
     reset() { x = 0; pts = integrate(mode, 0); },
     input(el) { if (el.matches("[data-mode]")) { mode = el.value as IntegratorMode; this.reset(); } },
     solved: () => x >= xMax() - 1e-9,
+    live() {
+      const step = Math.max(1, Math.floor(pts.length / 300));
+      return { mode, x, y: state().y, xMax: xMax(), wheels: mode === "decay" ? [-state().y] : [state().y, yPrime()], pts: pts.filter((_, i) => i % step === 0 || i === pts.length - 1).map((q) => [q.x, q.y]) };
+    },
     read() {
       const s = state();
       const ex = exactOf(mode, s.x);
@@ -401,6 +447,7 @@ function chariotSpec(): Spec {
       if (el.matches("[data-err]")) { errPct = Number(el.value); el.parentElement!.querySelector("output")!.textContent = `${errPct} %`; }
     },
     solved: () => dist > 400 && errPct === 0 && Math.abs(deviation()) < 0.5,
+    live: () => ({ heading: p.heading, pointer: pointerWorld(p), dist, steer }),
     read() {
       const h = ((((p.heading * 180) / Math.PI) % 360) + 360) % 360;
       return `${t("mp.ch.heading")}: ${h.toFixed(0)}° · ${t("mp.ch.dev")}: ${(Math.abs(deviation()) < 0.05 ? 0 : deviation()).toFixed(1)}° · ${t("mp.ch.dist")}: ${dist.toFixed(0)}`;
@@ -493,6 +540,7 @@ function antikytheraSpec(): Spec {
       }
     },
     solved: () => years >= 19,
+    live() { const s = antikytheraAt(years); return { years, sun: s.sun, moon: s.moon, phase: s.phase, metonic: s.metonic, saros: s.saros }; },
     read() {
       const s = antikytheraAt(years);
       const e = eclipseAt(s.month);
@@ -560,6 +608,7 @@ function fuseeSpec(): Spec {
     reset() { u = 0; spin = 0; },
     input(el) { if (el.matches("[data-fusee]")) { withFusee = (el as HTMLInputElement).checked; this.reset(); } },
     solved: () => u >= 1 && withFusee,
+    live: () => ({ u, withFusee, spin }),
     read: () => `${t("mp.fu.unwound")}: ${(u * 100).toFixed(0)} % · ${t("mp.fu.spring")}: ${springTorque(u).toFixed(2)} · ${t("mp.fu.out")}: ${fuseeOutput(u, withFusee).toFixed(2)}`,
     draw(c) {
       const { ctx, P } = c;
@@ -664,6 +713,7 @@ function steppedSpec(): Spec {
       if (tb) { pending += Number(tb.dataset.turn); return true; }
     },
     solved: () => turnsReg > 0 && result === N() * turnsReg && turnsReg >= 10,
+    live: () => ({ drums: [...drums], shift, result, turnsReg, phase, pending }),
     read: () => `N = ${N()} · ${t("mp.st.shiftWord")} = ${shift} · ${t("mp.st.turns")} = ${turnsReg} · ${t("mp.st.result")} = ${result}` + (result === N() * turnsReg && turnsReg ? ` = ${N()} × ${turnsReg} ✓` : ""),
     draw(c) {
       const { ctx, P } = c;
@@ -702,7 +752,7 @@ const NOTE_NAMES = ["C", "D", "E", "F", "G", "A", "B", "C′"];
 /** Geleneksel ezgi (kamu malı): "Twinkle Twinkle Little Star" ilk dizesi. */
 const TWINKLE = [0, 0, 4, 4, 5, 5, 4, -1, 3, 3, 2, 2, 1, 1, 0, -1];
 
-function cards(host: HTMLElement, mode: "weave" | "music", onSolved?: () => void): Handle {
+function cards(host: HTMLElement, mode: "weave" | "music", onSolved: (() => void) | undefined, pub: Pub): Handle {
   const rows = mode === "weave" ? 8 : 16;
   const cols = 8;
   let grid: boolean[][] = mode === "weave"
@@ -751,6 +801,7 @@ function cards(host: HTMLElement, mode: "weave" | "music", onSolved?: () => void
     const holes = grid.flat().filter(Boolean).length;
     read.textContent = mode === "weave" ? `${t("mp.cd.holes")}: ${holes} · ${t("mp.cd.rows")}: ${rows}` + (cur >= 0 ? ` · ${t("mp.cd.row")} ${cur + 1}` : "")
       : `${t("mp.cd.pins")}: ${holes}` + (cur >= 0 ? ` · ${t("mp.cd.step")} ${cur + 1}/${rows}` : "");
+    pub({ grid: grid.map((r) => [...r]), cur, read: read.textContent });
   };
   const stop = () => { clearTimeout(timer); timer = 0; cur = -1; renderGrid(); drawCloth(rows); status(); };
   const tone = (hz: number) => {
@@ -816,6 +867,7 @@ function tideSpec(): Spec {
       if (el.matches("[data-speed]")) { speed = Number(el.value); el.parentElement!.querySelector("output")!.textContent = el.value; }
     },
     solved: () => tH >= beatPeriod(TIDE[0].period, TIDE[1].period),
+    live: () => ({ amps: [...amps], tH }),
     read: () => `${t("mp.td.day")} ${(tH / 24).toFixed(1)} · ${t("mp.td.level")} ${tideLevel(tH, amps).toFixed(2)} · ${t("mp.td.beat")} ${(beatPeriod(TIDE[0].period, TIDE[1].period) / 24).toFixed(2)} ${t("mp.td.days")}`,
     draw(c) {
       const { ctx, P } = c;
