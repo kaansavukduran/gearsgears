@@ -32,7 +32,7 @@ Başyapıt kabul ölçütleri (§6):
 
 | İstasyon | Ölçüt | Durum |
 |---|---|---|
-| Antikythera | Ay dizisi 64/38 · 48/24 · 127/32 = 254/19; Meton 235 ay = 19 yıl; Saros deseni 223 ayda tekrar eder | CONFIRMED (test). Tutulma işaretleri basit düğüm modelidir, gerçek yazıt değildir. "Bilinen bir tutulma tarihi" ölçütü OPEN. |
+| Antikythera | Ay dizisi 64/38 · 48/24 · 127/32 = 254/19; Meton 235 ay = 19 yıl; Saros deseni 223 ayda tekrar eder | CONFIRMED (test). Tutulma işaretleri basit düğüm modelidir, gerçek yazıt değildir. "Bilinen bir tutulma tarihi": CONFIRMED (test). Kaynak: Freeth 2014, PLOS ONE 9(7): e103275 (PMC4116162; metin okundu): FM1 = −204 May 12 (MÖ 205). Model MÖ 208 Şubat 16 tam ay tutulmasına eşlenir (FM1'den 40 ay önce); MÖ 207 Temmuz 17 parçalı güneş tutulmasını ayar olmadan öngörür (ay −22). Kadran glifleriyle ay ay karşılaştırma yapılmadı (OPEN). |
 | Güneyi gösteren araba | Oran doğruysa figür sapması 0; oran hatasında kayma | CONFIRMED (test) |
 | Kule saati | 12:1 akrep dizisi (36/12 · 48/12) | CONFIRMED (önayar) |
 | Pascaline | 999 + 1 = 1000, elde zinciri birler→onlar→yüzler→binler | CONFIRMED (test, ekran görüntüsü) |

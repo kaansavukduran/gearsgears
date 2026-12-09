@@ -336,5 +336,8 @@
   "part.paperDrum": "Kâğıt tamburu",
   "ws.gl": "3B önizleme",
   "ws.glClose": "3B'yi kapat",
-  "ws.glEmpty": "Önce tahtaya bir parça yerleştir."
+  "ws.glEmpty": "Önce tahtaya bir parça yerleştir.",
+  "mp.ak.date": "dolunay ≈",
+  "mp.ak.bc": "MÖ",
+  "mp.ak.epoch": "Dönem: Freeth 2014 (FM1 = MÖ 205, 12 Mayıs; Jülyen takvimi). Model MÖ 208, 16 Şubat tam ay tutulmasına eşlenir; MÖ 207, 17 Temmuz parçalı güneş tutulmasını kendisi öngörür."
 }

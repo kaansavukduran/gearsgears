@@ -1,5 +1,5 @@
 // Başyapıt figürleri: Pascaline, Fark Makinesi, integratör, güneyi gösteren araba, Antikythera.
-import { t } from "../i18n";
+import { t, getLang } from "../i18n";
 import { whenNearAndIdle } from "../three/defer";
 import { paletteOf, type Palette } from "../workshop/render";
 import {
@@ -7,7 +7,7 @@ import {
   diffColumns, diffStep, POLYS, type PolyId,
   integrate, exactOf, type IntegratorMode,
   chariotStep, pointerWorld, type Pose,
-  antikytheraAt, eclipseAt, MONTHS_PER_YEAR,
+  antikytheraAt, eclipseAt, MONTHS_PER_YEAR, sarosMonthDate,
   springTorque, fuseeRadius, fuseeOutput,
   drumTeethEngaged, weave, CARD_PRESETS,
   TIDE, tideLevel, beatPeriod,
@@ -535,7 +535,7 @@ function antikytheraSpec(): Spec {
   };
   return {
     W: 600, H: 300,
-    lead: t("mp.ak.lead"),
+    lead: `${t("mp.ak.lead")} ${t("mp.ak.epoch")}`,
     controls: `<button type="button" class="gg-btn" data-month="-1">−1 ${t("mp.ak.month")}</button><button type="button" class="gg-btn" data-month="1">+1 ${t("mp.ak.month")}</button>
       <label class="ws-field">${t("mp.ak.speed")} <input type="range" min="0.1" max="4" step="0.1" value="1" data-speed> <output>1.0</output></label>`,
     step(dt) { years += dt * speed; },
@@ -554,7 +554,11 @@ function antikytheraSpec(): Spec {
       const s = antikytheraAt(years);
       const e = eclipseAt(s.month);
       const ecl = [e.solar ? t("mp.ak.solar") : "", e.lunar ? t("mp.ak.lunar") : ""].filter(Boolean).join(", ") || t("mp.ak.none");
-      return `${t("mp.ak.year")} ${years.toFixed(2)} · ${t("mp.ak.month")} ${s.month} · Meton ${s.metonic + 1}/235 · Saros ${s.saros + 1}/223 · ${ecl}`;
+      const d = sarosMonthDate(s.month);
+      // Ay adı: Jülyen takvimi; Intl yalnız ad için (yıl kullanılmaz).
+      const mon = new Intl.DateTimeFormat(getLang(), { month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2000, d.m - 1, 1)));
+      const date = getLang() === "tr" ? `${t("mp.ak.bc")} ${1 - d.y}, ${d.d} ${mon}` : `${d.d} ${mon} ${1 - d.y} ${t("mp.ak.bc")}`;
+      return `${t("mp.ak.year")} ${years.toFixed(2)} · ${t("mp.ak.month")} ${s.month} · ${t("mp.ak.date")} ${date} · Meton ${s.metonic + 1}/235 · Saros ${s.saros + 1}/223 · ${ecl}`;
     },
     draw(c) {
       const { ctx, P } = c;

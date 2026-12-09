@@ -4,7 +4,7 @@ import {
   diffColumns, diffStep, POLYS,
   integrate, exactOf,
   chariotStep, pointerWorld, type Pose,
-  MOON_PER_YEAR, antikytheraAt, eclipseAt,
+  MOON_PER_YEAR, antikytheraAt, eclipseAt, sarosMonthDate, julianDate, SAROS_FM1_JD, SYNODIC_DAYS,
 } from "../src/engine/masterpieces";
 
 describe("Pascaline", () => {
@@ -115,4 +115,23 @@ describe("Gelgit makinesi", () => {
     expect(tideLevel(3, a)).toBeCloseTo(tideLevel(3 + TIDE[0].period, a), 9);
   });
   it("M2 + S2 vurusu ≈ 14.77 gün", () => expect(beatPeriod(12.4206, 12) / 24).toBeCloseTo(14.77, 2));
+});
+
+describe("Antikythera dönemi (Freeth 2014, PMC4116162)", () => {
+  it("FM1 = -204 Mayıs 12 (MÖ 205)", () => {
+    expect(sarosMonthDate(0)).toEqual({ y: -204, m: 5, d: 12 });
+  });
+  it("eşleme ay tutulması: -207 Şubat 16, kadrandan 40 ay önce", () => {
+    const d = sarosMonthDate(-40);
+    expect([d.y, d.m]).toEqual([-207, 2]);
+    expect(Math.abs(d.d - 16)).toBeLessThanOrEqual(1);
+    expect(eclipseAt(-40).lunar).toBe(true);
+  });
+  it("model, ayarlanmadan -206 Temmuz 17 güneş tutulmasını öngörür (ay −22)", () => {
+    const t = SAROS_FM1_JD - 22 * SYNODIC_DAYS - SYNODIC_DAYS / 2; // ay −22'nin yeni ayı
+    const d = julianDate(t);
+    expect([d.y, d.m]).toEqual([-206, 7]);
+    expect(Math.abs(d.d - 17)).toBeLessThanOrEqual(1);
+    expect(eclipseAt(-22).solar).toBe(true);
+  });
 });

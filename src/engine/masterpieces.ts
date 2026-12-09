@@ -122,7 +122,37 @@ export const MONTHS_PER_YEAR = 235 / 19;
 export const DRACONIC_PER_MONTH = 242 / 223;
 const SOLAR_LIMIT = (15.4 * Math.PI) / 180;
 const LUNAR_LIMIT = (12.2 * Math.PI) / 180;
-const NODE0 = 0.35;
+/**
+ * Dönem (epoch): Freeth 2014, PLOS ONE 9(7): e103275 (PMC4116162): "FM1 at -204 May-12" (MÖ 205),
+ * eşleme tutulmaları "total lunar eclipse of -207 Feb-16" ve "partial solar eclipse of -206 Jul-17".
+ * Burada ay 0'ın dolunayı FM1'dir. -207 Şub 16, FM1'den 40 kavuşum ayı öncedir (−39.97).
+ * Düğüm evresi bu ay tutulmasına eşlenir: ay −40'ın dolunayı düğüm üstünde. Güneş tutulması (ay −22'nin
+ * yeni ayı, −22.50) modelden kendiliğinden çıkar; testte doğrulanır.
+ */
+const NODE0 = (((79 * Math.PI * DRACONIC_PER_MONTH) % Math.PI) + Math.PI) % Math.PI;
+/** Ortalama kavuşum ayı, gün. */
+export const SYNODIC_DAYS = 29.530588853;
+/** FM1: -204 Mayıs 12 (Jülyen takvimi, astronomik yıl), Jülyen gün sayısı (öğlen değil, gün başı). */
+export const SAROS_FM1_JD = julianDay(-204, 5, 12);
+
+/** Jülyen takviminden (astronomik yıl: 0 = MÖ 1) Jülyen gün sayısı. */
+export function julianDay(y: number, m: number, d: number): number {
+  if (m <= 2) { y -= 1; m += 12; }
+  return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + d - 1524.5;
+}
+/** Jülyen gün sayısından Jülyen takvimi tarihi (astronomik yıl). */
+export function julianDate(jd: number): { y: number; m: number; d: number } {
+  const z = Math.floor(jd + 0.5);
+  const b = z + 1524;
+  const c = Math.floor((b - 122.1) / 365.25);
+  const dd = Math.floor(365.25 * c);
+  const e = Math.floor((b - dd) / 30.6001);
+  const d = b - dd - Math.floor(30.6001 * e);
+  const m = e < 14 ? e - 1 : e - 13;
+  return { y: m > 2 ? c - 4716 : c - 4715, m, d };
+}
+/** Kadran ayı k'nın dolunay tarihi (yaklaşık, ortalama ay ile; ±1 gün). */
+export const sarosMonthDate = (k: number) => julianDate(SAROS_FM1_JD + k * SYNODIC_DAYS);
 
 /** Bir ay (lunation) içindeki tutulma olasılığı: yeni ayda Güneş, dolunayda Ay tutulması. */
 export function eclipseAt(month: number): { solar: boolean; lunar: boolean } {
