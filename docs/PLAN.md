@@ -1,141 +1,217 @@
-# GearsGears · Plan v0.1
+# GearsGears · Plan v0.2
 
-Tarih: 2026-12-09 · Durum: PROPOSED (henüz kod yok)
+Tarih: 2026-12-09 · Durum: PROPOSED (henüz kod yok) · Önceki sürüm: v0.1 (SUPERSEDED)
+
+## 0. v0.1'den farklar
+
+1. Arayüz iki dilli: Türkçe ve İngilizce.
+2. Uygulama GitHub Pages üzerinden tarayıcıda açılır. Kurulum gerekmez.
+3. İçerik **icat sırasına** göre ilerler. Basit makinelerden başlar, mekanik bilgisayarlarla biter.
+4. Atölye parçaları da icat sırasıyla açılır. Serbest mod tüm parçaları açar.
 
 ## 1. Karar
 
 Uygulama üç katmandan oluşur:
 
-1. **Atölye (Sandbox):** Kullanıcı bir delikli tahtaya (pegboard) mil takar, çark ekler, çarkları bağlar. Model her çarkın hızını ve yönünü anında hesaplar.
-2. **Dersler:** Her ders tek bir mekanizmayı öğretir. Ders sonunda kullanıcı o mekanizmayı Atölye'de kendisi kurar.
-3. **Makineler:** Tarihsel makinelerin ayrıntılı, canlı izometrik çizimleri. Pascaline, Antikythera, saat, odometre ve diğerleri.
+1. **Zaman Çizgisi:** Ana menü. 6 çağ, 39 istasyon. Her istasyon bir makine ve o makinenin getirdiği yeni mekanizmadır.
+2. **Atölye (Sandbox):** Delikli tahtaya mil, çark, makara, kaldıraç eklenir. Model hızı, yönü ve kuvvet kazancını anında hesaplar.
+3. **Görevler:** Her istasyon bir görevle biter. Kullanıcı mekanizmayı Atölye'de kurar. Program sonucu otomatik kontrol eder.
 
-Ana fikir: **çark = ilkel program**. Her mekanizma bir programlama kavramına karşılık gelir (bölüm 3).
+Ana fikir: **makine = ilkel program**. Her mekanizma bir programlama kavramına karşılık gelir.
 
-Boyut (anatomy skill ölçeği): tüm uygulama **Epic** boyutundadır. Tahmini süre: 40+ saat. Bu yüzden iş fazlara bölünür. İlk teslim bir **Hero**: Pascaline figürü + temel Atölye.
+Boyut (anatomy skill ölçeği): **Epic**. Tahmini toplam süre: 150–200 saat. İş, her biri yayınlanabilen fazlara bölünür (bölüm 6).
 
-## 2. Teknik yapı
+## 2. İstasyon sayfası
+
+Her istasyon aynı yapıdadır:
+
+1. **Bağlam:** Kim, nerede, ne zaman, hangi sorunu çözdü.
+2. **Canlı figür:** İzometrik, hareketli, okuma değerli çizim. Kullanıcı kolu çevirir.
+3. **Nasıl çalışır:** 3–6 numaralı adım.
+4. **Programlama karşılığı:** Tek cümle. Örnek: "Elde mekanizması = `if (hane > 9)`."
+5. **Görev:** Atölye'de kurulacak küçük düzenek. Otomatik kontrol.
+6. **Kaynaklar:** Kaynak türü, kurum, yıl, bağlantı.
+
+Figür seviyesi iki türdür:
+
+- **Kart figürü** (anatomy "Figure", 40–80 parça, yaklaşık 1–3 saat): çoğu istasyon.
+- **Başyapıt** (anatomy "Hero", 80–150 parça, yaklaşık 3–6 saat): Antikythera, kule saati, Pascaline, Fark Makinesi, Diferansiyel Analizör.
+
+## 3. Zaman çizgisi (icat sırası)
+
+Tüm tarihler ASSUMED durumdadır. Faz 0'da birincil veya güçlü ikincil kaynakla doğrulanır. "Rivayet" işaretli olanlar tarihsel olarak tartışmalıdır. Sayfa bunu açıkça yazar.
+
+Atölye sütunu: o istasyonda açılan yeni parça.
+
+### Çağ 1 · Basit makineler (tarih öncesi – MÖ 1. bin)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 1 | Kaldıraç | Tarih öncesi | Moment: kuvvet × kol | Çarpma | Kaldıraç, destek |
+| 2 | Kama ve eğik düzlem | Tarih öncesi | Kuvvet yönünü değiştirme | Dönüştürme fonksiyonu | Rampa |
+| 3 | Yay matkabı | Neolitik | İleri-geri hareket → dönme | Giriş dönüştürücü | İp/kayış |
+| 4 | Tekerlek ve dingil | ~MÖ 3500 · Mezopotamya | Dönme, çevre = 2πr | Birim çevirme | Tekerlek, mil |
+| 5 | Çömlekçi çarkı | ~MÖ 3500 · Mezopotamya | Volan, eylemsizlik | Durum (state) tutma | Volan |
+| 6 | Şaduf | ~MÖ 2000 · Mısır, Mezopotamya | Karşı ağırlık | Denge, varsayılan değer | Ağırlık |
+| 7 | Makara | ~MÖ 9.–8. yy · Asur | Yön değiştirme; bileşik makara ile kuvvet kazancı | Çarpan zinciri | Makara |
+
+### Çağ 2 · Helenistik mühendislik ve dişlinin doğuşu (MÖ 3. yy – MS 1. yy)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 8 | Bocurgat (ırgat) | Antik | Kol + dingil kazancı | Ölçekleme | Krank kolu |
+| 9 | Arşimet vidası | MÖ 3. yy · Sirakuza/İskenderiye | Vida = sarmal eğik düzlem | Döngü (her tur bir adım) | Vida |
+| 10 | Ktesibios su saati | MÖ 3. yy · İskenderiye | Kremayer-pinyon; şamandıra regülatörü | Geri besleme döngüsü | Kremayer |
+| 11 | İlk dişli çarklar | MÖ 4.–3. yy · "Mekanik Problemler" | Çark çifti: oran ve ters yön | Çarpma, işaret değişimi | Düz çark, ara çark |
+| 12 | Saqiya (dişli su dolabı) | MÖ 3.–2. yy | Dik açılı aktarım (fener ve taç çark) | Eksen = veri yolu değişimi | Taç çark |
+| 13 | Antikythera düzeneği | MÖ 2.–1. yy · Rodos? | Bileşik dizi, pim-yarık, takvim döngüleri (Metonik 235 ay, Saros 223 ay) | Takvim = çok haneli sayaç; tahmin fonksiyonu | Bileşik mil |
+| 14 | Vitruvius su değirmeni | MÖ 1. yy · Roma | Güç aktarımı, hız artırma | Güç kaynağı + iletim | Su çarkı (giriş) |
+| 15 | Kamlı su çekici | ~MÖ 1. yy – MS 1. yy · Han Çin | Kam ve izleyici | Arama tablosu | Kam |
+| 16 | Heron odometresi | MS 1. yy · İskenderiye | Sonsuz vida, büyük oran; düşen çakıl = olay | Sayaç + olay tetikleme | Sonsuz vida |
+| 17 | Heron'un programlanabilir arabası | MS 1. yy · İskenderiye | İp sarılı tambur, pimler | Sıralı program | Pimli tambur |
+
+### Çağ 3 · Doğu ve İslam dünyası, Ortaçağ (MS 3. yy – 1300)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 18 | Güneyi gösteren araba | MS 3. yy · Çin, Ma Jun (rivayet) | Diferansiyel | `a − b` | Diferansiyel |
+| 19 | Su Song saat kulesi | 1088 · Kaifeng | Su ile çalışan eşapman | Saat sinyali | Su kepçeli çark |
+| 20 | Yel değirmeni (dikey) | 12. yy · Avrupa | Yöne dönen gövde, fren | Giriş koşullama | Fren |
+| 21 | El-Cezeri düzenekleri | 1206 · Cizre | Krank-biyel, kam mili, segment dişli | Kam mili = program sırası | Biyel, kam mili |
+
+### Çağ 4 · Saat ve ilk hesap makineleri (1300 – 1650)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 22 | Verge-foliot kule saati | ~1280–1300 · Avrupa | Eşapman, ağırlıkla sürüş, 12:1 akrep dizisi | Saat sinyali + bölücü | Eşapman, ağırlık |
+| 23 | De Dondi Astrarium | 1364 · Padova | Planet dişli, eliptik çark | Çok değişkenli model | Planet dizisi |
+| 24 | Yaylı saat ve fuze | 15. yy · Avrupa | Yay ile enerji; değişken yarıçap ile denkleme | Kompanzasyon | Yay, fuze |
+| 25 | Malta haçı (stopwork) | 17. yy · saatçilik | Sürekli → adımlı dönme | Adım sayacı | Malta haçı |
+| 26 | Schickard hesap saati | 1623 · Tübingen | Tek dişli elde | Taşma (overflow) | Sayaç tamburu |
+| 27 | Pascaline | 1642 · Paris/Rouen | Ağırlıklı elde (sautoir); 9'a tümleyen ile çıkarma | `if (hane > 9)`, negatif sayı | Elde kolu |
+
+### Çağ 5 · Hassasiyet ve hesap (1650 – 1850)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 28 | Sarkaçlı saat | 1656 · Huygens; çapa eşapman ~1670 | Sarkaç: T = 2π√(L/g) | Kararlı saat frekansı | Sarkaç |
+| 29 | Leibniz hesap makinesi | 1670'ler · Leibniz | Kademeli tambur | Çarpma = tekrarlı toplama | Kademeli tambur |
+| 30 | Orrery | ~1704–1713 · İngiltere | Gezegen oranları | Simülasyon | Eş eksenli miller |
+| 31 | Müzik kutusu | 1796 · Cenevre, Antoine Favre | Pimli silindir + tarak | Program = veri | Pimli silindir |
+| 32 | Jacquard tezgâhı | 1804 · Lyon | Delikli kart | Değiştirilebilir program | Kart okuyucu |
+| 33 | Arithmometre | 1820 · Thomas de Colmar | Ticari kademeli tambur | Seri üretim hesap | — |
+| 34 | Babbage Fark Makinesi | 1822 tasarım; No. 2, 1991 Science Museum | Sonlu farklar | Polinom tablosu, ardışık toplama | Fark sütunu |
+| 35 | Analitik Makine | 1837 tasarım; Lovelace notları 1843 | "Store" ve "mill" | Bellek + işlemci, döngü | — (yalnız figür) |
+
+### Çağ 6 · Analog hesabın zirvesi (1850 – 1950)
+
+| # | Makine | Tarih · yer | Yeni mekanizma | Programlama karşılığı | Atölye |
+|---|---|---|---|---|---|
+| 36 | Kelvin gelgit tahmin makinesi | 1872 · Glasgow | Makara-ip ile sinüs toplamı | Fourier toplamı | Krank-kızak (sinüs) |
+| 37 | Odhner çarklı hesap makinesi | 1870'ler · St. Petersburg | Değişken dişli çark (pinwheel) | Kompakt ALU | — |
+| 38 | Diferansiyel Analizör | 1931 · MIT, Vannevar Bush | Disk-tekerlek integratör | İntegral, diferansiyel denklem | İntegratör |
+| 39 | Curta | 1948 · Curt Herzstark | Cepte kademeli tambur | Son mekanik bilgisayar | — |
+
+Bonus bölüm (çağ dışı): **Bugün çarklar**. Bisiklet vitesi, araba diferansiyeli, mekanik kol saati.
+
+## 4. Teknik yapı
 
 | Katman | Seçim | Neden |
 |---|---|---|
-| Dil | TypeScript | Kit `iso-kit.ts` doğrudan kullanılır. |
-| Derleme | Vite, framework yok | Kit framework'süz çalışır. Bağımlılık az kalır. |
-| Model | `src/model/*.ts`, saf modüller | Çizim, hareket ve okuma değeri tek modelden gelir. Node'da test edilir. |
+| Dil | TypeScript | Anatomy kit `iso-kit.ts` doğrudan kullanılır. |
+| Derleme | Vite, framework yok | Statik çıktı verir. GitHub Pages ile uyumludur. |
+| Yönlendirme | Hash router (`#/station/pascaline`) | GitHub Pages'te 404 sorunu çıkmaz. |
+| Model | `src/model/*.ts`, saf modüller | Çizim, hareket ve okuma değeri tek modelden gelir. |
 | Çizim | anatomy kit, izometrik SVG | Makineler el yapımı alet gibi görünür. |
-| Atölye editörü | Üstten 2B görünüm + izometrik önizleme | Kurmak 2B'de kolaydır. İzometrik görünüm makineyi gösterir. |
-| Test | Vitest (model) + `capture.mjs`, `lines.mjs`, `--audit` (çizim) | Skill doğrulama adımları. |
-| Kayıt | `localStorage` + paylaşım kodu (URL içinde sıkıştırılmış JSON) | Sunucu gerekmez. |
+| Atölye editörü | Üstten 2B görünüm + izometrik önizleme | 2B'de kurmak kolaydır. İzometrik görünüm makineyi gösterir. |
+| Test | Vitest (model, i18n) + `capture.mjs`, `lines.mjs`, `--audit` | Skill doğrulama adımları. |
+| Kayıt | `localStorage` + paylaşım kodu (URL içinde) | Sunucu gerekmez. |
 
-Dosya düzeni (önerilen):
+### 4.1 Çözücü (solver)
+
+1. Her parça bir düğümdür. Her bağlantı (kavrama, ip, kol) bir kenardır.
+2. Her kenar bir hız oranı taşır. Örnek: çark çifti `−z1/z2`, makara `1`, kaldıraç `−b/a`.
+3. Girişten başlayan grafik taraması her düğümün hızını bulur.
+4. Kuvvet kazancı (ideal, sürtünmesiz) hız oranının tersidir. Enerji korunur.
+5. Bir döngüde iki farklı hız çıkarsa sistem **kilitlenir**. Çelişen parçalar kırmızı işaretlenir.
+6. Kavrama kuralı: aynı modül ve eksen mesafesi `m·(z1+z2)/2`.
+7. Ayrık parçalar (elde, Malta haçı, cırcır, kam) açıya bağlı fonksiyonlarla çalışır. Her kare için açı ilerler, olay tetiklenir.
+
+### 4.2 İki dil (i18n)
+
+1. Arayüz metinleri `src/i18n/tr.json` ve `src/i18n/en.json` içinde. Anahtar yapısı aynı.
+2. İstasyon içerikleri `content/stations/<id>/tr.md` ve `en.md` içinde.
+3. Dil seçimi sırası: `?lang=` parametresi > `localStorage` > tarayıcı dili > Türkçe.
+4. Başlıkta TR/EN düğmesi. Sayfa yenilenmez.
+5. `<html lang>` dile göre değişir. Sayılar `Intl.NumberFormat` ile biçimlenir.
+6. Figürlerde yazı yok, yalnız sayılar ve semboller. Bu yüzden figürler dilden bağımsız.
+7. Test: iki dosyada eksik anahtar veya eksik istasyon metni varsa derleme hata verir.
+
+### 4.3 GitHub Pages
+
+Durum (gh api, 2026-12-09): depo **public**, `has_pages: true`. Varsayılan dal şu an `ccr-885a8e4f-2sno72`.
+
+1. Vite ayarı: `base: '/gearsgears/'`.
+2. İş akışı: `.github/workflows/pages.yml`. `actions/upload-pages-artifact` + `actions/deploy-pages` kullanır.
+3. Tetikleyici: varsayılan dala push ve elle çalıştırma.
+4. Settings → Pages → Source: **GitHub Actions** seçilmeli. Bu ayar kullanıcıya aittir.
+5. Hedef adres: `https://kaansavukduran.github.io/gearsgears/`.
+6. Kabul: her yayından sonra Playwright ile canlı adres açılır, konsol hatası 0, TR/EN geçişi çalışır.
+
+Dosya düzeni:
 
 ```
 src/
-  model/      gear.ts, solver.ts, mechanisms/*.ts, machines/*.ts
-  geom/       çarkların ve parçaların kit geometrisi
-  sandbox/    editör, araç çubuğu, kayıt
-  lessons/    ders tanımları (JSON + kısa kod)
-  machines/   her makine için bir figür
+  model/      solver.ts, parts/*.ts, machines/*.ts
+  geom/       parçaların kit geometrisi
+  sandbox/    editör, araç çubuğu, kayıt, parça kilidi
+  timeline/   çağ ve istasyon sayfaları
+  i18n/       tr.json, en.json
+content/
+  stations/<id>/tr.md, en.md, task.json, sources.json
 kit/          anatomy kit kopyası
 tests/
+.github/workflows/pages.yml
 ```
 
-## 3. Çark = ilkel programlama
+## 5. İlerleme ve kilit sistemi
 
-| Mekanizma | Ne yapar | Programlama karşılığı |
-|---|---|---|
-| Çark çifti (z1:z2) | Hızı z1/z2 ile çarpar, yönü çevirir | Çarpma, işaret değişimi |
-| Ara çark (idler) | Yönü düzeltir, oranı değiştirmez | `-(-x)` |
-| Bileşik dişli dizisi | Oranları çarpar | Fonksiyon bileşimi `f(g(x))` |
-| Diferansiyel | İki girişi toplar veya çıkarır | `a + b`, `a - b` |
-| Elde (carry) mekanizması | 9'dan 0'a geçerken sonraki haneyi 1 ilerletir | Koşul + taşma (`if x>9`) |
-| Cırcır ve tırnak (ratchet & pawl) | Tek yönde döner, konumu tutar | Bellek, durum |
-| Kam ve izleyici | Açıya göre bir yükseklik verir | Arama tablosu, fonksiyon |
-| Malta haçı (Geneva drive) | Sürekli dönüşü adım adım dönüşe çevirir | Saat sinyali, sayaç adımı |
-| Eşapman (escapement) | Enerjiyi eşit zaman dilimlerinde bırakır | Saat (clock) sinyali |
-| Pimli silindir (müzik kutusu) | Pimlerin sırası olayları sıralar | Program, komut listesi |
-| Sonsuz vida (worm) | Büyük oran, geri sürülemez | Kilit, tek yönlü veri akışı |
-| Kademeli tambur (Leibniz) | Bir haneyi 0–9 diş ile ekler | Çarpma = tekrarlı toplama |
+1. İstasyon tamamlanınca o istasyonun parçası Atölye'de açılır.
+2. Sıra zorunlu değil. Kullanıcı istediği istasyonu açabilir. Görev için gereken parça kilitliyse sayfa hangi istasyonda açıldığını gösterir.
+3. **Serbest mod:** Tüm parçalar açık. Görev kontrolü yok.
+4. İlerleme `localStorage` içinde kalır. Paylaşım kodu ilerlemeyi taşımaz, yalnız düzeneği taşır.
 
-## 4. İçerik haritası
+## 6. Fazlar
 
-### 4.1 Dersler (temel, sırayla)
-
-1. İki çark: oran ve yön
-2. Ara çark
-3. Bileşik dizi: büyük oranlar
-4. Kremayer ve pinyon: dönme → doğrusal hareket
-5. Sonsuz vida ve karşı çark
-6. Konik (bevel) ve taç çark: eksen değiştirme
-7. Cırcır ve tırnak
-8. Kam ve izleyici
-9. Krank ve biyel
-10. Malta haçı
-11. Planet dişli dizisi
-12. Diferansiyel
-13. Elde mekanizması (tek hane → iki hane sayaç)
-14. Eşapman ve sarkaç
-
-Her ders: kısa açıklama · canlı figür · küçük görev ("çıkış milini 3 kat hızlı ve aynı yönde döndür") · Atölye'de otomatik kontrol.
-
-### 4.2 Makineler (tarihsel)
-
-Aşağıdaki tarih ve sayılar ASSUMED durumdadır. Faz 0'da birincil kaynaktan doğrulanır.
-
-| Makine | Dönem | Öğrettiği kavram |
-|---|---|---|
-| Heron/Vitruvius odometresi | MS 1. yy | Büyük oranlı sayma |
-| Su değirmeni | Antik | Güç aktarımı, eksen değişimi |
-| Vinç ve bocurgat | Antik | Mekanik avantaj |
-| Antikythera düzeneği | MÖ 2.–1. yy | Takvim döngüleri: Metonik (19 yıl = 235 ay), Saros (223 ay, tutulma tahmini), pim-yarık ile Ay hız değişimi |
-| Güneyi gösteren araba | Çin, MS 3. yy (Ma Jun, rivayet) | Diferansiyel |
-| El-Cezeri düzenekleri | 1206 | Kam, otomat |
-| Mekanik kule saati | 14. yy | Eşapman, saat dizisi (60:1, 12:1) |
-| Sarkaçlı saat (Huygens) | 1656 | Sarkaç periyodu T = 2π√(L/g) |
-| Pascaline | 1642 | Toplama, elde, 9'a tümleyen ile çıkarma |
-| Leibniz hesap makinesi | 1670'ler | Kademeli tambur, çarpma |
-| Orrery (gezegen modeli) | 18. yy | Gök oranları |
-| Müzik kutusu | 18. yy | Pimli silindir = program |
-| Babbage Fark Makinesi | 1820'ler (No. 2: Science Museum 1991'de kurdu) | Polinom tablosu, sonlu farklar |
-| Kelvin gelgit tahmin makinesi | 1870'ler | Sinüs toplamı (Fourier) |
-
-### 4.3 Atölye özellikleri
-
-1. Delikli tahta. Mil delik ızgarasına oturur.
-2. Çark kütüphanesi: düz çark (8–120 diş), kremayer, sonsuz vida, konik, cırcır, kam, Malta haçı, diferansiyel, sayaç tamburu, kol (krank), ağırlık, sarkaç.
-3. Kavrama kuralı: iki çark yalnızca aynı modülde ve eksen mesafesi `m·(z1+z2)/2` olduğunda kavrar. Model bu değeri kontrol eder.
-4. Çözücü (solver): kavrama grafiği üzerinde hız ve yön yayılır. Bir döngüde oranlar çelişirse sistem **kilitlenir** ve çelişen çarklar işaretlenir.
-5. Okuma değerleri: her milde devir/dakika, yön, oran. Sayaç tamburlarında sayı.
-6. Giriş: el kolu, ağırlık, sarkaçlı motor.
-7. Kaydet, yükle, paylaşım kodu.
-8. Görev modu: ders hedefini otomatik kontrol eder.
-
-## 5. Fazlar
-
-Her faz bir çalışan sayfa ile biter. Süreler PROPOSED tahmindir.
+Her faz canlı sitede bir güncelleme ile biter. Süreler PROPOSED tahmindir.
 
 | Faz | İçerik | Kabul ölçütü | Süre |
 |---|---|---|---|
-| 0 · Doğruluk | Kaynak taraması. Pascaline, Antikythera, saat sayıları. `docs/SOURCES.md`. | Her sayı için kaynak türü, kurum, yıl, bağlantı. | 2–3 sa |
-| 1 · Model | `gear.ts`, `solver.ts`. Oran, yön, kilitlenme. | Vitest: 2 çark, ara çark, bileşik dizi, çelişkili döngü testleri geçer. | 3–4 sa |
-| 2 · İlk figür (Hero) | Pascaline: 3 hane, elde mekanizması, canlı sayı penceresi, izometrik kit çizimi. | `--audit` geçer, `line ends: 0`, karanlık ve açık tema, 390 px ekran. | 4–6 sa |
-| 3 · Atölye MVP | Delikli tahta, düz çark, ara çark, el kolu, okuma değerleri, kaydet. | Kullanıcı 5 çarklı bir dizi kurar. Model doğru oranı gösterir. | 6–8 sa |
-| 4 · Dersler 1–7 | Görevli dersler. | Her görev otomatik kontrol edilir. | 6–8 sa |
-| 5 · Saat | Eşapman, sarkaç, saat dizisi. Gerçek zamanlı akrep ve yelkovan. | Simüle saat 12 saatte tam 1 tur akrep. | 5–7 sa |
-| 6 · Dersler 8–14 + Atölye parçaları | Kam, Malta haçı, diferansiyel, sayaç. | Kullanıcı Atölye'de 2 haneli sayaç kurar. | 8–10 sa |
-| 7 · Antikythera | Ön yüz (Güneş, Ay, Ay evresi), arka yüz (Metonik, Saros sarmal kadranları). Tarih kolu. | Bilinen bir tutulma tarihi Saros kadranında doğru hücrede. | 8–12 sa |
-| 8 · Diğer makineler | Leibniz, odometre, müzik kutusu, Fark Makinesi. | Her makine kendi modelinden okuma değeri verir. | 10+ sa |
-| 9 · Cilalama | Yazdırılabilir A4 sayfalar, erişilebilirlik, performans. | Hareket azaltma modu, klavye kullanımı. | 4–6 sa |
+| 0 · Kaynaklar | 39 istasyonun tarih, yer ve sayıları. `content/stations/*/sources.json`. | Her iddia: kaynak türü, kurum, yıl, bağlantı, erişim tarihi. Rivayet olanlar işaretli. | 6–8 sa |
+| 1 · İskelet ve yayın | Vite + TS, hash router, TR/EN, boş zaman çizgisi, Pages iş akışı. | Canlı adres açılır. Dil düğmesi çalışır. Konsol hatası 0. | 3–4 sa |
+| 2 · Model | Çözücü: hız, yön, kuvvet kazancı, kilitlenme. | Vitest: kaldıraç, makara, çark çifti, ara çark, bileşik dizi, çelişkili döngü. | 4–6 sa |
+| 3 · Atölye MVP | Delikli tahta, kaldıraç, makara, tekerlek, düz çark, krank. Kilit sistemi. Kayıt. | 390 px ekranda 5 parçalı düzenek kurulur, oran doğru görünür. | 8–10 sa |
+| 4 · Çağ 1 | İstasyon 1–7, kart figürleri, görevler. | Her istasyon iki dilde tam. Görevler otomatik kontrol edilir. | 12–16 sa |
+| 5 · Çağ 2 | İstasyon 8–17. Antikythera başyapıt. | Bilinen bir tutulma tarihi Saros kadranında doğru hücrede. | 25–30 sa |
+| 6 · Çağ 3 | İstasyon 18–21. Diferansiyel parçası. | Güneyi gösteren araba her rotada yönünü korur. | 10–14 sa |
+| 7 · Çağ 4 | İstasyon 22–27. Kule saati ve Pascaline başyapıt. | Pascaline 999 + 1 = 1000 elde zincirini doğru gösterir. Saat 12 saatte 1 akrep turu. | 25–30 sa |
+| 8 · Çağ 5 | İstasyon 28–35. Fark Makinesi başyapıt. | Fark Makinesi x² tablosunu doğru üretir. | 25–30 sa |
+| 9 · Çağ 6 | İstasyon 36–39. Diferansiyel Analizör başyapıt. | İntegratör bilinen bir denklemi (örnek: y' = −y) doğru çizer. | 15–20 sa |
+| 10 · Cilalama | A4 yazdırma sayfaları, erişilebilirlik, performans, bonus bölüm. | Hareket azaltma modu, klavye ile kullanım, Lighthouse erişilebilirlik ≥ 90. | 8–10 sa |
 
-## 6. Riskler
+Toplam: yaklaşık 140–180 saat.
+
+## 7. Riskler
 
 | Risk | Etki | Önlem |
 |---|---|---|
-| Atölye'de serbest yerleşim, kitin önceden hesaplanan geometrisiyle çakışır | Çizim yavaşlar veya sıra hatası olur | Atölye çarkları yalnızca düz, aynı düzlemde ve sabit katmanlarda. Derinlik sırası katman + ızgaradan gelir. |
-| Antikythera sayıları kaynaklar arasında farklı | Yanlış öğretim | Faz 0'da tek bir yeniden yapım (reconstruction) seçilir ve sayfada adı yazılır. |
-| İçerik çok geniş | Hiçbir şey bitmez | Her faz kendi başına yayınlanabilir. Sıra değişebilir, kapsam küçülebilir. |
-| Mobilde dokunmatik düzenleme | Kullanım zorlaşır | Faz 3'te 390 px ekran testi zorunlu. |
+| Kapsam çok geniş (39 istasyon) | İş bitmez | Her faz kendi başına yayınlanır. Kart figürü çoğunluktur. Başyapıt yalnız 5 tane. |
+| Antik tarihler kaynaklar arasında farklı | Yanlış öğretim | Tarih aralığı verilir. Tartışmalı olanlar "rivayet" veya "tartışmalı" diye işaretlenir. |
+| Atölye'de serbest yerleşim kitin önceden hesaplanan geometrisiyle çakışır | Yavaşlık, derinlik sırası hatası | Atölye parçaları sabit katmanlarda ve ızgarada. Derinlik sırası katman + ızgaradan gelir. |
+| Çeviri eksik kalır | Bir dil bozuk görünür | Eksik anahtar derlemeyi durdurur. |
+| Pages kaynağı "GitHub Actions" değil | Yayın çalışmaz | Faz 1'de kontrol edilir. Gerekirse kullanıcı ayarı değiştirir. |
+| Mobilde dokunmatik düzenleme | Kullanım zorlaşır | Her fazda 390 px ekran testi zorunlu. |
 
-## 7. Açık sorular
+## 8. Açık sorular
 
-1. Arayüz dili: yalnızca Türkçe mi, Türkçe + İngilizce mi?
-2. İlk Hero: Pascaline mi, Antikythera mı, saat mi?
+1. Yayın dalı: `main` dalı oluşturulsun mu? Şu an varsayılan dal `ccr-885a8e4f-2sno72`. Pages iş akışı varsayılan daldan yayın yapar.
