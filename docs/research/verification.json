@@ -156,7 +156,7 @@
    "kind": "st",
    "n": 13,
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "st",
@@ -192,7 +192,7 @@
    "kind": "st",
    "n": 16,
    "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "st",
@@ -390,7 +390,7 @@
    "kind": "st",
    "n": 33,
    "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "st",
@@ -408,7 +408,7 @@
    "kind": "st",
    "n": 35,
    "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "st",
@@ -450,7 +450,7 @@
    "kind": "mk",
    "n": 1,
    "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -510,7 +510,7 @@
    "kind": "mk",
    "n": 4,
    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -582,25 +582,25 @@
    "kind": "mk",
    "n": 10,
    "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
    "n": 10,
    "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
    "n": 11,
    "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
    "n": 11,
    "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -720,7 +720,7 @@
    "kind": "mk",
    "n": 21,
    "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -768,7 +768,7 @@
    "kind": "mk",
    "n": 25,
    "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -792,7 +792,7 @@
    "kind": "mk",
    "n": 27,
    "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -804,7 +804,7 @@
    "kind": "mk",
    "n": 29,
    "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -822,7 +822,7 @@
    "kind": "mk",
    "n": 30,
    "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
-   "result": "unreadable: <urlopen error Tunnel connection failed: 403 Forbidden (agen"
+   "result": 200
   },
   {
    "kind": "mk",
@@ -1761,5 +1761,160 @@
    "source_url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
    "note": "Source gives 1801 demonstration; 1804 patent and \"reliable after 1815\" not in source (not contradicted). Chain of cards supported: \"controlled by a chain of multiple cards punched with holes that determine which cords of the fabric warp should be raised for each pass of the shuttle\". Pasteboard and lacing not mentioned."
   }
- ]
+ ],
+ "second_pass": {
+  "note": "After adding 20 hosts: 15 more sources read (66/155). Sites that block bots (403), rate-limit (429) or no longer serve the page (404) stay unread.",
+  "verdicts": [
+   {
+    "kind": "st",
+    "n": 13,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+    "claim": "date: c. 205–60 BC (date of making disputed); place: Greek world",
+    "verdict": "partly",
+    "evidence_quote": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+    "suggested_fix_en": "",
+    "note": "Place (Greek) supported. The paper gives no date range for the making; the only date is in a reference title: 'Gears from the Greeks: the Antikythera Mechanism—a calendar computer from ca. 80 BC'. 205–60 BC not found, not contradicted."
+   },
+   {
+    "kind": "st",
+    "n": 16,
+    "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
+    "claim": "date: 1st c. BC (Vitruvius), 1st c. AD (Hero); place: Alexandria",
+    "verdict": "supported",
+    "evidence_quote": "Described by Vitruvius in De architectura (1st C. B.C.E.) and later by Hero of Alexandria (1st C. C.E.).",
+    "suggested_fix_en": "",
+    "note": "Both dates and Hero's Alexandria supported."
+   },
+   {
+    "kind": "st",
+    "n": 33,
+    "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
+    "claim": "date: 1820 patent, 1851 production; place: Paris",
+    "verdict": "partly",
+    "evidence_quote": "The arithmometer had first become public when it was patented in 1820. This claim expired after 5 years and it was not until 1850 that fresh legal rights were obtained.",
+    "suggested_fix_en": "1820 patent; 1850 patent for a compact model",
+    "note": "1820 patent and Paris (Parisian maker Devrine; sold from Soleil offices in Paris) supported. '1851 production' not stated: 1851 is the Société d'encouragement gold-medal report and the Great Exhibition. Source: 'A patent for a new and more compact machine was obtained in 1850', new model 1852; 1849 jury said it 'had never entered into the commercial world'; acceptance 'cannot be dated much before the late 1870s'."
+   },
+   {
+    "kind": "st",
+    "n": 35,
+    "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
+    "claim": "date: Designed from 1834 (first described 1837); Lovelace notes 1843; place: London",
+    "verdict": "partly",
+    "evidence_quote": "In early 1843 this article was translated into English by Augusta Ada Byron King, Countess of Lovelace, who then added extensive \"Notes\" written in close collaboration with Babbage.",
+    "suggested_fix_en": "",
+    "note": "Lovelace 1843 supported. 1834 start is consistent with the May 1835 letter to Quetelet ('he has for six months been engaged in making the drawings'). '1837' not found. Place: source covers Turin lectures (1840) and Geneva publication; London not directly stated for the engine."
+   },
+   {
+    "kind": "mk",
+    "n": 1,
+    "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
+    "claim": "date: Late 2nd c. BC (debated); method: small bronze wheels, triangular teeth made by hand, ~1.5 mm, not fully even",
+    "verdict": "partly",
+    "evidence_quote": "The gears found in the Mechanism are the first in the history of mankind resembling the shape and philosophy of modern gears. Their triangular teeth are capable of transmitting angular motion but less so for power.",
+    "suggested_fix_en": "",
+    "note": "Bronze gears and triangular teeth supported. Source (two-column PDF text, interleaved) gives the equation of time 'for the epoch of its construction' as 'around 150 B.C.' (mid, not late, 2nd c. BC) and the wreck to the 1st c. B.C.; label already says 'debated'. Hand-made teeth, 1.5 mm length and unevenness not found."
+   },
+   {
+    "kind": "mk",
+    "n": 4,
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
+    "claim": "date: 1668–1672 (Humphrey Marsh, oldest surviving); method: divided plate steps blank, rotating cutter cuts each tooth space",
+    "verdict": "partly",
+    "evidence_quote": "Each tooth space is formed by bringing the rotating cutter through the wheel-blank, after which the index plate is moved the the next location.",
+    "suggested_fix_en": "",
+    "note": "Method supported (blank on spindle integral with index plate). Date/Marsh not addressed: this object (ZAA0621) is an unattributed 18th-century engine ('Date made: 18th century'), so it does not back the 1668–1672 claim."
+   },
+   {
+    "kind": "mk",
+    "n": 10,
+    "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
+    "claim": "date: 1896 (Fellows); method: gear-shaped hard cutter, reciprocating, rolls with blank",
+    "verdict": "supported",
+    "evidence_quote": "Fellows used a complete gear as a cutter, solving all the problems that had made such cutters impractical before. This was a gear that was cut oversize, hardened, and then ground accurately to shape",
+    "suggested_fix_en": "",
+    "note": "1896 supported: 'in 1896 formed the Fellows Gear Shaper Co.' (first machine delivered the following year)."
+   },
+   {
+    "kind": "mk",
+    "n": 10,
+    "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
+    "claim": "date: 1896 (Fellows); method: cutter moves up and down, cutter and blank turn together; internal gears",
+    "verdict": "supported",
+    "evidence_quote": "The cutter approaches the workpiece while jogging up and down. Both the cutter and the workpiece are turning slowly, synchronizing with each other.",
+    "suggested_fix_en": "",
+    "note": "Also: 'The first gear shaper, a 36” diameter capacity machine, was built in Fitchburg, MA, in 1896' and 'Gear shapers can cut precise internal toothed gears.'"
+   },
+   {
+    "kind": "mk",
+    "n": 11,
+    "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
+    "claim": "date: 1913–1918 (Maag, sources differ); method: grinding flanks of hardened teeth",
+    "verdict": "partly",
+    "evidence_quote": "See The Engineer 1921/03/18 for a description of Maag's gear planing and grinding machines, as produced in 1921.",
+    "suggested_fix_en": "",
+    "note": "Confirms Maag (Max Maag, Zurich) made gear grinding machines by 1921; 1913–1918 not found."
+   },
+   {
+    "kind": "mk",
+    "n": 11,
+    "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
+    "claim": "date: 1913–1918 (Maag); gear grinding",
+    "verdict": "not_found",
+    "evidence_quote": "",
+    "suggested_fix_en": "",
+    "note": "Gleason milestones page has no Maag grinding date; Maag appears only as 'Pfauter-Maag Cutting Tools'. Its 1913 entry is Gleason's spiral bevel gear, unrelated."
+   },
+   {
+    "kind": "mk",
+    "n": 21,
+    "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
+    "claim": "date: 1902–1904 (Verneuil); method: alumina powder melted in flame, crystal grows slowly; jewel bearings cheap",
+    "verdict": "supported",
+    "evidence_quote": "He finally published his method in 1902 after decades of working on the problem. Verneuil had devised an apparatus that regulated the flow of feed powder into the torch",
+    "suggested_fix_en": "",
+    "note": "Alumina feed and flame fusion supported; jewels/bearings supported ('the tiny “jewels” in mechanical watches'; 'inexpensive and widely available'). 1904 end of range not found, not contradicted."
+   },
+   {
+    "kind": "mk",
+    "n": 25,
+    "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+    "claim": "date: 1841 (Whitworth); 1864 (Sellers); method: Whitworth 55°, Sellers 60°",
+    "verdict": "supported",
+    "evidence_quote": "In April 1864 Sellers laid out his proposed system of screw threads in a paper delivered at Philadelphia's Franklin Institute. Sellers simplified Whitworth's design by adopting a thread profile of 60 degrees (versus 55 degrees)",
+    "suggested_fix_en": "",
+    "note": "Whitworth 1841 also supported: 'a comprehensive system of screw threads promulgated in 1841 by that nation's leading maker of machine tools, Joseph Whitworth'."
+   },
+   {
+    "kind": "mk",
+    "n": 27,
+    "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
+    "claim": "date: By the 13th c.; method: treadle cord wraps work, springy pole pulls back, one person",
+    "verdict": "partly",
+    "evidence_quote": "It was turned by pressing a treadle, attached by a strap to a pole. The spring of the pole pulled the treadle back up, turning the wood again against the shaping tool.",
+    "suggested_fix_en": "",
+    "note": "Treadle + springy pole return supported. No date given (object is a Davies of Abercuch lathe); cord wrapping the work and one-person operation not explicitly stated."
+   },
+   {
+    "kind": "mk",
+    "n": 29,
+    "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
+    "claim": "date: 1772 (France); c. 1775 (Ramsden); c. 1797–1800 (Maudslay); method: slide rest + leadscrew + change wheels",
+    "verdict": "partly",
+    "evidence_quote": "The London Science Museum has on display an early screwcutting lathe. Some historians put the date at c.1797-8.",
+    "suggested_fix_en": "",
+    "note": "Maudslay c.1797–1800 supported (also 'Model of a screwcutting lathe by Henry Maudslay , dated 1800' with 'a set of accessories, including 26 change wheels' and 'a two-bar bed and a central leadscrew'). 1772 France and Ramsden not found."
+   },
+   {
+    "kind": "mk",
+    "n": 30,
+    "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
+    "claim": "date: c. 4000–3500 BC (Egypt); method: fibres→yarn→strands→rope; heavy ropes from papyrus",
+    "verdict": "partly",
+    "evidence_quote": "The Egyptians also made rope from papyrus and from palm fiber. The specimen shown in our illustration B is from the latter material, and was made probably not less than 3,500 years ago",
+    "suggested_fix_en": "",
+    "note": "Egypt and papyrus supported; twisting sequence supported ('These strands were twisted together, again reversing the motion, making a rope'). 4000–3500 BC not found: the book's only age is 'not less than 3,500 years ago' (palm fibre specimen), a minimum, so not a contradiction."
+   }
+  ]
+ }
 }
