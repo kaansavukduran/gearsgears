@@ -1,0 +1,771 @@
+[
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism (Nature 444:587-591)",
+    "org": "Freeth et al. / NASA ADS",
+    "year": 2006,
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "peer-reviewed"
+   },
+   {
+    "title": "The Antikythera Mechanism (Mechanical Engineering feature)",
+    "org": "ASME",
+    "year": 2018,
+    "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
+    "type": "magazine"
+   },
+   {
+    "title": "Decoding an Ancient Computer: Greek Technology Tracked the Heavens",
+    "org": "Scientific American",
+    "year": 2009,
+    "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
+    "type": "magazine"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "A-Z glossary: lantern pinion",
+    "org": "The Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/glossary/a-z-glossary/3411",
+    "type": "museum/archive"
+   },
+   {
+    "title": "Watermill",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Watermill",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Vertical waterwheel",
+    "org": "Penn State, Materials Technology and Art History",
+    "year": null,
+    "url": "https://engr.psu.edu/MTAH/articles/vertical_waterwheel.htm",
+    "type": "university"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Salisbury Cathedral clock",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Clock (museum number 1958,1006.2138)",
+    "org": "British Museum",
+    "year": null,
+    "url": "https://www.britishmuseum.org/collection/object/H_1958-1006-2138",
+    "type": "museum"
+   },
+   {
+    "title": "How early turret clocks worked",
+    "org": "University of Bristol",
+    "year": null,
+    "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+    "type": "university"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Large wheel engine used to cut the teeth of clocks (Humphrey Marsh, 1668-1672)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co484251",
+    "type": "museum"
+   },
+   {
+    "title": "Robert Hooke: life and times",
+    "org": "roberthooke.org",
+    "year": null,
+    "url": "https://www.roberthooke.org/life-times-h4.html",
+    "type": "website"
+   },
+   {
+    "title": "Wheel cutting engine",
+    "org": "Royal Museums Greenwich",
+    "year": null,
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Wheel cutting engine, 1770-1785",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co2034/wheel-cutting-engine-1770-1785",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Dividing Engine",
+    "org": "Smithsonian National Air and Space Museum, Time and Navigation",
+    "year": null,
+    "url": "https://timeandnavigation.si.edu/multimedia-asset/dividing-engine",
+    "type": "museum"
+   },
+   {
+    "title": "Circular instrument dividing engine (Troughton 1778, similar to Ramsden c.1775)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60571",
+    "type": "museum"
+   },
+   {
+    "title": "Jesse Ramsden: Circular Dividing Engines",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Jesse_Ramsden:_Circular_Dividing_Engines",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Cycloidal Gears",
+    "org": "University of Denver (E. Tuttle)",
+    "year": null,
+    "url": "https://mysite.du.edu/~etuttle/tech/cycloid.htm",
+    "type": "university"
+   },
+   {
+    "title": "Involute gear",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Involute_gear",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "5000 years of gears",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+    "type": "trade blog"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Brown and Sharpe first universal milling machine",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46508/brown-and-sharpe-first-universal-milling-machine-milling-machine",
+    "type": "museum"
+   },
+   {
+    "title": "5000 years of gears",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+    "type": "trade blog"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "The Original Hobbing Machine",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
+    "type": "trade blog"
+   },
+   {
+    "title": "This is our story (Gleason-Pfauter)",
+    "org": "Gleason",
+    "year": null,
+    "url": "https://gleason.com/en/operations/gleason-pfauter-maschinenfabrik-gmbh-ludwigsburg-germany/this-is-our-story",
+    "type": "company"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Edwin R. Fellows",
+    "org": "American Precision Museum",
+    "year": null,
+    "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
+    "type": "museum"
+   },
+   {
+    "title": "Machine of the month: gear shapers",
+    "org": "American Precision Museum",
+    "year": null,
+    "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Maag Gear Wheel Co",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Milestones in Gear Technology",
+    "org": "Gleason",
+    "year": null,
+    "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
+    "type": "company"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Composite bow",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Composite_bow",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Reassessing the Evidence for the Composite Bow in Ancient Eurasia",
+    "org": "UCL Discovery",
+    "year": 2025,
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10216659/1/Reassessing%20the%20Evidence%20for%20the%20Composite%20Bow%20in%20Ancient%20Eurasia.pdf",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "The key to miniaturisation: the Fusee, early 15th century",
+    "org": "Oxford Cabinet (University of Oxford)",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/15166",
+    "type": "university"
+   },
+   {
+    "title": "Fusee (horology)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Clocks exhibition",
+    "org": "The Frick Collection",
+    "year": null,
+    "url": "https://www.frick.org/exhibitions/clocks/clocks",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Mainspring",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Mainspring",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Heat treatments",
+    "org": "Horopedia",
+    "year": null,
+    "url": "https://horopedia.org/?p=37180",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Pre-balance-spring era watch movement by Thomas Tompion c.1671",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557653/pre-balance-spring-era-watch-movement-by-thomas-tompion-c1671-verge-watch-movement",
+    "type": "museum"
+   },
+   {
+    "title": "Watch with Hooke balance spring",
+    "org": "The Metropolitan Museum of Art",
+    "year": null,
+    "url": "https://www.metmuseum.org/art/collection/search/194081",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Benjamin Huntsman",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Benjamin Huntsman clock",
+    "org": "Sheffield Museums",
+    "year": null,
+    "url": "https://www.sheffieldmuseums.org.uk/whats-on/benjamin-huntsman-clock/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Manufacturing innovations",
+    "org": "Webster & Horsfall (WH Group)",
+    "year": null,
+    "url": "https://whgroup.org/our-story/2020/03/manufacturing-innovations",
+    "type": "company"
+   },
+   {
+    "title": "Piano wire",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Piano_wire",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Obadiah Elliot",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Obadiah_Elliot",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Leaf spring",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Leaf_spring",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Roman wagon technology",
+    "org": "humanist.de (J. Weller)",
+    "year": null,
+    "url": "https://humanist.de/rome/rts/wagon.html",
+    "type": "website"
+   },
+   {
+    "title": "Bearing (mechanical)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Watch (jewelled bearings history)",
+    "org": "The Metropolitan Museum of Art",
+    "year": null,
+    "url": "https://www.metmuseum.org/art/collection/search/194095",
+    "type": "museum"
+   },
+   {
+    "title": "Jewel bearing",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Jewel_bearing",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Making gemstones",
+    "org": "Science History Institute (Distillations)",
+    "year": null,
+    "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
+    "type": "museum"
+   },
+   {
+    "title": "Verneuil method",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Verneuil_method",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Philip Vaughan",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Schaeffler celebrates 125th anniversary of ball grinding mill",
+    "org": "Machinery (UK)",
+    "year": null,
+    "url": "https://www.machinery.co.uk/content/news/schaeffler-celebrates-125th-anniversary-of-ball-grinding-mill",
+    "type": "trade press"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Vitruvius, On Architecture 10.6 (Morgan trans.)",
+    "org": "Perseids / Tufts",
+    "year": 1914,
+    "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.6.1-10.6.4",
+    "type": "primary text"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Henry Maudslay's original screw-cutting lathe, c.1800",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+    "type": "museum"
+   },
+   {
+    "title": "Jesse Ramsden",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Jesse_Ramsden",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Letter Circular 18: screw threads",
+    "org": "NIST / National Bureau of Standards",
+    "year": 1923,
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
+    "type": "government"
+   },
+   {
+    "title": "#234 The United States Standard Screw Threads",
+    "org": "ASME",
+    "year": null,
+    "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+    "type": "professional society"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Oldest known representation of a lathe, tomb of Petosiris, c.300 BC (lantern slide)",
+    "org": "Cornell University Library",
+    "year": null,
+    "url": "https://digital.library.cornell.edu/catalog/ss:39357603",
+    "type": "university"
+   },
+   {
+    "title": "Two pivots of the 7th century BCE",
+    "org": "Egyptian Expedition",
+    "year": null,
+    "url": "https://egyptianexpedition.org/articles/two-pivots-of-the-7th-century-bce/",
+    "type": "research article"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Wooden pole lathe",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46289/wooden-pole-lathe",
+    "type": "museum"
+   },
+   {
+    "title": "Pole lathe",
+    "org": "Museum Wales",
+    "year": null,
+    "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "In Defense of the Spring-Pole Lathe",
+    "org": "Fine Woodworking",
+    "year": 2026,
+    "url": "https://www.finewoodworking.com/2026/11/04/in-defense-of-the-spring-pole-lathe",
+    "type": "magazine"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Henry Maudslay: Machine Tools",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Henry Maudslay",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Ropewalk",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ropewalk",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "The story of rope (Plymouth Cordage Co.)",
+    "org": "Project Gutenberg",
+    "year": 1916,
+    "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
+    "type": "historic book"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Our buildings",
+    "org": "The Historic Dockyard Chatham (Master Ropemakers)",
+    "year": null,
+    "url": "https://thedockyard.co.uk/master-ropemakers/about-us/our-buildings/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Original coaking machine, installed at Portsmouth (1804)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46697",
+    "type": "museum"
+   },
+   {
+    "title": "The Portsmouth Block Mills: the start of a revolution",
+    "org": "Historic England",
+    "year": null,
+    "url": "https://historicengland.org.uk/research/results/reports/7165/THEPORTSMOUTHBLOCKMILLS-THESTARTOFAREVOLUTION",
+    "type": "government heritage"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Lost-wax casting evidence (J. Archaeol. Sci.: Reports article s12520-023-01731-6)",
+    "org": "Springer",
+    "year": 2023,
+    "url": "https://link.springer.com/article/10.1007/s12520-023-01731-6",
+    "type": "peer-reviewed"
+   },
+   {
+    "title": "Nahal Mishmar metallurgy (AJA 113.4)",
+    "org": "American Journal of Archaeology",
+    "year": 2009,
+    "url": "https://ajaonline.org/wp-content/uploads/2011/04/AJA1134Amzallag_0.pdf",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Hand tool: file",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/hand-tool/File",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "A Treatise on Files and Rasps (Nicholson)",
+    "org": "Internet Archive",
+    "year": 1878,
+    "url": "https://ia600802.us.archive.org/29/items/ATreatiseOnFilesAndRasps1878/A%20Treatise%20on%20Files%20and%20Rasps%201878.pdf",
+    "type": "historic book"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Wire-drawing bench, Nuremberg, before 1565",
+    "org": "Oxford Cabinet (University of Oxford)",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/14826",
+    "type": "university"
+   },
+   {
+    "title": "Wire drawing (Historical Metallurgy)",
+    "org": "Historical Metallurgy Society",
+    "year": null,
+    "url": "https://hmsjournal.org/index.php/home/article/download/242/231/231",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Benjamin Huntsman",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "The Stone Nut Gear Wheel",
+    "org": "Newhall Mill",
+    "year": null,
+    "url": "https://newhallmill.uk/stone-nut-gear-wheel",
+    "type": "museum"
+   },
+   {
+    "title": "A-Z glossary (cog timbers)",
+    "org": "The Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/glossary/a-z-glossary/2854",
+    "type": "museum/archive"
+   },
+   {
+    "title": "Hornbeam",
+    "org": "MFA Boston CAMEO",
+    "year": null,
+    "url": "https://cameo.mfa.org/wiki/Hornbeam",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Music box",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/art/music-box",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Re: Music Box Rebuilding",
+    "org": "Mechanical Music Digest",
+    "year": 1995,
+    "url": "https://www.mmdigest.com/Archives/Digests/199511/1995.11.15.05.html",
+    "type": "practitioner forum"
+   }
+  ]
+ },
+ {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "1801: Punched cards control Jacquard loom",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+    "type": "museum"
+   },
+   {
+    "title": "Punch Cards",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://www.si.edu/spotlight/punch-cards",
+    "type": "museum"
+   },
+   {
+    "title": "Jacquard loom",
+    "org": "Columbia University Computing History",
+    "year": null,
+    "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+    "type": "university"
+   }
+  ]
+ }
+]

@@ -1,0 +1,708 @@
+{
+ "1": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Archimedes on statics",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_on_statics/",
+    "type": "secondary"
+   },
+   {
+    "title": "Archimedes' Law of the Lever",
+    "org": "NYU Courant (C. Rorres)",
+    "year": null,
+    "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Lever",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/lever",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "2": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Simple machine",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/simple-machine",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Inclined plane",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Inclined_plane",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "3": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Early Neolithic tradition of dentistry (news/report)",
+    "org": "Nature",
+    "year": 2006,
+    "url": "https://www.nature.com/articles/440755a",
+    "type": "paper"
+   }
+  ]
+ },
+ "4": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Ljubljana Marshes Wheel",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "World's oldest wheel found in Slovenia",
+    "org": "Government of Slovenia (slovenia.si)",
+    "year": 2020,
+    "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+    "type": "secondary"
+   },
+   {
+    "title": "Bronocice pot",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Bronocice_pot",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "5": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Potter's wheel",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Potter's wheel",
+    "org": "Buckinghamshire Heritage Portal",
+    "year": null,
+    "url": "https://heritageportal.buckinghamshire.gov.uk/theme/tbc463",
+    "type": "secondary"
+   },
+   {
+    "title": "Mesopotamian Inventions",
+    "org": "World History Encyclopedia",
+    "year": null,
+    "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
+    "type": "secondary"
+   }
+  ]
+ },
+ "6": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Shadoof",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Shadoof",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Lever (mentions shaduf)",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/lever",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "7": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Wall panel (Nimrud siege relief)",
+    "org": "British Museum",
+    "year": null,
+    "url": "https://www.britishmuseum.org/collection/object/W_1849-0502-6",
+    "type": "museum"
+   },
+   {
+    "title": "Plutarch, Life of Marcellus 14-15",
+    "org": "NYU Courant Archimedes pages",
+    "year": null,
+    "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
+    "type": "primary"
+   }
+  ]
+ },
+ "8": {
+  "status": "ASSUMED",
+  "sources": [
+   {
+    "title": "Windlass",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Windlass",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Simple machine",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/simple-machine",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "9": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Sennacherib, Archimedes, and the Water Screw",
+    "org": "Technology and Culture (Project MUSE)",
+    "year": 2003,
+    "url": "https://muse.jhu.edu/article/40151/",
+    "type": "paper"
+   }
+  ]
+ },
+ "10": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Ctesibius of Alexandria",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://britannica.com/biography/Ctesibius-of-Alexandria",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Timekeeping in the Ancient World: Water-clocks",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
+    "type": "secondary"
+   }
+  ]
+ },
+ "11": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Aristotle (pseudo), Mechanical Problems (Loeb transl.)",
+    "org": "LacusCurtius, Univ. of Chicago",
+    "year": null,
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Aristotle/Mechanica*.html",
+    "type": "primary"
+   },
+   {
+    "title": "A Study of the Peripatetic Mechanica",
+    "org": "University of Cambridge repository",
+    "year": null,
+    "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
+    "type": "paper"
+   }
+  ]
+ },
+ "12": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Saqiyah",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Saqiyah",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "13": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
+    "org": "Nature (via ADS)",
+    "year": 2006,
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "paper"
+   },
+   {
+    "title": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+    "org": "Scientific Reports (PMC)",
+    "year": 2021,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+    "type": "paper"
+   },
+   {
+    "title": "Experts recreate a mechanical Cosmos",
+    "org": "UCL",
+    "year": 2021,
+    "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+    "type": "secondary"
+   },
+   {
+    "title": "Epoch dates of the Antikythera Mechanism (ISAW Papers 17)",
+    "org": "NYU ISAW",
+    "year": 2020,
+    "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17",
+    "type": "paper"
+   }
+  ]
+ },
+ "14": {
+  "status": "ASSUMED",
+  "sources": [
+   {
+    "title": "Vitruvius, On Architecture 10.5",
+    "org": "Perseids (Morgan transl.)",
+    "year": null,
+    "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
+    "type": "primary"
+   }
+  ]
+ },
+ "15": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Trip hammer",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Trip_hammer",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Huan Tan",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Huan_Tan",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "16": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "The Odometer of Vitruvius",
+    "org": "Museo Galileo",
+    "year": null,
+    "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
+    "type": "museum"
+   },
+   {
+    "title": "Odometer",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://britannica.com/EBchecked/topic/425201/odometer",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "17": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Robots of Ages Past",
+    "org": "AramcoWorld",
+    "year": 2019,
+    "url": "https://www.aramcoworld.com/articles/2019/robots-of-ages-past",
+    "type": "secondary"
+   },
+   {
+    "title": "Heron of Alexandria",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
+    "type": "secondary"
+   }
+  ]
+ },
+ "18": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Chinese 'South-pointing' chariot (Lanchester model)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co55656/chinese-south-pointing-chariot",
+    "type": "museum"
+   },
+   {
+    "title": "South-pointing chariot",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "19": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Su Song",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Su-Song",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Scale model of Su Song's Water-Balance Escapement",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
+    "type": "museum"
+   }
+  ]
+ },
+ "20": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "What do dendrochronology and other timber-dating methods tell us about the history of English post mills?",
+    "org": "UCL Discovery",
+    "year": null,
+    "url": "https://discovery.ucl.ac.uk/10186932/1/What%20do%20dendrochronology%20and%20other%20timber-dating%20methods%20tell%20us%20about%20the%20history%20of%20english%20post%20mills%20.pdf",
+    "type": "paper"
+   },
+   {
+    "title": "Weedley windmill site",
+    "org": "Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/library/index/?which=8434",
+    "type": "secondary"
+   }
+  ]
+ },
+ "21": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Medieval robots? ... Ismail al-Jazari",
+    "org": "National Geographic",
+    "year": null,
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
+    "type": "secondary"
+   },
+   {
+    "title": "Ismail al-Jazari",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "22": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Verge escapement",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/verge-escapement",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "How early turret clocks worked",
+    "org": "University of Bristol",
+    "year": null,
+    "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+    "type": "secondary"
+   }
+  ]
+ },
+ "23": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Giovanni Dondi's Astrarium, 1364",
+    "org": "Oxford Cabinet",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
+    "type": "museum"
+   }
+  ]
+ },
+ "24": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "The key to miniaturisation: the Fusee, early 15th century",
+    "org": "Oxford Cabinet",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/15166",
+    "type": "museum"
+   },
+   {
+    "title": "Fusee (horology)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "25": {
+  "status": "ASSUMED",
+  "sources": [
+   {
+    "title": "Insight: The Triumph of the Maltese Cross",
+    "org": "Watches By SJX",
+    "year": 2026,
+    "url": "https://watchesbysjx.com/2026/10/insight-maltese-cross.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Stopwork",
+    "org": "Horopedia",
+    "year": null,
+    "url": "https://horopedia.org/stopwork/",
+    "type": "secondary"
+   }
+  ]
+ },
+ "26": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Wilhelm Schickard",
+    "org": "MacTutor, Univ. of St Andrews",
+    "year": null,
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
+    "type": "secondary"
+   },
+   {
+    "title": "Wilhelm Schickard",
+    "org": "IEEE Computer Society",
+    "year": null,
+    "url": "https://history.computer.org/schickard.html",
+    "type": "secondary"
+   }
+  ]
+ },
+ "27": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Pascal's arithmetic machine (Pascaline)",
+    "org": "Musée des Arts et Métiers via Google Arts & Culture",
+    "year": null,
+    "url": "https://artsandculture.google.com/asset/pascal-s-arithmetic-machine-later-known-as-the-pascaline-blaise-pascal/gAFw--kWgYsJ6A",
+    "type": "museum"
+   },
+   {
+    "title": "Pascaline",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Pascaline",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "28": {
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Huygens patents first pendulum clock",
+    "org": "APS News",
+    "year": 2017,
+    "url": "https://www.aps.org/apsnews/2017/06/huygens-patents-first-pendulum-clock",
+    "type": "secondary"
+   },
+   {
+    "title": "European Clocks in the 17th and 18th Century",
+    "org": "The Met",
+    "year": null,
+    "url": "https://www.metmuseum.org/en/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
+    "type": "museum"
+   },
+   {
+    "title": "Anchor escapement",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "29": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Step Reckoner",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/Step-Reckoner",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Stepped reckoner",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ "30": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Orrery made by John Rowley for the Earl of Orrery",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
+    "type": "museum"
+   }
+  ]
+ },
+ "31": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Melodic Gold",
+    "org": "Museum für Musikautomaten Seewen",
+    "year": null,
+    "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
+    "type": "museum"
+   }
+  ]
+ },
+ "32": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "1801: Punched cards control Jacquard loom",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+    "type": "museum"
+   },
+   {
+    "title": "Jacquard loom",
+    "org": "Columbia University",
+    "year": null,
+    "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+    "type": "secondary"
+   }
+  ]
+ },
+ "33": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Thomas Arithmometer",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/thomas-arithmometer:nmah_690692",
+    "type": "museum"
+   },
+   {
+    "title": "Arithmometer",
+    "org": "Oxford MHS",
+    "year": null,
+    "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
+    "type": "museum"
+   }
+  ]
+ },
+ "34": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Difference Engine No. 2",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+    "type": "museum"
+   },
+   {
+    "title": "A Modern Sequel",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/babbage/modernsequel/",
+    "type": "museum"
+   }
+  ]
+ },
+ "35": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Sketch of the Analytical Engine",
+    "org": "York University",
+    "year": null,
+    "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
+    "type": "primary"
+   }
+  ]
+ },
+ "36": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "William Thomson's Tide Predicting Machine, 1872",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+    "type": "museum"
+   }
+  ]
+ },
+ "37": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Odhner Arithmometer",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
+    "type": "museum"
+   }
+  ]
+ },
+ "38": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Vannevar E. Bush",
+    "org": "IEEE Computer Society",
+    "year": null,
+    "url": "https://history.computer.org/bush.html",
+    "type": "secondary"
+   },
+   {
+    "title": "Bush's Analog Solution",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/revolution/story/143",
+    "type": "museum"
+   }
+  ]
+ },
+ "39": {
+  "status": "SOURCED",
+  "sources": [
+   {
+    "title": "Curta Type I Calculating Machine",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
+    "type": "museum"
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body[data-theme="light"]{color-scheme:light}
+body{margin:0;background:var(--anatomy-page);color:var(--anatomy-text);font:15px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--anatomy-strong)}
+.gg-head{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:12px max(16px,calc(50% - 440px));background:var(--anatomy-page);box-shadow:0 1px 0 var(--anatomy-faint)}
+.gg-brand{font-family:var(--anatomy-mono);font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--anatomy-strong)}
+.gg-nav{display:flex;gap:16px;flex:1;flex-wrap:wrap}
+.gg-nav a{color:var(--anatomy-muted);text-decoration:none;font-size:13px}
+.gg-nav a[aria-current]{color:var(--anatomy-strong)}
+.gg-tools{display:flex;gap:8px}
+.gg-btn{font:600 12px var(--anatomy-mono);color:var(--anatomy-strong);background:var(--anatomy-card);border:0;box-shadow:0 0 0 1px var(--anatomy-lo);padding:6px 10px;cursor:pointer}
+.gg-btn:focus-visible,.iso-svg:focus-visible,.gg-card:focus-visible{outline:2px solid var(--anatomy-blue);outline-offset:2px}
+.gg-main{width:min(880px,100% - 32px);margin:32px auto 96px}
+.gg-intro h1{font-size:28px;color:var(--anatomy-strong);margin:16px 0 4px;letter-spacing:.02em}
+.gg-h{font-size:24px;color:var(--anatomy-strong);margin:56px 0 4px}
+.gg-lead{max-width:640px;margin:0 0 8px}
+.gg-era h2{font-size:17px;color:var(--anatomy-strong);margin:40px 0 12px;font-weight:600}
+.gg-era-n{font-family:var(--anatomy-mono);font-size:12px;color:var(--anatomy-muted);margin-right:8px;font-weight:400}
+.gg-era-span{display:block;font-size:13px;color:var(--anatomy-muted);font-weight:400;margin-top:2px}
+.gg-cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.gg-card{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:12px 14px;background:var(--anatomy-card);box-shadow:0 0 0 1px var(--anatomy-faint);text-decoration:none;color:var(--anatomy-text);height:100%}
+.gg-card:hover{box-shadow:0 0 0 1px var(--anatomy-mid)}
+.gg-num{font-family:var(--anatomy-mono);font-size:12px;color:var(--anatomy-muted);grid-row:span 3}
+.gg-card-name{color:var(--anatomy-strong);font-weight:600}
+.gg-card-date{font-size:12px;font-family:var(--anatomy-mono);color:var(--anatomy-muted)}
+.gg-card-mech{font-size:13px}
+.gg-crumb{font-size:13px;color:var(--anatomy-muted)}
+.gg-crumb a{color:var(--anatomy-muted)}
+.gg-facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px 20px;margin:20px 0 8px}
+.gg-facts dt{font:11px var(--anatomy-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--anatomy-muted)}
+.gg-facts dd{margin:2px 0 0;color:var(--anatomy-strong)}
+.gg-facts code{font-family:var(--anatomy-mono);font-size:13px}
+.gg-badge{font:11px var(--anatomy-mono);padding:2px 6px;box-shadow:0 0 0 1px var(--anatomy-lo);color:var(--anatomy-text)}
+.gg-badge[data-status="CONFIRMED"]{box-shadow:0 0 0 1px var(--anatomy-green);color:var(--anatomy-green)}
+.gg-badge[data-status="DISPUTED"]{box-shadow:0 0 0 1px var(--anatomy-red);color:var(--anatomy-red)}
+.gg-sec h2{font-size:16px;color:var(--anatomy-strong);margin:32px 0 6px}
+.gg-pending{color:var(--anatomy-muted);font-style:italic;margin:0}
+.gg-pager{display:flex;justify-content:space-between;gap:16px;margin-top:48px;font-size:14px}
+@media (max-width:560px){.gg-head{gap:10px;flex-wrap:wrap}.gg-nav{order:3;flex-basis:100%}}
+.gg-note{font-size:13px;color:var(--anatomy-muted);max-width:680px}
+.gg-toc{font-size:13px;line-height:2}
+.gg-toc a{color:var(--anatomy-text)}
+.gg-src{padding-left:18px;font-size:13px}
+.gg-src li{margin:4px 0}
+.gg-src-type{font-family:var(--anatomy-mono);font-size:11px;color:var(--anatomy-muted)}
+.gg-makes{list-style:none;padding:0;margin:0;border-left:1px solid var(--anatomy-lo)}
+.gg-make{position:relative;padding:4px 0 18px 20px}
+.gg-make::before{content:"";position:absolute;left:-4px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--anatomy-page);box-shadow:0 0 0 1px var(--anatomy-mid)}
+.gg-make-date{font:12px var(--anatomy-mono);color:var(--anatomy-muted)}
+.gg-make h3{font-size:15px;color:var(--anatomy-strong);margin:2px 0 4px;font-weight:600}
+.gg-make p{margin:0 0 4px;max-width:680px}
+.gg-make-changed{font-size:13px}
+.gg-make details{font-size:13px;color:var(--anatomy-muted)}
+.gg-make summary{cursor:pointer}
+.gg-badge{display:inline-block;white-space:nowrap;vertical-align:2px}

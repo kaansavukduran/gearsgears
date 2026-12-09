@@ -1,6 +1,21 @@
-# GearsGears · Plan v0.2
+# GearsGears · Plan v0.3
 
-Tarih: 2026-12-09 · Durum: PROPOSED (henüz kod yok) · Önceki sürüm: v0.1 (SUPERSEDED)
+Tarih: 2026-12-09 · Durum: Faz 1 başladı · Önceki sürümler: v0.1, v0.2 (SUPERSEDED)
+
+## v0.3 değişiklikleri
+
+1. **Yapım katmanı eklendi.** Her istasyon, parçalarının o dönemde nasıl yapıldığını öğretir. Yöntem sonraki dönemde değiştiyse yeni yöntem de gösterilir.
+2. **Yapım Atlası** sayfası eklendi. 9 parça türü, 39 kayıt: dişli çark, yay, mil ve yatak, vida, torna, ip ve makara, metal işleme, ahşap parçalar, program ortamı (pim, kart).
+3. Her yapım kaydı: dönem · yöntem · alet ve malzeme · "ne değişti" · kaynaklar.
+4. Tarihler web aramasıyla kontrol edildi. Düzeltilen tarihler `src/data/stations.ts` içinde. Durum etiketleri: `SOURCED` (kaynak bulundu, tam metin henüz okunmadı), `DISPUTED` (tartışmalı), `ASSUMED` (kaynak bulunamadı).
+5. Yayın dalı `main`. GitHub Actions her `main` push'unda siteyi yayınlar.
+
+## Yapım katmanı: kural
+
+1. Bir parça bir istasyonda ilk kez görünürse, o dönemin yapım yöntemi öğretilir.
+2. Aynı parça sonraki bir istasyonda farklı yöntemle yapılıyorsa, istasyon "ne değişti" kaydını gösterir.
+3. Kaynakta yöntem yoksa sayfa bunu açıkça yazar. Örnek: 15. yy zembereklerinin yapım yöntemi kaynaklarda yok; belgelenmiş en eski tarif 1780 tarihli.
+4. Faz 4'ten itibaren önemli yapım yöntemleri için küçük etkileşimli figürler eklenir: bölme plakası ile çark bölme, Vitruvius yöntemiyle vida sarmalı çizme, yay sertleştirme ve menevişleme, kayıp mum döküm, sırıklı torna.
 
 ## 0. v0.1'den farklar
 
@@ -187,8 +202,8 @@ Her faz canlı sitede bir güncelleme ile biter. Süreler PROPOSED tahmindir.
 
 | Faz | İçerik | Kabul ölçütü | Süre |
 |---|---|---|---|
-| 0 · Kaynaklar | 39 istasyonun tarih, yer ve sayıları. `content/stations/*/sources.json`. | Her iddia: kaynak türü, kurum, yıl, bağlantı, erişim tarihi. Rivayet olanlar işaretli. | 6–8 sa |
-| 1 · İskelet ve yayın | Vite + TS, hash router, TR/EN, boş zaman çizgisi, Pages iş akışı. | Canlı adres açılır. Dil düğmesi çalışır. Konsol hatası 0. | 3–4 sa |
+| 0 · Kaynaklar | 39 istasyon + 39 yapım kaydı. Arama turu bitti. Kalan iş: her kaynağı açıp okumak, erişim tarihi eklemek. | Her iddia: kaynak türü, kurum, yıl, bağlantı, erişim tarihi. Rivayet olanlar işaretli. | 6–8 sa |
+| 1 · İskelet ve yayın | Vite + TS, hash router, TR/EN, zaman çizgisi, istasyon şablonu, Yapım Atlası, Pages iş akışı, ana sayfada iki çark figürü. | Canlı adres açılır. Dil düğmesi çalışır. Konsol hatası 0. | 3–4 sa |
 | 2 · Model | Çözücü: hız, yön, kuvvet kazancı, kilitlenme. | Vitest: kaldıraç, makara, çark çifti, ara çark, bileşik dizi, çelişkili döngü. | 4–6 sa |
 | 3 · Atölye MVP | Delikli tahta, kaldıraç, makara, tekerlek, düz çark, krank. Kilit sistemi. Kayıt. | 390 px ekranda 5 parçalı düzenek kurulur, oran doğru görünür. | 8–10 sa |
 | 4 · Çağ 1 | İstasyon 1–7, kart figürleri, görevler. | Her istasyon iki dilde tam. Görevler otomatik kontrol edilir. | 12–16 sa |
@@ -214,4 +229,4 @@ Toplam: yaklaşık 140–180 saat.
 
 ## 8. Açık sorular
 
-1. Yayın dalı: `main` dalı oluşturulsun mu? Şu an varsayılan dal `ccr-885a8e4f-2sno72`. Pages iş akışı varsayılan daldan yayın yapar.
+Yok.
