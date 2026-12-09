@@ -1,0 +1,1248 @@
+{
+ "accessed": "2026-12-09",
+ "stations": [
+  {
+   "n": 1,
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Archimedes_on_statics/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 1,
+   "url": "https://math.nyu.edu/Archimedes/Lever/LeverLaw.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 1,
+   "url": "https://www.britannica.com/technology/lever",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 2,
+   "url": "https://www.britannica.com/technology/simple-machine",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 2,
+   "url": "https://en.wikipedia.org/wiki/Inclined_plane",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 3,
+   "url": "https://www.nature.com/articles/440755a",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 4,
+   "url": "https://slovenia.si/art-and-cultural-heritage/worlds-oldest-wheel-found-in-slovenia",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 4,
+   "url": "https://en.wikipedia.org/wiki/Bronocice_pot",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 5,
+   "url": "https://en.wikipedia.org/wiki/Potter%27s_wheel",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 5,
+   "url": "https://heritageportal.buckinghamshire.gov.uk/theme/tbc463",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 5,
+   "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 6,
+   "url": "https://en.wikipedia.org/wiki/Shadoof",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 6,
+   "url": "https://www.britannica.com/technology/lever",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 7,
+   "url": "https://www.britishmuseum.org/collection/object/W_1849-0502-6",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 7,
+   "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 8,
+   "url": "https://en.wikipedia.org/wiki/Windlass",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 8,
+   "url": "https://www.britannica.com/technology/simple-machine",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Fetch failed: DNS ENOTFOUND (host outside the session's allowed network); claim NOT checked."
+  },
+  {
+   "n": 9,
+   "url": "https://muse.jhu.edu/article/40151/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 10,
+   "url": "https://britannica.com/biography/Ctesibius-of-Alexandria",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 10,
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 11,
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Aristotle/Mechanica*.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 11,
+   "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 12,
+   "url": "https://en.wikipedia.org/wiki/Saqiyah",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 13,
+   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 13,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 13,
+   "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 13,
+   "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 14,
+   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/Trip_hammer",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 15,
+   "url": "https://en.wikipedia.org/wiki/Huan_Tan",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 16,
+   "url": "https://catalogue.museogalileo.it/indepth/Odometer.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 16,
+   "url": "https://britannica.com/EBchecked/topic/425201/odometer",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 17,
+   "url": "https://www.aramcoworld.com/articles/2019/robots-of-ages-past",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 17,
+   "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 18,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co55656/chinese-south-pointing-chariot",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 18,
+   "url": "https://en.wikipedia.org/wiki/South-pointing_chariot",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 19,
+   "url": "https://www.britannica.com/biography/Su-Song",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 19,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 20,
+   "url": "https://discovery.ucl.ac.uk/10186932/1/What%20do%20dendrochronology%20and%20other%20timber-dating%20methods%20tell%20us%20about%20the%20history%20of%20english%20post%20mills%20.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 20,
+   "url": "https://new.millsarchive.org/library/index/?which=8434",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 21,
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 21,
+   "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 22,
+   "url": "https://www.britannica.com/technology/verge-escapement",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 22,
+   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 23,
+   "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 24,
+   "url": "https://www.cabinet.ox.ac.uk/node/15166",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 24,
+   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 25,
+   "url": "https://watchesbysjx.com/2026/10/insight-maltese-cross.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 25,
+   "url": "https://horopedia.org/stopwork/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 26,
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 26,
+   "url": "https://history.computer.org/schickard.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 27,
+   "url": "https://artsandculture.google.com/asset/pascal-s-arithmetic-machine-later-known-as-the-pascaline-blaise-pascal/gAFw--kWgYsJ6A",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 27,
+   "url": "https://en.wikipedia.org/wiki/Pascaline",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 28,
+   "url": "https://www.aps.org/apsnews/2017/06/huygens-patents-first-pendulum-clock",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 28,
+   "url": "https://www.metmuseum.org/en/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 28,
+   "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 29,
+   "url": "https://www.britannica.com/technology/Step-Reckoner",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 29,
+   "url": "https://en.wikipedia.org/wiki/Stepped_reckoner",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 30,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 31,
+   "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 32,
+   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 32,
+   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 33,
+   "url": "https://si.edu/object/thomas-arithmometer:nmah_690692",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 33,
+   "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 34,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 34,
+   "url": "https://www.computerhistory.org/babbage/modernsequel/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 35,
+   "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 36,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 37,
+   "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 38,
+   "url": "https://history.computer.org/bush.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 38,
+   "url": "https://www.computerhistory.org/revolution/story/143",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "n": 39,
+   "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  }
+ ],
+ "making": [
+  {
+   "index": 0,
+   "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 0,
+   "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 0,
+   "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 1,
+   "url": "https://new.millsarchive.org/glossary/a-z-glossary/3411",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 1,
+   "url": "https://en.wikipedia.org/wiki/Watermill",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 1,
+   "url": "https://engr.psu.edu/MTAH/articles/vertical_waterwheel.htm",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 2,
+   "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 2,
+   "url": "https://www.britishmuseum.org/collection/object/H_1958-1006-2138",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 2,
+   "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 3,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co484251",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 3,
+   "url": "https://www.roberthooke.org/life-times-h4.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 3,
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 4,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co2034/wheel-cutting-engine-1770-1785",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 5,
+   "url": "https://timeandnavigation.si.edu/multimedia-asset/dividing-engine",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 5,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60571",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 5,
+   "url": "https://gracesguide.co.uk/Jesse_Ramsden:_Circular_Dividing_Engines",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 6,
+   "url": "https://mysite.du.edu/~etuttle/tech/cycloid.htm",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 6,
+   "url": "https://en.wikipedia.org/wiki/Involute_gear",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 6,
+   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 7,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46508/brown-and-sharpe-first-universal-milling-machine-milling-machine",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 7,
+   "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 8,
+   "url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 8,
+   "url": "https://gleason.com/en/operations/gleason-pfauter-maschinenfabrik-gmbh-ludwigsburg-germany/this-is-our-story",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 9,
+   "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 9,
+   "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 10,
+   "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 10,
+   "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 11,
+   "url": "https://en.wikipedia.org/wiki/Composite_bow",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 11,
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10216659/1/Reassessing%20the%20Evidence%20for%20the%20Composite%20Bow%20in%20Ancient%20Eurasia.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 12,
+   "url": "https://www.cabinet.ox.ac.uk/node/15166",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 12,
+   "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 12,
+   "url": "https://www.frick.org/exhibitions/clocks/clocks",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 13,
+   "url": "https://en.wikipedia.org/wiki/Mainspring",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 13,
+   "url": "https://horopedia.org/?p=37180",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 14,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557653/pre-balance-spring-era-watch-movement-by-thomas-tompion-c1671-verge-watch-movement",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 14,
+   "url": "https://www.metmuseum.org/art/collection/search/194081",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 15,
+   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 15,
+   "url": "https://www.sheffieldmuseums.org.uk/whats-on/benjamin-huntsman-clock/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 16,
+   "url": "https://whgroup.org/our-story/2020/03/manufacturing-innovations",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 16,
+   "url": "https://en.wikipedia.org/wiki/Piano_wire",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 17,
+   "url": "https://gracesguide.co.uk/Obadiah_Elliot",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 17,
+   "url": "https://en.wikipedia.org/wiki/Leaf_spring",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 18,
+   "url": "https://humanist.de/rome/rts/wagon.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 18,
+   "url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 19,
+   "url": "https://www.metmuseum.org/art/collection/search/194095",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 19,
+   "url": "https://en.wikipedia.org/wiki/Jewel_bearing",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 20,
+   "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 20,
+   "url": "https://en.wikipedia.org/wiki/Verneuil_method",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 21,
+   "url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 21,
+   "url": "https://www.machinery.co.uk/content/news/schaeffler-celebrates-125th-anniversary-of-ball-grinding-mill",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 22,
+   "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.6.1-10.6.4",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 23,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 23,
+   "url": "https://gracesguide.co.uk/Jesse_Ramsden",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 24,
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 24,
+   "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 25,
+   "url": "https://digital.library.cornell.edu/catalog/ss:39357603",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 25,
+   "url": "https://egyptianexpedition.org/articles/two-pivots-of-the-7th-century-bce/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 26,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46289/wooden-pole-lathe",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 26,
+   "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 27,
+   "url": "https://www.finewoodworking.com/2026/11/04/in-defense-of-the-spring-pole-lathe",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 28,
+   "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 28,
+   "url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 29,
+   "url": "https://en.wikipedia.org/wiki/Ropewalk",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 29,
+   "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 30,
+   "url": "https://thedockyard.co.uk/master-ropemakers/about-us/our-buildings/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 31,
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46697",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 31,
+   "url": "https://historicengland.org.uk/research/results/reports/7165/THEPORTSMOUTHBLOCKMILLS-THESTARTOFAREVOLUTION",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 32,
+   "url": "https://link.springer.com/article/10.1007/s12520-023-01731-6",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 32,
+   "url": "https://ajaonline.org/wp-content/uploads/2011/04/AJA1134Amzallag_0.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 33,
+   "url": "https://www.britannica.com/technology/hand-tool/File",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 33,
+   "url": "https://ia600802.us.archive.org/29/items/ATreatiseOnFilesAndRasps1878/A%20Treatise%20on%20Files%20and%20Rasps%201878.pdf",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 34,
+   "url": "https://www.cabinet.ox.ac.uk/node/14826",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 34,
+   "url": "https://hmsjournal.org/index.php/home/article/download/242/231/231",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 35,
+   "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 36,
+   "url": "https://newhallmill.uk/stone-nut-gear-wheel",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 36,
+   "url": "https://new.millsarchive.org/glossary/a-z-glossary/2854",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 36,
+   "url": "https://cameo.mfa.org/wiki/Hornbeam",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 37,
+   "url": "https://www.britannica.com/art/music-box",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 37,
+   "url": "https://www.mmdigest.com/Archives/Digests/199511/1995.11.15.05.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 38,
+   "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 38,
+   "url": "https://www.si.edu/spotlight/punch-cards",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  },
+  {
+   "index": 38,
+   "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+   "reachable": false,
+   "supports": "unreachable",
+   "evidence": "",
+   "note": "Not fetched: session network blocks outbound hosts (WebFetch ENOTFOUND on 5 hosts, curl to wikipedia/computerhistory/sciencemuseum also failed); claim NOT checked. Page may well be live."
+  }
+ ],
+ "corrections": []
+}
