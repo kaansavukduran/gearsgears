@@ -4,7 +4,7 @@ import {
   diffColumns, diffStep, POLYS,
   integrate, exactOf,
   chariotStep, pointerWorld, type Pose,
-  MOON_PER_YEAR, antikytheraAt, eclipseAt, sarosMonthDate, julianDate, SAROS_FM1_JD, SYNODIC_DAYS,
+  MOON_PER_YEAR, antikytheraAt, eclipseAt, sarosGlyph, sarosMonthDate, julianDate, SAROS_FM1_JD, SYNODIC_DAYS,
 } from "../src/engine/masterpieces";
 
 describe("Pascaline", () => {
@@ -133,5 +133,28 @@ describe("Antikythera dönemi (Freeth 2014, PMC4116162)", () => {
     expect([d.y, d.m]).toEqual([-206, 7]);
     expect(Math.abs(d.d - 17)).toBeLessThanOrEqual(1);
     expect(eclipseAt(-22).solar).toBe(true);
+  });
+});
+
+describe("Saros kadranı glifleri (Freeth 2014, PMC4116162)", () => {
+  const cells = Array.from({ length: 223 }, (_, m) => sarosGlyph(m));
+  it("kaynaktaki glifler: 13 Η, 78 Η, 137 Σ, 149 Σ", () => {
+    expect(cells[12]!.solar).toBe(true);
+    expect(cells[77]!.solar).toBe(true);
+    expect(cells[136]!.lunar).toBe(true);
+    expect(cells[148]!.lunar).toBe(true);
+  });
+  it("sayılar kadrana yakın: 51 glif (38 Σ, 28 Η)", () => {
+    const g = cells.filter((c) => c.lunar || c.solar).length;
+    const l = cells.filter((c) => c.lunar).length;
+    const h = cells.filter((c) => c.solar).length;
+    expect(g).toBe(51);
+    expect(Math.abs(l - 38)).toBeLessThanOrEqual(1);
+    expect(Math.abs(h - 28)).toBeLessThanOrEqual(1);
+  });
+  it("ay EP'leri 6 ay arayla, arada 5 aylık atlamalar (Babil şeması)", () => {
+    const lunar = cells.map((c, i) => (c.lunar ? i : -1)).filter((i) => i >= 0);
+    const gaps = new Set(lunar.slice(1).map((v, i) => v - lunar[i]!));
+    expect([...gaps].sort()).toEqual([5, 6]);
   });
 });

@@ -7,7 +7,7 @@ import {
   diffColumns, diffStep, POLYS, type PolyId,
   integrate, exactOf, type IntegratorMode,
   chariotStep, pointerWorld, type Pose,
-  antikytheraAt, eclipseAt, MONTHS_PER_YEAR, sarosMonthDate,
+  antikytheraAt, sarosGlyph, MONTHS_PER_YEAR, sarosMonthDate,
   springTorque, fuseeRadius, fuseeOutput,
   drumTeethEngaged, weave, CARD_PRESETS,
   TIDE, tideLevel, beatPeriod,
@@ -530,7 +530,7 @@ function antikytheraSpec(): Spec {
     c.circle(cx, cy, 3, P.hi, P.hi);
   };
   const glyphOf = (cell: number, cycleStart: number) => {
-    const e = eclipseAt(cycleStart + cell);
+    const e = sarosGlyph(cycleStart + cell);
     return (e.solar ? "Η" : "") + (e.lunar ? "Σ" : "");
   };
   return {
@@ -552,7 +552,7 @@ function antikytheraSpec(): Spec {
     live() { const s = antikytheraAt(years); return { years, sun: s.sun, moon: s.moon, phase: s.phase, metonic: s.metonic, saros: s.saros }; },
     read() {
       const s = antikytheraAt(years);
-      const e = eclipseAt(s.month);
+      const e = sarosGlyph(s.month);
       const ecl = [e.solar ? t("mp.ak.solar") : "", e.lunar ? t("mp.ak.lunar") : ""].filter(Boolean).join(", ") || t("mp.ak.none");
       const d = sarosMonthDate(s.month);
       // Ay adı: Jülyen takvimi; Intl yalnız ad için (yıl kullanılmaz).
