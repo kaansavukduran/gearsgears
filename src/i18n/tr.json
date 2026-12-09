@@ -206,5 +206,15 @@
   "mp.ak.solarShort": "Güneş",
   "mp.ak.lunarShort": "Ay",
   "mp.ak.front": "Ön yüz: zodyak, Güneş, Ay",
-  "mp.ak.train": "Ay dişli dizisi"
+  "mp.ak.train": "Ay dişli dizisi",
+  "mp.fu.lead": "Kurulu yay güçlü çeker, gevşedikçe zayıflar. Zincir, fuzenin dar ucundan başlar. Yay zayıfladıkça zincir daha geniş yarıçapa geçer ve kol uzar. Çıkış torku sabit kalır, saat düzgün işler.",
+  "mp.fu.toggle": "Fuze kullan",
+  "mp.fu.unwound": "Gevşeme",
+  "mp.fu.spring": "yay torku",
+  "mp.fu.out": "Çıkış torku",
+  "mp.fu.barrel": "yay kutusu",
+  "mp.fu.cone": "fuze (koni)",
+  "mp.fu.drum": "düz tambur",
+  "mp.fu.noFusee": "fuze olmadan",
+  "mp.fu.train": "saat dizisine"
 }

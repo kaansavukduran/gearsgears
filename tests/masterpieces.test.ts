@@ -80,3 +80,12 @@ describe("Antikythera", () => {
     expect(n).toBeLessThan(90);
   });
 });
+
+import { fuseeOutput, fuseeRadius } from "../src/engine/masterpieces";
+describe("Fuze", () => {
+  it("fuze ile çıkış torku sabit, fuze olmadan yarıya düşer", () => {
+    for (const u of [0, 0.25, 0.5, 1]) expect(fuseeOutput(u, true)).toBeCloseTo(1, 12);
+    expect(fuseeOutput(1, false)).toBeCloseTo(0.5, 12);
+    expect(fuseeRadius(1)).toBeCloseTo(2, 12);
+  });
+});

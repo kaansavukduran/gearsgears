@@ -7,9 +7,10 @@ import {
   integrate, exactOf, type IntegratorMode,
   chariotStep, pointerWorld, type Pose,
   antikytheraAt, eclipseAt, MONTHS_PER_YEAR,
+  springTorque, fuseeRadius, fuseeOutput,
 } from "../engine/masterpieces";
 
-export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera";
+export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera" | "fusee";
 
 export const MASTERPIECE: Record<string, Masterpiece> = {
   antikythera: "antikythera",
@@ -17,6 +18,7 @@ export const MASTERPIECE: Record<string, Masterpiece> = {
   pascaline: "pascaline",
   "difference-engine": "difference",
   "differential-analyzer": "integrator",
+  "spring-clock": "fusee",
 };
 
 type Handle = { destroy(): void };
@@ -29,6 +31,7 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
     case "integrator": return canvasWidget(host, integratorSpec(), onSolved);
     case "chariot": return canvasWidget(host, chariotSpec(), onSolved);
     case "antikythera": return canvasWidget(host, antikytheraSpec(), onSolved);
+    case "fusee": return canvasWidget(host, fuseeSpec(), onSolved);
   }
 }
 
@@ -518,6 +521,77 @@ function antikytheraSpec(): Spec {
       c.circle(452, 258, 2.2, P.hi, P.hi, 1); c.text(t("mp.ak.solarShort"), 460, 258, "left", P.mid, 9);
       c.circle(512, 258, 2.6, P.hi, undefined, 1); c.text(t("mp.ak.lunarShort"), 520, 258, "left", P.mid, 9);
       c.text(`${t("mp.ak.train")}: 64/38 · 48/24 · 127/32 = 254/19`, 300, 286, "center", P.mid, 10);
+    },
+  };
+}
+
+/* ---------- Yaylı saat: fuze ---------- */
+
+function fuseeSpec(): Spec {
+  let u = 0;
+  let withFusee = true;
+  let spin = 0;
+  return {
+    W: 600, H: 280,
+    lead: t("mp.fu.lead"),
+    controls: `<label class="ws-field"><input type="checkbox" checked data-fusee> ${t("mp.fu.toggle")}</label>`,
+    step(dt) {
+      u = Math.min(1, u + dt * 0.12);
+      spin += dt * 4 * fuseeOutput(u, withFusee);
+      return u >= 1;
+    },
+    reset() { u = 0; spin = 0; },
+    input(el) { if (el.matches("[data-fusee]")) { withFusee = (el as HTMLInputElement).checked; this.reset(); } },
+    solved: () => u >= 1 && withFusee,
+    read: () => `${t("mp.fu.unwound")}: ${(u * 100).toFixed(0)} % · ${t("mp.fu.spring")}: ${springTorque(u).toFixed(2)} · ${t("mp.fu.out")}: ${fuseeOutput(u, withFusee).toFixed(2)}`,
+    draw(c) {
+      const { ctx, P } = c;
+      // Yay kutusu (namlu)
+      const bx = 80, by = 130, BR = 52;
+      c.circle(bx, by, BR, P.hi, P.face, 1.4);
+      ctx.beginPath();
+      const coils = 2 + 5 * (1 - u);
+      for (let i = 0; i <= 200; i++) {
+        const a = (i / 200) * coils * 2 * Math.PI;
+        const r = 8 + (i / 200) * (BR - 14) * (0.55 + 0.45 * u);
+        const x = bx + Math.cos(a) * r, y = by + Math.sin(a) * r;
+        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      ctx.strokeStyle = P.blue; ctx.lineWidth = 1.4; ctx.stroke();
+      c.text(t("mp.fu.barrel"), bx, by + BR + 16, "center", P.mid, 10);
+      // Fuze konisi (yandan): üst dar, alt geniş
+      const fx = 250, fTop = 70, fBot = 200, rMin = 14;
+      const rAt = (v: number) => (withFusee ? fuseeRadius(v, rMin) : rMin * 1.4);
+      ctx.beginPath();
+      ctx.moveTo(fx - rAt(0), fTop); ctx.lineTo(fx + rAt(0), fTop);
+      for (let i = 0; i <= 20; i++) { const v = i / 20; ctx.lineTo(fx + rAt(v), fTop + (fBot - fTop) * v); }
+      for (let i = 20; i >= 0; i--) { const v = i / 20; ctx.lineTo(fx - rAt(v), fTop + (fBot - fTop) * v); }
+      ctx.closePath(); ctx.fillStyle = P.face; ctx.fill(); ctx.strokeStyle = P.hi; ctx.lineWidth = 1.4; ctx.stroke();
+      for (let i = 1; i < 12; i++) { const v = i / 12; const y = fTop + (fBot - fTop) * v; c.line(fx - rAt(v), y, fx + rAt(v), y, P.faint, 0.8); }
+      // Zincir: namlu üstünden fuzedeki o anki yüksekliğe
+      const cy = fTop + (fBot - fTop) * u;
+      c.line(bx, by - BR, fx - rAt(u), cy, P.lit, 2);
+      c.circle(fx - rAt(u), cy, 3, P.lit, P.lit);
+      c.text(withFusee ? t("mp.fu.cone") : t("mp.fu.drum"), fx + 30, fTop - 10, "center", P.mid, 10);
+      // Çıkış çarkı
+      const ox = fx, oy = 236;
+      c.circle(ox, oy + 6, 12, P.hi, P.face, 1.2);
+      c.line(ox, oy + 6, ox + Math.cos(spin) * 12, oy + 6 + Math.sin(spin) * 12, P.red, 1.6);
+      c.text(t("mp.fu.train"), ox + 18, oy + 6, "left", P.mid, 10);
+      // Grafik: çıkış torku
+      const gx0 = 350, gx1 = 585, gy0 = 40, gy1 = 220;
+      const X = (v: number) => gx0 + (gx1 - gx0) * v;
+      const Y = (v: number) => gy1 - (gy1 - gy0) * v / 1.2;
+      c.line(gx0, gy1, gx1, gy1, P.faint, 1); c.line(gx0, gy0, gx0, gy1, P.faint, 1);
+      c.text(t("mp.fu.out"), gx0, gy0 - 14, "left", P.mid, 10);
+      c.text(t("mp.fu.unwound") + " →", gx1, gy1 + 14, "right", P.mid, 10);
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath(); for (let i = 0; i <= 50; i++) { const v = i / 50; i ? ctx.lineTo(X(v), Y(springTorque(v))) : ctx.moveTo(X(v), Y(springTorque(v))); }
+      ctx.strokeStyle = P.mid; ctx.lineWidth = 1; ctx.stroke(); ctx.setLineDash([]);
+      c.text(t("mp.fu.noFusee"), X(1), Y(0.5) + 14, "right", P.mid, 9);
+      ctx.beginPath(); for (let i = 0; i <= 50; i++) { const v = (i / 50) * u; i ? ctx.lineTo(X(v), Y(fuseeOutput(v, withFusee))) : ctx.moveTo(X(v), Y(fuseeOutput(v, withFusee))); }
+      ctx.strokeStyle = P.strong; ctx.lineWidth = 2; ctx.stroke();
+      c.circle(X(u), Y(fuseeOutput(u, withFusee)), 3.5, P.strong, P.strong);
     },
   };
 }

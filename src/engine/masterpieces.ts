@@ -149,3 +149,12 @@ export function antikytheraAt(years: number) {
     exeligmos: ((Math.floor(m / 223) % 3) + 3) % 3,
   };
 }
+
+/* ---------- Fuze ---------- */
+
+/** Yay torku (göreli): u = gevşeme oranı 0 (tam kurulu) … 1. Basit doğrusal model. */
+export const springTorque = (u: number) => 1 - 0.5 * u;
+/** Fuze yarıçapı: zincir kuvveti azaldıkça kol uzar. Çıkış torku = kuvvet × yarıçap sabit kalır. */
+export const fuseeRadius = (u: number, rMin = 1) => rMin / springTorque(u);
+/** Çıkış torku (göreli). Fuze yoksa yarıçap sabit rMin. */
+export const fuseeOutput = (u: number, withFusee: boolean) => springTorque(u) * (withFusee ? fuseeRadius(u) : 1);

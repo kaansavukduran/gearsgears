@@ -206,5 +206,15 @@
   "mp.ak.solarShort": "Sun",
   "mp.ak.lunarShort": "Moon",
   "mp.ak.front": "Front: zodiac, Sun, Moon",
-  "mp.ak.train": "Moon gear train"
+  "mp.ak.train": "Moon gear train",
+  "mp.fu.lead": "A wound spring pulls hard and gets weaker as it unwinds. The chain starts at the narrow end of the fusee. As the spring gets weaker, the chain moves to a larger radius and the lever gets longer. The output torque stays constant, and the clock keeps an even rate.",
+  "mp.fu.toggle": "Use the fusee",
+  "mp.fu.unwound": "Unwound",
+  "mp.fu.spring": "spring torque",
+  "mp.fu.out": "Output torque",
+  "mp.fu.barrel": "barrel",
+  "mp.fu.cone": "fusee (cone)",
+  "mp.fu.drum": "plain drum",
+  "mp.fu.noFusee": "without fusee",
+  "mp.fu.train": "to the going train"
 }
