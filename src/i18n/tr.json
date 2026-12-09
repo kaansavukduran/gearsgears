@@ -242,5 +242,13 @@
   "mp.cd.rows": "Kart",
   "mp.cd.row": "kart",
   "mp.cd.pins": "Pim",
-  "mp.cd.step": "adım"
+  "mp.cd.step": "adım",
+  "mp.td.lead": "Her makara bir krank-kızakla iner-çıkar ve bir sinüs dalgası üretir. Tek bir ip bütün makaraların üstünden geçer, bu yüzden ipin ucu bütün dalgaların toplamı kadar hareket eder. Kalem bu toplamı kâğıda yazar: bu bir Fourier toplamıdır. Periyotlar gerçek bileşenlerdir; genlikler örnek bir liman içindir.",
+  "mp.td.speed": "Hız (saat/s)",
+  "mp.td.day": "Gün",
+  "mp.td.level": "seviye",
+  "mp.td.beat": "M2+S2 vurusu",
+  "mp.td.days": "gün",
+  "mp.td.paper": "Kâğıt: son 6 gün",
+  "mp.td.pulleys": "Makaralar ve ip"
 }

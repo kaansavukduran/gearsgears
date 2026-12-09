@@ -9,9 +9,10 @@ import {
   antikytheraAt, eclipseAt, MONTHS_PER_YEAR,
   springTorque, fuseeRadius, fuseeOutput,
   drumTeethEngaged, weave, CARD_PRESETS,
+  TIDE, tideLevel, beatPeriod,
 } from "../engine/masterpieces";
 
-export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera" | "fusee" | "stepped" | "weave" | "musicbox";
+export type Masterpiece = "pascaline" | "difference" | "integrator" | "chariot" | "antikythera" | "fusee" | "stepped" | "weave" | "musicbox" | "tide";
 
 export const MASTERPIECE: Record<string, Masterpiece> = {
   antikythera: "antikythera",
@@ -26,6 +27,7 @@ export const MASTERPIECE: Record<string, Masterpiece> = {
   curta: "stepped",
   jacquard: "weave",
   "music-box": "musicbox",
+  "tide-predictor": "tide",
 };
 
 type Handle = { destroy(): void };
@@ -42,6 +44,7 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
     case "stepped": return canvasWidget(host, steppedSpec(), onSolved);
     case "weave": return cards(host, "weave", onSolved);
     case "musicbox": return cards(host, "music", onSolved);
+    case "tide": return canvasWidget(host, tideSpec(), onSolved);
   }
 }
 
@@ -789,4 +792,77 @@ function cards(host: HTMLElement, mode: "weave" | "music", onSolved?: () => void
   });
   renderGrid(); drawCloth(rows); status();
   return { destroy() { clearTimeout(timer); void audio?.close(); } };
+}
+
+/* ---------- Kelvin gelgit makinesi ---------- */
+
+function tideSpec(): Spec {
+  const amps: number[] = TIDE.map((c) => c.amp);
+  let tH = 0; // saat
+  let speed = 24; // saat / saniye
+  const WINDOW = 24 * 6;
+  return {
+    W: 600, H: 300,
+    lead: t("mp.td.lead"),
+    controls: TIDE.map((c, i) => `<label class="ws-field">${c.id} <input type="range" min="0" max="1" step="0.01" value="${c.amp}" data-amp="${i}"> <output>${c.amp.toFixed(2)}</output></label>`).join("") +
+      `<label class="ws-field">${t("mp.td.speed")} <input type="range" min="4" max="96" step="4" value="24" data-speed> <output>24</output></label>`,
+    step(dt) { tH += dt * speed; },
+    reset() { tH = 0; },
+    input(el) {
+      const i = (el as HTMLElement).dataset.amp;
+      if (i !== undefined) { amps[Number(i)] = Number(el.value); el.parentElement!.querySelector("output")!.textContent = Number(el.value).toFixed(2); }
+      if (el.matches("[data-speed]")) { speed = Number(el.value); el.parentElement!.querySelector("output")!.textContent = el.value; }
+    },
+    solved: () => tH >= beatPeriod(TIDE[0].period, TIDE[1].period),
+    read: () => `${t("mp.td.day")} ${(tH / 24).toFixed(1)} · ${t("mp.td.level")} ${tideLevel(tH, amps).toFixed(2)} · ${t("mp.td.beat")} ${(beatPeriod(TIDE[0].period, TIDE[1].period) / 24).toFixed(2)} ${t("mp.td.days")}`,
+    draw(c) {
+      const { ctx, P } = c;
+      // Makaralar: her biri krank-kızak ile iner-çıkar
+      const x0 = 40, dxp = 44, baseY = 150, A = 34;
+      const ys = TIDE.map((comp, i) => baseY + amps[i]! * A * Math.cos((2 * Math.PI * tH) / comp.period) * (i % 2 ? -1 : 1));
+      // İp: sabit uçtan başlar, makaraların altından/üstünden geçer
+      ctx.beginPath();
+      ctx.moveTo(x0 - 20, 40);
+      TIDE.forEach((_, i) => {
+        const x = x0 + i * dxp;
+        const y = ys[i]!;
+        const side = i % 2 ? -1 : 1;
+        ctx.lineTo(x - 10, y + side * 10);
+        ctx.lineTo(x + 10, y + side * 10);
+      });
+      const level = tideLevel(tH, amps);
+      const penY = baseY - level * A * 0.9;
+      const penX = 285;
+      ctx.lineTo(x0 + 5 * dxp, 40);
+      ctx.lineTo(penX, 40);
+      ctx.lineTo(penX, penY);
+      ctx.strokeStyle = P.lit; ctx.lineWidth = 1.4; ctx.stroke();
+      TIDE.forEach((comp, i) => {
+        const x = x0 + i * dxp;
+        c.line(x, ys[i]!, x, i % 2 ? 260 : 60, P.faint, 1);
+        c.circle(x, ys[i]!, 10, P.hi, P.face, 1.4);
+        c.text(comp.id, x, 280, "center", P.mid, 10);
+        const ca = (2 * Math.PI * tH) / comp.period;
+        c.circle(x, 240, 8, P.faint, undefined, 1);
+        c.line(x, 240, x + Math.cos(ca) * 8, 240 + Math.sin(ca) * 8, P.red, 1.4);
+      });
+      c.circle(penX, penY, 4, P.red, P.red);
+      // Kâğıt: son 6 gün
+      const gx0 = 300, gx1 = 590;
+      ctx.fillStyle = P.face; ctx.fillRect(gx0, 40, gx1 - gx0, 220);
+      c.line(gx0, baseY, gx1, baseY, P.faint, 1);
+      ctx.beginPath();
+      const t0 = Math.max(0, tH - WINDOW);
+      for (let i = 0; i <= 300; i++) {
+        const th = t0 + ((tH - t0) * i) / 300;
+        const x = gx1 - ((tH - th) / WINDOW) * (gx1 - gx0);
+        const y = baseY - tideLevel(th, amps) * A * 0.9;
+        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      ctx.strokeStyle = P.strong; ctx.lineWidth = 1.6; ctx.stroke();
+      c.line(penX, penY, gx1, baseY - level * A * 0.9, P.faint, 0.6);
+      c.text(t("mp.td.paper"), gx0 + 6, 30, "left", P.mid, 10);
+      c.text(t("mp.td.pulleys"), x0 - 20, 20, "left", P.mid, 10);
+    },
+  };
 }

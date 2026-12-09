@@ -107,3 +107,12 @@ describe("Delikli kart", () => {
     expect(w[2]![9]).toBe(CARD_PRESETS.twill![2]![1]);
   });
 });
+
+import { TIDE, tideLevel, beatPeriod } from "../src/engine/masterpieces";
+describe("Gelgit makinesi", () => {
+  it("tek bileşen kendi periyodunda tekrar eder", () => {
+    const a = [1, 0, 0, 0, 0];
+    expect(tideLevel(3, a)).toBeCloseTo(tideLevel(3 + TIDE[0].period, a), 9);
+  });
+  it("M2 + S2 vurusu ≈ 14.77 gün", () => expect(beatPeriod(12.4206, 12) / 24).toBeCloseTo(14.77, 2));
+});

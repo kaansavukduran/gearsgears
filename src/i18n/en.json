@@ -242,5 +242,13 @@
   "mp.cd.rows": "Cards",
   "mp.cd.row": "card",
   "mp.cd.pins": "Pins",
-  "mp.cd.step": "step"
+  "mp.cd.step": "step",
+  "mp.td.lead": "Each pulley moves up and down on a scotch yoke and makes one sine wave. One cord goes over all the pulleys, so the end of the cord moves by the sum of all the waves. The pen writes this sum on the paper: this is a Fourier sum. The periods are the real constituents; the amplitudes are for an example port.",
+  "mp.td.speed": "Speed (hours/s)",
+  "mp.td.day": "Day",
+  "mp.td.level": "level",
+  "mp.td.beat": "M2+S2 beat",
+  "mp.td.days": "days",
+  "mp.td.paper": "Paper: last 6 days",
+  "mp.td.pulleys": "Pulleys and cord"
 }

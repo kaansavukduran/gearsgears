@@ -190,3 +190,21 @@ export const CARD_PRESETS: Record<string, boolean[][]> = {
   twill: Array.from({ length: 8 }, (_, r) => Array.from({ length: 8 }, (_, c) => (c - r + 8) % 4 < 2)),
   diamond: Array.from({ length: 8 }, (_, r) => Array.from({ length: 8 }, (_, c) => Math.abs(c - 3.5) + Math.abs(r - 3.5) < 3.5 && Math.abs(c - 3.5) + Math.abs(r - 3.5) > 1.5)),
 };
+
+/* ---------- Gelgit makinesi: sinüs toplamı ---------- */
+
+/** Gelgit bileşenleri: periyot saat cinsinden. Genlikler örnek bir liman içindir (ASSUMED). */
+export const TIDE = [
+  { id: "M2", period: 12.4206, amp: 1.0 },
+  { id: "S2", period: 12.0, amp: 0.46 },
+  { id: "N2", period: 12.6583, amp: 0.19 },
+  { id: "K1", period: 23.9345, amp: 0.4 },
+  { id: "O1", period: 25.8193, amp: 0.3 },
+] as const;
+
+/** Her makara cos(2πt/T) kadar iner-çıkar; ip hepsini toplar. */
+export const tideLevel = (tHours: number, amps: number[]) =>
+  TIDE.reduce((acc, c, i) => acc + (amps[i] ?? 0) * Math.cos((2 * Math.PI * tHours) / c.period), 0);
+
+/** İki bileşenin vuru periyodu (saat): M2 + S2 → kocakarı (spring) ve ölü (neap) gelgit döngüsü. */
+export const beatPeriod = (a: number, b: number) => 1 / Math.abs(1 / a - 1 / b);
