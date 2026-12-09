@@ -1,0 +1,465 @@
+{
+  "south-pointing": {
+    "context": {
+      "tr": "Çinli mühendis Ma Jun, MS 235 yılında Wei krallığı için güneyi gösteren bir araba yaptı. Arabanın üstündeki figür, araba dönse de hep aynı yönü gösterirdi. Düzenek mıknatıs kullanmaz; yönü yalnızca dişli çarklar korur. Arabanın iç yapısı kaynaklarda anlatılmaz. Diferansiyel (differential: iki dönme arasındaki farkı alan dişli düzeneği) modern bir yeniden yapımdır; örneğin Lanchester modeli (~1950) varsayımsaldır. Daha eski efsanevi atıflar, örneğin Sarı İmparator'a ait anlatılar, güvenilir değildir.",
+      "en": "Ma Jun, a Chinese engineer, made a south-pointing chariot for the Wei kingdom in AD 235. A figure on the chariot kept pointing in one direction when the chariot turned. The device used no magnet; only gears kept the direction. The sources do not describe the inner mechanism. The differential (a gear set that takes the difference between two rotations) is a modern reconstruction; for example, the Lanchester model (c. 1950) is conjectural. Older legendary attributions, for example to the Yellow Emperor, are not credible."
+    },
+    "how": [
+      {
+        "tr": "Araba dönerken dış tekerlek, iç tekerlekten daha uzun yol alır.",
+        "en": "When the chariot turns, the outer wheel travels farther than the inner wheel."
+      },
+      {
+        "tr": "Her tekerlek, kendi dişli çark dizisiyle diferansiyelin bir girişini döndürür.",
+        "en": "Each road wheel turns one input of the differential through its own gear train."
+      },
+      {
+        "tr": "Bir giriş ara çark ile ters yöne çevrilir, bu yüzden diferansiyel iki dönmenin farkını alır.",
+        "en": "An idler reverses one input, so the differential takes the difference of the two rotations."
+      },
+      {
+        "tr": "Araba düz giderse iki giriş eşit döner ve fark sıfır olur; figür hareket etmez.",
+        "en": "When the chariot goes straight, both inputs turn equally, the difference is zero, and the figure stays still."
+      },
+      {
+        "tr": "Araba dönerse fark, figürü arabanın dönüşüne ters yönde ve eşit açıyla döndürür.",
+        "en": "When the chariot turns, the difference turns the figure by the same angle in the opposite direction."
+      }
+    ],
+    "code": {
+      "tr": "Diferansiyel bir çıkarma işlemidir: çıkış, iki girişin farkıdır. `figure += left - right` Fark sıfırsa çıkış değişmez.",
+      "en": "A differential is a subtraction: the output is the difference of two inputs. `figure += left - right` When the difference is zero, the output does not change."
+    },
+    "task": {
+      "goal": {
+        "tr": "Çıkarmanın eksi işaretini kurun: çıkış mili, sürücü mil ile aynı hızda ve ters yönde dönsün.",
+        "en": "Build the minus sign of the subtraction: the output axle turns at the same speed as the driver, in the opposite direction."
+      },
+      "hint": {
+        "tr": "Eşit diş sayılı iki dişli çark kullanın, örneğin 24 ve 24 diş. Doğrudan kavrama yönü ters çevirir.",
+        "en": "Use two gears with equal tooth counts, for example 24 and 24 teeth. A direct mesh reverses the direction."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 1,
+        "same": false
+      }
+    }
+  },
+  "su-song": {
+    "context": {
+      "tr": "Su Song, Han Gonglian ile birlikte Kaifeng'de su ile çalışan astronomik bir saat kulesi yaptı. Saray, kuleyi 1086'da istedi; ahşap deneme modeli 1088'de bitti. Bronz parçalar 1090'a kadar döküldü ve kule 1094'te tamamlandı. Su Song düzeneği 1092 tarihli Xinyi Xiangfayao adlı eserinde anlattı; eser 1094'te basıldı. Kule yaklaşık 35–40 ft yüksekti ve 1127'de Jurchenler tarafından söküldü. Kulenin kalbi, su terazili bir eşapmandır (escapement: dönen bir çarkı eşit adımlarla serbest bırakan düzenek).",
+      "en": "Su Song built a water-driven astronomical clock tower in Kaifeng, together with Han Gonglian. The court ordered the tower in 1086; the wooden pilot model was ready in 1088. The bronze parts were cast by 1090, and the tower was completed in 1094. Su Song described the device in his treatise Xinyi Xiangfayao of 1092, printed in 1094. The tower was about 35–40 ft tall, and the Jurchen dismantled it in 1127. The core of the tower is a water-balance escapement (escapement: a device that releases a turning wheel in equal steps)."
+    },
+    "how": [
+      {
+        "tr": "Sabit akan su, büyük su çarkının en üstteki kepçesini doldurur.",
+        "en": "Water flows at a steady rate into the top scoop of the large water wheel."
+      },
+      {
+        "tr": "Çarkın 36 kepçesi vardır ve eşapman çarkı her adımda kilitli tutar.",
+        "en": "The wheel has 36 scoops, and the escapement holds the wheel locked between steps."
+      },
+      {
+        "tr": "Kepçenin ağırlığı belirli bir değeri geçince bir terazi kolu devrilir ve kilidi açar.",
+        "en": "When the scoop weight passes a set value, a balance lever tips and opens the lock."
+      },
+      {
+        "tr": "Çark bir kepçe ilerler, sonra kilit yeniden kapanır ve sonraki kepçe dolmaya başlar.",
+        "en": "The wheel advances by one scoop, then the lock closes again and the next scoop starts to fill."
+      },
+      {
+        "tr": "Miller ve bir zincir aktarması, bu adımlı dönmeyi gök küresine ve zamanı bildiren figürlere iletir.",
+        "en": "Shafts and a chain drive send this stepped rotation to the armillary sphere and the time-telling figures."
+      }
+    ],
+    "code": {
+      "tr": "Eşapman bir saat sinyali (clock signal) üretir: sistem yalnızca her eşit adımda bir kez ilerler. `on tick: wheel.advance(1)` Bilgisayarlardaki saat sinyali de işlemcinin adımlarını aynı biçimde düzenler.",
+      "en": "The escapement makes a clock signal: the system moves on only once at each equal step. `on tick: wheel.advance(1)` A clock signal in a computer sets the steps of the processor in the same way."
+    },
+    "task": {
+      "goal": {
+        "tr": "Eşapman ile adımlı bir çark kurun ve adımları sayacın. Sayaç, kepçeli çarkın bir tam turu olan 36'yı göstersin.",
+        "en": "Build a stepped wheel with an escapement and count its steps. The counter shows 36, one full turn of the scoop wheel."
+      },
+      "hint": {
+        "tr": "Sayaç çarkının bir turu 10 birimdir. Her eşapman adımı sayacı bir birim ilerletmelidir.",
+        "en": "One turn of the counter wheel is 10 units. Each escapement step must move the counter by one unit."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 36
+      }
+    }
+  },
+  "windmill": {
+    "context": {
+      "tr": "Avrupa'da kesin tarihli ilk yel değirmeni kaydı 1185 yılına aittir. Bu kayıt, Doğu Yorkshire'daki Weedley'de Tapınak Şövalyelerine ait bir mal listesidir. 12. yüzyılda daha eski kayıtlar da vardır, ancak bunlar daha az kesindir. Kaydın bir dikme değirmenini (post mill: tüm gövdesi tek bir dikey direk üzerinde dönen değirmen) anlattığı bir varsayımdır. Değirmen, rüzgârın gücünü buğday öğütmek için kullandı; değirmenci gövdeyi rüzgâra çevirir ve frenle çarkları durdururdu.",
+      "en": "The earliest certain record of a windmill in Europe dates from 1185. This record is an inventory of the Knights Templar at Weedley in East Yorkshire. Earlier 12th-century records exist, but they are less certain. That the record describes a post mill (a mill whose whole body turns on one upright post) is an assumption. The mill used wind power to grind grain; the miller turned the body into the wind and stopped the gears with a brake."
+    },
+    "how": [
+      {
+        "tr": "Değirmenci, kuyruk kolu ile tüm gövdeyi direk üzerinde rüzgâra doğru çevirir.",
+        "en": "The miller pushes the tail pole and turns the whole body on its post to face the wind."
+      },
+      {
+        "tr": "Rüzgâr kanatları döndürür ve kanatlar yatay ana mili döndürür.",
+        "en": "The wind turns the sails, and the sails turn the horizontal main shaft."
+      },
+      {
+        "tr": "Ana mildeki büyük fren çarkı, daha küçük bir dişli çarkı kavrar ve dönme hızını artırır.",
+        "en": "A large brake wheel on the main shaft meshes with a smaller gear and increases the speed."
+      },
+      {
+        "tr": "Küçük dişli çark, dikey mil üzerinden üst değirmen taşını döndürür.",
+        "en": "The smaller gear turns the upper millstone through a vertical shaft."
+      },
+      {
+        "tr": "Değirmenci fren bandını fren çarkının çevresine sıkar ve değirmeni durdurur.",
+        "en": "The miller tightens the brake band around the brake wheel to stop the mill."
+      }
+    ],
+    "code": {
+      "tr": "Gövdeyi rüzgâra çevirmek ve fren, girişi kullanılabilir bir aralıkta tutar. Bu, giriş koşullamadır (input conditioning): `if (wind > max) brake(); else turnToWind()` Program, ham veriyi kullanmadan önce düzenler.",
+      "en": "Turning the body into the wind and the brake keep the input in a usable range. This is input conditioning: `if (wind > max) brake(); else turnToWind()` A program adjusts raw input before it uses it."
+    },
+    "task": {
+      "goal": {
+        "tr": "Fren çarkı ile küçük dişli çarkı kurun: değirmen taşı mili, kanat milinin her turunda 4 kez dönsün.",
+        "en": "Build the brake wheel and the small gear: the millstone axle turns 4 times per turn of the sail axle."
+      },
+      "hint": {
+        "tr": "Sürücüye 48 dişli, çıkışa 12 dişli bir dişli çark takın. Doğrudan kavrama yönü ters çevirir.",
+        "en": "Put a 48-tooth gear on the driver and a 12-tooth gear on the output. A direct mesh reverses the direction."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 4,
+        "same": false
+      }
+    }
+  },
+  "al-jazari": {
+    "context": {
+      "tr": "İsmail el-Cezeri, 1206 yılında Mekanik Hünerli Aygıtlar Hakkında Bilgi Kitabı'nı tamamladı. Diyarbakır'daki Artuklu sarayında çalıştı. Kitap su yükselten makineler, saatler ve otomatlar gibi yaklaşık 50 aygıtı anlatır (sayı kaynağa göre değişir). Bir su yükselten makinede krank-biyel (crank and connecting rod: dönmeyi ileri-geri harekete çeviren kol ve çubuk) kullanılır. Kitapta kam mili ve segment dişli de vardır. Bu parçaların ilk kez onda göründüğü iddiası tartışmalıdır; Benî Musa ve Helenistik kamlar daha eski örneklerdir.",
+      "en": "Ismail al-Jazari completed his Book of Knowledge of Ingenious Mechanical Devices in 1206. He worked at the Artuqid court in Diyarbakır. The book describes about 50 devices (counts differ by source), such as water-raising machines, clocks and automata. One water-raising machine uses a crank and connecting rod (parts that change rotation into back-and-forth motion). The book also has a camshaft and a segment gear. The claim that these parts appear first in his work is disputed; the Banu Musa and Hellenistic cams are earlier examples."
+    },
+    "how": [
+      {
+        "tr": "Bir su çarkı veya hayvan gücü, ana mili sürekli döndürür.",
+        "en": "A water wheel or animal power turns the main shaft continuously."
+      },
+      {
+        "tr": "Krank, milin dönmesini biyel üzerinden bir kolun ileri-geri hareketine çevirir.",
+        "en": "The crank changes the rotation of the shaft into the back-and-forth motion of an arm through the connecting rod."
+      },
+      {
+        "tr": "Kam mili (camshaft: üzerinde birden çok kam taşıyan mil) her turda kamları belirli bir sırayla döndürür.",
+        "en": "A camshaft (a shaft that carries several cams) turns its cams in a fixed order on each turn."
+      },
+      {
+        "tr": "Her kam, kendi kolunu sırası gelince kaldırır ve bırakır.",
+        "en": "Each cam lifts and drops its own lever when its turn comes."
+      },
+      {
+        "tr": "Segment dişli (segment gear: dişleri çevrenin yalnızca bir kısmında olan dişli çark) çıkışı yalnızca belirli bir açı boyunca döndürür.",
+        "en": "A segment gear (a gear with teeth on only part of its rim) turns the output only through a set angle."
+      }
+    ],
+    "code": {
+      "tr": "Kam mili bir program sırasıdır: kamların mil üzerindeki yeri, olayların sırasını belirler. `for (cam of shaft) { cam.act() }` Kamı değiştirmek, programdaki bir adımı değiştirmektir.",
+      "en": "A camshaft is a program order: the place of each cam on the shaft sets the order of events. `for (cam of shaft) { cam.act() }` Changing a cam changes one step in the program."
+    },
+    "task": {
+      "goal": {
+        "tr": "Kam milini krank milinden yavaş sürün: kam mili, krankın her turunda 0,25 tur dönsün.",
+        "en": "Drive the camshaft slower than the crank: the camshaft turns 0.25 times per turn of the crank."
+      },
+      "hint": {
+        "tr": "Krankta 12 dişli, kam milinde 48 dişli bir dişli çark kullanın. Sonra kam milinin üstüne kamlar takın.",
+        "en": "Use a 12-tooth gear on the crank and a 48-tooth gear on the camshaft. Then put cams on the camshaft."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 0.25,
+        "same": false
+      }
+    }
+  },
+  "verge-clock": {
+    "context": {
+      "tr": "Verge-foliot saat, 13. yüzyıl sonunda Avrupa'da ortaya çıktı; bir Oxford kaynağı 14. yüzyıl başını verir. Mucidi bilinmez. Bu saatler kiliselerin ve kentlerin kulelerinde zamanı gösterdi ve çanları çaldı. Saat, ağırlıkla sürülür ve bir eşapman (escapement: dönen çarkı eşit adımlarla serbest bırakan düzenek) ile yavaşlatılır. Verge eşapman 13. yüzyıl sonundan 17. yüzyıl sonuna kadar en yaygın eşapmandı.",
+      "en": "The verge-and-foliot clock appeared in Europe in the late 13th century; one Oxford source gives the early 14th century. The inventor is unknown. These clocks showed the time and rang bells in the towers of churches and towns. A weight drives the clock, and an escapement (a device that releases a turning wheel in equal steps) slows it. The verge escapement was the most common escapement from the late 13th to the late 17th century."
+    },
+    "how": [
+      {
+        "tr": "Bir ip, tambura sarılıdır ve ucundaki ağırlık tamburu döndürmeye çalışır.",
+        "en": "A rope is wound on a drum, and the weight on its end tries to turn the drum."
+      },
+      {
+        "tr": "Tambur, dişli çark dizisi üzerinden taç biçimli eşapman çarkını döndürür.",
+        "en": "The drum turns the crown-shaped escape wheel through a gear train."
+      },
+      {
+        "tr": "Dikey verge mili üzerindeki iki palet, eşapman çarkının dişlerini sırayla durdurur ve bırakır.",
+        "en": "Two pallets on the upright verge stop and release the teeth of the escape wheel in turn."
+      },
+      {
+        "tr": "Verge'in üstündeki yatay foliot çubuğu ileri-geri salınır; çubuk üzerindeki ağırlıklar salınım hızını ayarlar.",
+        "en": "The horizontal foliot bar on top of the verge swings back and forth; weights on the bar set the swing rate."
+      },
+      {
+        "tr": "Akrep dizisi dönmeyi 12'ye böler: akrep, yelkovan milinin 12 turunda bir tur döner.",
+        "en": "The hour train divides the rotation by 12: the hour hand turns once per 12 turns of the minute axle."
+      }
+    ],
+    "code": {
+      "tr": "Eşapman bir saat sinyali üretir ve dişli dizisi bu sinyali böler. `if (minuteTurns % 12 == 0) hour += 1` Bir bölücü (divider), hızlı sinyalden yavaş bir sinyal üretir.",
+      "en": "The escapement makes a clock signal, and the gear train divides this signal. `if (minuteTurns % 12 == 0) hour += 1` A divider makes a slow signal from a fast signal."
+    },
+    "task": {
+      "goal": {
+        "tr": "12:1 akrep dizisini kurun: çıkış mili, sürücü milin her 12 turunda bir kez ve aynı yönde dönsün.",
+        "en": "Build the 12:1 hour train: the output axle turns once per 12 driver turns, in the same direction."
+      },
+      "hint": {
+        "tr": "İki kademe kullanın: 12 dişli çark 48 dişliyi, aynı mildeki 16 dişli çark 48 dişliyi sürsün.",
+        "en": "Use two stages: a 12-tooth gear drives a 48-tooth gear, and a 16-tooth gear on that axle drives a 48-tooth gear."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 0.08333333333333333,
+        "same": true
+      }
+    }
+  },
+  "astrarium": {
+    "context": {
+      "tr": "Giovanni de' Dondi, Astrarium'u Padova'da 1348 ile 1364 arasında, 16 yılda yaptı. Astrarium, zamanı ve gökteki cisimlerin hareketini birlikte gösteren bir saattir. Gezegenlerin düzensiz hareketini göstermek için oval, yaklaşık eliptik çarklar kullandı. Özgün alet kayboldu, ancak 12 el yazması kopya günümüze ulaştı. Kaynaklara göre alette 107 çark ve pinyon vardı; başka kaynaklar farklı sayılar verir.",
+      "en": "Giovanni de' Dondi built the Astrarium in Padua between 1348 and 1364, over 16 years. An astrarium is a clock that shows the time and the motion of the heavenly bodies together. He used oval, nearly elliptical wheels to show the irregular motion of the planets. The original is lost, but 12 manuscript copies survive. One source gives 107 wheels and pinions; other sources give different counts."
+    },
+    "how": [
+      {
+        "tr": "Ağırlıkla sürülen bir saat düzeneği, ana zaman milini eşit hızda döndürür.",
+        "en": "A weight-driven clock movement turns the main time axle at a steady rate."
+      },
+      {
+        "tr": "Zaman mili, her gök cismi için ayrı bir dişli çark dizisini sürer.",
+        "en": "The time axle drives a separate gear train for each heavenly body."
+      },
+      {
+        "tr": "Her dizinin diş sayıları, o cismin dönme süresine uygun bir oran verir.",
+        "en": "The tooth counts of each train give a ratio that matches the period of that body."
+      },
+      {
+        "tr": "Planet dişlilerde (planetary gearing: mili başka bir çarkın çevresinde dolaşan dişli çark) bir çark başka bir çarkın çevresinde döner.",
+        "en": "In planetary gearing (gearing in which a gear's axle moves around another gear), one gear turns around another gear."
+      },
+      {
+        "tr": "Oval çarklar bir tur içinde hızı değiştirir; böylece gösterge düzensiz hareketi izler.",
+        "en": "Oval wheels change the speed within one turn, so the dial follows the irregular motion."
+      }
+    ],
+    "code": {
+      "tr": "Astrarium çok değişkenli bir modeldir: tek bir zaman girişinden birçok çıkış hesaplanır. `for (body of bodies) body.angle = t * body.rate` Oval çark, sabit bir oran yerine değişen bir fonksiyon ekler.",
+      "en": "The Astrarium is a multi-variable model: many outputs come from one time input. `for (body of bodies) body.angle = t * body.rate` An oval wheel adds a changing function instead of a fixed rate."
+    },
+    "task": {
+      "goal": {
+        "tr": "Tek bir sürücü milden iki çıkış mili sürün ve iki çıkışa farklı oranlar verin.",
+        "en": "Drive two output axles from one driver axle, and give the two outputs different ratios."
+      },
+      "hint": {
+        "tr": "Sürücüye 24 dişli bir çark takın. Bir çıkışa 48 dişli, öbür çıkışa 72 dişli bir çark bağlayın.",
+        "en": "Put a 24-tooth gear on the driver. Connect a 48-tooth gear to one output and a 72-tooth gear to the other."
+      },
+      "check": {
+        "kind": "free"
+      }
+    }
+  },
+  "spring-clock": {
+    "context": {
+      "tr": "Bilinen en eski yaylı ve fuzeli saat, Burgonya Dükü İyi Philippe için yapılan ve bugün Germanisches Nationalmuseum'da duran Burgunderuhr'dur. Saatin üzerinde tarih yazılı değildir; üslubuna göre tarihi yaklaşık 1430'dur, bir Oxford kaynağı yaklaşık 1435 verir. Tarih yazılı en eski fuzeli saat, Jacob Zech'in 1525'te Prag'da yaptığı saattir. Zemberek (mainspring: saati süren sarmal çelik yay) ağırlığın yerini aldı ve saati taşınabilir yaptı. Fuze (fusee: üzerinde sarmal oluk olan koni biçimli makara) yayın azalan kuvvetini dengeler. Benzer bir parça 1405 tarihli bir arbalet el yazmasında da görülür.",
+      "en": "The oldest known clock with a spring and a fusee is the Burgunderuhr in the Germanisches Nationalmuseum, made for Philip the Good, Duke of Burgundy. It carries no written date; its date by style is about 1430, and one Oxford source gives about 1435. The oldest dated fusee clock is the one Jacob Zech made in Prague in 1525. The mainspring (a coiled steel spring that drives a clock) replaced the weight and made the clock portable. The fusee (a cone-shaped pulley with a spiral groove) evens out the weakening force of the spring. A similar part also appears in a crossbow manuscript of 1405."
+    },
+    "how": [
+      {
+        "tr": "Kurma işlemi zembereği bir kutu (barel) içinde sıkıca sarar.",
+        "en": "Winding coils the mainspring tightly inside a box called the barrel."
+      },
+      {
+        "tr": "Barelin çevresine sarılı bir zincir veya bağırsak kordon, fuzenin sarmal oluğuna da sarılıdır.",
+        "en": "A chain or gut cord, wound around the barrel, is also wound in the spiral groove of the fusee."
+      },
+      {
+        "tr": "Yay tam kuruluyken güçlüdür ve kordon fuzenin küçük yarıçaplı ucunu çeker.",
+        "en": "When the spring is fully wound, it is strong, and the cord pulls at the small end of the fusee."
+      },
+      {
+        "tr": "Yay gevşedikçe zayıflar ve kordon fuzenin büyük yarıçaplı kısmını çeker.",
+        "en": "As the spring runs down, it becomes weaker, and the cord pulls at the larger radius of the fusee."
+      },
+      {
+        "tr": "Kuvvet ile yarıçapın çarpımı neredeyse sabit kalır; böylece dişli dizisine giden döndürme kuvveti eşit olur.",
+        "en": "Force times radius stays nearly constant, so the turning force that goes to the gear train stays even."
+      }
+    ],
+    "code": {
+      "tr": "Fuze bir kompanzasyondur: giriş değişir, bir düzeltme çarpanı çıkışı sabit tutar. `output = springForce(t) * radius(t)` Yazılımda da bir sensör hatası, ters yönde bir düzeltme ile giderilir.",
+      "en": "The fusee is compensation: the input changes, and a correction factor keeps the output constant. `output = springForce(t) * radius(t)` In software, a sensor error is also removed by a correction in the opposite direction."
+    },
+    "task": {
+      "goal": {
+        "tr": "Fuzenin ilkesini gösterin: krank ve ip tamburu ile mekanik kazancı 2 olan bir düzenek kurun.",
+        "en": "Show the principle of the fusee: build a crank and rope drum setup with a mechanical advantage of 2."
+      },
+      "hint": {
+        "tr": "Mekanik kazanç, kol yarıçapının tambur yarıçapına oranıdır. Kol yarıçapını tambur yarıçapının iki katı yapın.",
+        "en": "Mechanical advantage is the crank radius divided by the drum radius. Make the crank radius twice the drum radius."
+      },
+      "check": {
+        "kind": "lift",
+        "advantage": 2
+      }
+    }
+  },
+  "geneva": {
+    "context": {
+      "tr": "Malta haçının (Geneva drive: sürekli dönmeyi adımlı dönmeye çeviren pimli ve yarıklı çark çifti) ilk ortaya çıkış tarihi bilinmiyor. Kaynaklar onu genellikle 17. veya 18. yüzyıla bağlar, ancak güvenilir bir kaynak bulunamadı. Mucidi de bilinmiyor. Saatçilikte durdurma düzeneği (stopwork) olarak kullanıldı. Bu düzenek zembereğin kurulmasını sınırlar ve böylece yayın aşırı kuvvet vermesini önler.",
+      "en": "The first date of the Geneva drive (a pin wheel and a slotted wheel that change continuous rotation into stepped rotation) is not known. Sources often place it in the 17th or 18th century, but no reliable source was found. The inventor is also unknown. In watchmaking it served as stopwork. Stopwork limits the winding of the mainspring, so the spring does not give extreme force."
+    },
+    "how": [
+      {
+        "tr": "Sürücü çark sürekli döner ve üzerinde bir pim ile bir kilit diski taşır.",
+        "en": "The driver wheel turns continuously and carries one pin and a locking disc."
+      },
+      {
+        "tr": "Pim, Malta haçındaki bir yarığa girer ve haçı bir adım döndürür.",
+        "en": "The pin enters a slot in the Geneva wheel and turns the wheel by one step."
+      },
+      {
+        "tr": "Dört yarıklı bir haç, her adımda çeyrek tur döner.",
+        "en": "A Geneva wheel with four slots turns a quarter turn at each step."
+      },
+      {
+        "tr": "Pim yarıktan çıkınca kilit diski haçı bir sonraki adıma kadar sabit tutar.",
+        "en": "When the pin leaves the slot, the locking disc holds the wheel still until the next step."
+      },
+      {
+        "tr": "Durdurma düzeneğinde bir yarık kapalıdır, bu yüzden haç ancak sınırlı sayıda adım atabilir.",
+        "en": "In stopwork, one slot is closed, so the wheel can make only a limited number of steps."
+      }
+    ],
+    "code": {
+      "tr": "Malta haçı bir adım sayacıdır: sürekli bir girişten tam sayılı adımlar üretir. `while (running) { step += 1; wait() }` Kapalı yarık, sayaca bir üst sınır koyar: `if (step == max) stop()`.",
+      "en": "The Geneva drive is a step counter: it makes whole-number steps from a continuous input. `while (running) { step += 1; wait() }` The closed slot puts an upper limit on the counter: `if (step == max) stop()`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Malta haçının sürücü milin her turunda 3 adım atmasını sağlayın.",
+        "en": "Make the Geneva wheel advance 3 steps per turn of the driver axle."
+      },
+      "hint": {
+        "tr": "Malta haçı çifti, kendi sürücü çarkının her turunda bir adım atar. Önce 48 dişliden 16 dişliye bir dişli çark çifti ekleyin.",
+        "en": "A Geneva pair makes one step per turn of its own driver wheel. First add a gear pair from 48 teeth to 16 teeth."
+      },
+      "check": {
+        "kind": "steps",
+        "perTurn": 3
+      }
+    }
+  },
+  "schickard": {
+    "context": {
+      "tr": "Wilhelm Schickard, 1623'te Tübingen'de bir hesap saati tasarladı ve makineyi Johann Pfister yaptı. Schickard makineyi 20 Eylül 1623 tarihli bir mektupla Johannes Kepler'e anlattı. 25 Şubat 1624 tarihli mektuba göre Kepler için yapılan kopya bir yangında yandı. Makinelerin hiçbiri günümüze ulaşmadı. Franz Hammer çizimleri 1957'de yeniden buldu ve Bruno von Freytag-Löringhoff 1960'ta makineyi çizimlerden yeniden yaptı.",
+      "en": "Wilhelm Schickard designed a calculating clock in Tübingen in 1623, and Johann Pfister built it. Schickard described the machine to Johannes Kepler in a letter of 20 September 1623. A letter of 25 February 1624 says that the copy made for Kepler burned in a fire. None of the machines survive. Franz Hammer found the sketches again in 1957, and Bruno von Freytag-Löringhoff rebuilt the machine from them in 1960."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı her basamağı, o basamağın on dişli sayaç çarkını çevirerek girer.",
+        "en": "The user enters each digit by turning the ten-tooth counter wheel of that digit."
+      },
+      {
+        "tr": "Her sayaç çarkının milinde yalnızca bir dişi olan küçük bir elde çarkı vardır.",
+        "en": "Each counter wheel axle carries a small carry wheel with only one tooth."
+      },
+      {
+        "tr": "Çark 9'dan 0'a geçerken bu tek diş bir ara çarkı iter.",
+        "en": "When the wheel passes from 9 to 0, this single tooth pushes an intermediate wheel."
+      },
+      {
+        "tr": "Ara çark, soldaki basamağın sayaç çarkını bir adım ilerletir.",
+        "en": "The intermediate wheel moves the counter wheel of the next digit on the left by one step."
+      },
+      {
+        "tr": "Pencereler sonucu gösterir; elde (carry) böylece basamaktan basamağa geçer.",
+        "en": "The windows show the result; in this way the carry passes from digit to digit."
+      }
+    ],
+    "code": {
+      "tr": "Tek dişli elde bir taşma (overflow) işlemidir: basamak 9'u geçince sıfırlanır ve sonraki basamak bir artar. `if (digit > 9) { digit -= 10; next += 1 }`",
+      "en": "The single-tooth carry is an overflow: when a digit passes 9, it goes back to zero and the next digit goes up by one. `if (digit > 9) { digit -= 10; next += 1 }`"
+    },
+    "task": {
+      "goal": {
+        "tr": "Elde ile 7 + 8 işlemini yapın: sayaç 15 göstersin.",
+        "en": "Add 7 + 8 with a carry: the counter shows 15."
+      },
+      "hint": {
+        "tr": "Birler çarkını önce 7, sonra 8 adım çevirin. Çark 9'dan 0'a geçerken onlar çarkı bir adım ilerlemelidir.",
+        "en": "Turn the units wheel 7 steps, then 8 steps. When it passes from 9 to 0, the tens wheel must move one step."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 15
+      }
+    }
+  },
+  "pascaline": {
+    "context": {
+      "tr": "Blaise Pascal, Pascaline'i 1642'de Rouen'de tasarladı. Babası Rouen'de vergi görevlisiydi ve makine uzun toplama işlemlerine yardım etmek içindi. Kaç makine yapıldığı tartışmalıdır: Britannica yaklaşık 50 der, başka kaynaklar 1654'e kadar yaklaşık 20 makinenin satıldığını söyler. Günümüze 9 makine ulaştı (bazı kaynaklar 8 der); 4'ü Paris'teki Musée des Arts et Métiers'dedir. Makinenin elde düzeneğinin adı sautoir'dır (sautoir: ağırlığıyla düşerek eldeyi aktaran kol).",
+      "en": "Blaise Pascal designed the Pascaline in Rouen in 1642. His father was a tax official in Rouen, and the machine helped with long additions. The number of machines built is disputed: Britannica says about 50, and other sources say about 20 were sold by 1654. Nine machines survive (some sources say eight); four are in the Musée des Arts et Métiers in Paris. The carry mechanism of the machine is called the sautoir (a lever that falls by its own weight and passes on the carry)."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı her basamağın çarkını bir kalemle sayı kadar döndürür.",
+        "en": "The user turns the wheel of each digit with a stylus by the value of that digit."
+      },
+      {
+        "tr": "Çark 0'dan 9'a dönerken iki pim, sautoir kolunu yavaşça yukarı kaldırır.",
+        "en": "As the wheel turns from 0 to 9, two pins slowly lift the sautoir lever."
+      },
+      {
+        "tr": "Çark 9'dan 0'a geçince kol ağırlığıyla düşer ve sonraki çarkı bir adım iter.",
+        "en": "When the wheel passes from 9 to 0, the lever falls by its weight and pushes the next wheel one step."
+      },
+      {
+        "tr": "Sautoir çarkların ters dönmesine izin vermez, bu yüzden makine yalnızca toplar.",
+        "en": "The sautoir does not let the wheels turn backwards, so the machine can only add."
+      },
+      {
+        "tr": "Çıkarma için kullanıcı 9'a tümleyeni (nines' complement: her basamağın 9'dan farkı) gösteren pencereleri okur.",
+        "en": "For subtraction, the user reads windows that show the nines' complement (each digit subtracted from 9)."
+      }
+    ],
+    "code": {
+      "tr": "Elde bir `if (digit > 9)` koşuludur. Çıkarma, 9'a tümleyen ile toplamaya çevrilir: `a - b = 99 - ((99 - a) + b)` Bilgisayarlar da negatif sayılar için benzer bir tümleyen yöntemi kullanır.",
+      "en": "The carry is an `if (digit > 9)` condition. Subtraction becomes addition with the nines' complement: `a - b = 99 - ((99 - a) + b)` Computers use a similar complement method for negative numbers."
+    },
+    "task": {
+      "goal": {
+        "tr": "42 − 17 işlemini 9'a tümleyen ile yapın: sayaç 74 göstersin.",
+        "en": "Do 42 − 17 with the nines' complement: the counter shows 74."
+      },
+      "hint": {
+        "tr": "Sayacı 57'ye (42'nin 9'a tümleyeni) getirin ve 17 ekleyin. 74'ün 9'a tümleyeni olan 25 sonuçtur.",
+        "en": "Set the counter to 57 (the nines' complement of 42), then add 17. The nines' complement of 74, which is 25, is the answer."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 74
+      }
+    }
+  }
+}

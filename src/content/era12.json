@@ -1,0 +1,763 @@
+{
+ "lever": {
+  "context": {
+   "tr": "İnsanlar kaldıracı tarih öncesi çağlardan beri kullanır, ama ilk kullanım için bir tarih yoktur. Kaldıraç (lever): bir destek noktası (fulcrum) üzerinde dönen sert bir çubuktur. Arşimet MÖ 3. yüzyılda Sirakuza'da kaldıraç yasasını kanıtladı. Bu kanıt, Düzlemlerin Dengesi Üzerine adlı eserinin birinci kitabındadır. Ünlü “Bana bir dayanak noktası verin” sözünü Arşimet'in kendi metni vermez; bu sözü çok sonra Pappus aktarır.",
+   "en": "People used the lever from prehistoric times, but no date exists for its first use. Lever: a rigid bar that turns on a support point, the fulcrum. Archimedes proved the law of the lever in Syracuse in the 3rd century BC. The proof is in Book I of his work On the Equilibrium of Planes. The famous words “Give me a place to stand” are not in his own text; Pappus reports them much later."
+  },
+  "how": [
+   {
+    "tr": "Bir kişi çubuğun uzun koluna küçük bir kuvvet uygular.",
+    "en": "A person applies a small force to the long arm of the bar."
+   },
+   {
+    "tr": "Çubuk destek noktası çevresinde döner.",
+    "en": "The bar turns around the fulcrum."
+   },
+   {
+    "tr": "Moment (moment), kuvvet ile kol uzunluğunun çarpımıdır ve iki tarafta eşit olur.",
+    "en": "Moment: the force multiplied by the arm length; the moment is equal on the two sides."
+   },
+   {
+    "tr": "Bu nedenle kısa koldaki yük, uzun koldaki kuvvetten daha büyük olabilir.",
+    "en": "Thus the load on the short arm can be larger than the force on the long arm."
+   },
+   {
+    "tr": "Uzun kol uzun bir yol gider, kısa kol ise kısa bir yol gider.",
+    "en": "The long arm moves a long distance, and the short arm moves a short distance."
+   }
+  ],
+  "code": {
+   "tr": "Kaldıraç bir çarpma işlemidir: çıkış kuvveti, giriş kuvveti ile kol oranının çarpımıdır. `out = in * (longArm / shortArm)`",
+   "en": "The lever is a multiplication: the output force is the input force times the arm ratio. `out = in * (longArm / shortArm)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir kaldıraç kur ve yükü üç kat kuvvet kazancı ile kaldır.",
+    "en": "Build a lever and lift the load with a mechanical advantage of 3."
+   },
+   "hint": {
+    "tr": "Destek noktasını, kuvvet kolu yük kolunun üç katı olacak yere koy.",
+    "en": "Put the fulcrum where the effort arm is three times the load arm."
+   },
+   "check": {
+    "kind": "lift",
+    "advantage": 3
+   }
+  }
+ },
+ "wedge": {
+  "context": {
+   "tr": "Kama (wedge) ve eğik düzlem tarih öncesi aletlerdir, bu nedenle bir buluş tarihi yoktur. İnsanlar taş kamalarla kütük ve kaya yardı; balta da bir kamadır. Eğik düzlem (inclined plane): yükü dik kaldırmak yerine eğimli bir yüzeyde iten düz bir rampadır. İskenderiyeli Heron, beş basit makine arasında kamayı saydı, ama eğik düzlemi saymadı. Simon Stevin 1586'da eğik düzlemin kuvvet kazancını hesapladı.",
+   "en": "The wedge and the inclined plane are prehistoric tools, so no date of invention exists. People split logs and rocks with stone wedges; an axe is also a wedge. Inclined plane: a flat ramp on which a load is pushed up a slope instead of lifted straight up. Hero of Alexandria listed the wedge among the five simple machines, but not the inclined plane. Simon Stevin calculated the mechanical advantage of the inclined plane in 1586."
+  },
+  "how": [
+   {
+    "tr": "Bir kişi yükü rampanın eğimli yüzeyi boyunca iter.",
+    "en": "A person pushes the load along the sloped surface of the ramp."
+   },
+   {
+    "tr": "Rampa, yükün ağırlığının bir bölümünü taşır.",
+    "en": "The ramp carries a part of the weight of the load."
+   },
+   {
+    "tr": "Yük, uzun bir yol boyunca az bir yükseklik kazanır.",
+    "en": "The load gains a small height over a long distance."
+   },
+   {
+    "tr": "Kuvvet kazancı, rampa uzunluğunun rampa yüksekliğine oranıdır.",
+    "en": "The mechanical advantage is the ramp length divided by the ramp height."
+   },
+   {
+    "tr": "Kamada aynı eğim, ileri itme kuvvetini yana doğru büyük bir kuvvete çevirir.",
+    "en": "In a wedge, the same slope changes a forward push into a large sideways force."
+   }
+  ],
+  "code": {
+   "tr": "Rampa bir dönüştürme fonksiyonudur: bir girdiyi alır ve başka bir biçimde geri verir. `force = weight * (height / length)`",
+   "en": "The ramp is a transform function: it takes an input and returns it in a different form. `force = weight * (height / length)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir eğik düzlem kur ve dört kat kuvvet kazancı elde et.",
+    "en": "Build an inclined plane with a mechanical advantage of 4."
+   },
+   "hint": {
+    "tr": "Rampa uzunluğu, rampa yüksekliğinin dört katı olmalı.",
+    "en": "Make the ramp length four times the ramp height."
+   },
+   "check": {
+    "kind": "lift",
+    "advantage": 4
+   }
+  }
+ },
+ "bow-drill": {
+  "context": {
+   "tr": "Yay matkabı (bow drill): bir yayın ipi ile bir mili hızlı döndüren delme aletidir. Pakistan'daki Mehrgarh'ta 7.500–9.000 yıllık, delinmiş 11 azı dişi bulundu. Bu buluntu 2006'da Nature dergisinde yayımlandı. Delikleri çakmaktaşı uçlar açtı, ama yayın kullanıldığı bir çıkarımdır ve doğrudan korunmadı. Bu nedenle tarih ve yöntem tartışmalıdır.",
+   "en": "Bow drill: a drilling tool in which the cord of a bow turns a spindle quickly. At Mehrgarh in Pakistan, researchers found 11 drilled molar teeth, 7,500–9,000 years old. The find was published in Nature in 2006. Flint tips made the holes, but the use of a bow is an inference and is not directly preserved. Thus the date and the method are disputed."
+  },
+  "how": [
+   {
+    "tr": "İp, milin çevresine bir kez sarılır.",
+    "en": "The cord is wound once around the spindle."
+   },
+   {
+    "tr": "Kullanıcı yayı ileri ve geri iter.",
+    "en": "The user pushes the bow forward and back."
+   },
+   {
+    "tr": "İp hareket eder ve mili önce bir yöne, sonra öbür yöne döndürür.",
+    "en": "The cord moves and turns the spindle first in one direction, then in the other."
+   },
+   {
+    "tr": "Mil ince olduğu için bir yay hareketi mili birçok tur döndürür.",
+    "en": "The spindle is thin, so one stroke of the bow turns it many times."
+   },
+   {
+    "tr": "Milin ucundaki sert uç, malzemede bir delik açar.",
+    "en": "The hard tip at the end of the spindle makes a hole in the material."
+   }
+  ],
+  "code": {
+   "tr": "Yay matkabı bir giriş dönüştürücüdür: bir tür hareketi başka bir tür harekete çevirir. `turns = strokeLength / (Math.PI * spindleDiameter)`",
+   "en": "The bow drill is an input converter: it changes one type of motion into another type. `turns = strokeLength / (Math.PI * spindleDiameter)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir kayış ile büyük bir makaradan küçük bir makarayı döndür. Çıkış mili dört kat hızlı ve aynı yönde dönmeli.",
+    "en": "Use a belt to turn a small pulley from a large pulley. The output axle must turn four times faster, in the same direction."
+   },
+   "hint": {
+    "tr": "Açık kayış kullan. Büyük makaranın çapı küçük makaranın çapının dört katı olmalı.",
+    "en": "Use an open belt. The large pulley diameter must be four times the small pulley diameter."
+   },
+   "check": {
+    "kind": "ratio",
+    "value": 4,
+    "same": true
+   }
+  }
+ },
+ "wheel": {
+  "context": {
+   "tr": "Tekerlek ve dingil (wheel and axle): bir mil üzerinde dönen yuvarlak bir disktir. Tekerlekli araç MÖ 4. binyılın ortasında ortaya çıktı, ama ilk yeri tartışmalıdır. Mezopotamya, Kuzey Kafkasya ve Orta Avrupa adayları vardır. Slovenya'daki Ljubljana Bataklığı tekerleği 2002'de bulundu; dişbudak ağacındandır, meşe mili vardır ve 5.100–5.350 yaşındadır. Polonya'daki Bronocice çömleği, MÖ 3500–3350 yıllarından, tekerlekli bir aracın iyi tarihlenmiş en eski resmini taşır.",
+   "en": "Wheel and axle: a round disc that turns on a shaft. The wheeled vehicle appeared in the middle of the 4th millennium BC, but its first place is disputed. Mesopotamia, the North Caucasus and Central Europe are candidates. The Ljubljana Marshes wheel in Slovenia was found in 2002; it is made of ash wood, has an oak axle and is 5,100–5,350 years old. The Bronocice pot from Poland, 3500–3350 BC, carries the oldest well-dated picture of a wheeled vehicle."
+  },
+  "how": [
+   {
+    "tr": "Bir kuvvet, aracı veya tekerleğin çevresini iter.",
+    "en": "A force pushes the vehicle or the rim of the wheel."
+   },
+   {
+    "tr": "Tekerlek mil çevresinde döner.",
+    "en": "The wheel turns around the axle."
+   },
+   {
+    "tr": "Tekerleğin çevresi yere yuvarlanır ve kaymaz.",
+    "en": "The rim of the wheel rolls on the ground and does not slide."
+   },
+   {
+    "tr": "Bir tam tur, aracı çevre uzunluğu kadar, yani 2πr kadar ilerletir.",
+    "en": "One full turn moves the vehicle by the circumference, that is 2πr."
+   }
+  ],
+  "code": {
+   "tr": "Tekerlek bir birim çevirme işlemidir: tur sayısını mesafeye çevirir. `distance = turns * 2 * Math.PI * r`",
+   "en": "The wheel is a unit conversion: it changes a number of turns into a distance. `distance = turns * 2 * Math.PI * r`"
+  },
+  "task": {
+   "goal": {
+    "tr": "20 dişli bir dişli çark ile bir kremayeri sür. Kremayer her turda 188,5 mm ilerlemeli.",
+    "en": "Drive a rack with a 20-tooth gear. The rack must move 188.5 mm per turn."
+   },
+   "hint": {
+    "tr": "Modül 3 ise çarkın çapı 3 × 20 = 60 mm olur. Çevre π × 60 ≈ 188,5 mm olur.",
+    "en": "With module 3, the gear diameter is 3 × 20 = 60 mm. The circumference is π × 60 ≈ 188.5 mm."
+   },
+   "check": {
+    "kind": "linear",
+    "perTurn": 188.5
+   }
+  }
+ },
+ "potters-wheel": {
+  "context": {
+   "tr": "Çömlekçi çarkı, kili döndürerek kap biçimlendirmek için kullanılan bir dönen tabladır. Yakın Doğu'da yavaş çark (tournette) yaklaşık MÖ 4500'de kullanıldı. Hızlı çark, Mezopotamya'da yaklaşık MÖ 3400'deki Uruk döneminde kullanılıyordu. Ur'dan yaklaşık MÖ 3100 tarihli taş bir çark bilinir. Çarkın ilk yeri tartışmalıdır.",
+   "en": "The potter's wheel is a turning table on which potters shape clay into vessels. The slow wheel (tournette) was in use in the Near East by about 4500 BC. The fast wheel was in use in Mesopotamia by the Uruk period, about 3400 BC. A stone wheel from Ur, about 3100 BC, is known. The first place of the wheel is disputed."
+  },
+  "how": [
+   {
+    "tr": "Çömlekçi, ağır tablayı eli veya ayağı ile iter.",
+    "en": "The potter pushes the heavy table with a hand or a foot."
+   },
+   {
+    "tr": "Tabla bir mil üzerinde dönmeye başlar.",
+    "en": "The table starts to turn on an axle."
+   },
+   {
+    "tr": "Volan (flywheel): ağırlığı ile dönmeyi koruyan ağır bir çarktır.",
+    "en": "Flywheel: a heavy wheel that keeps on turning because of its mass."
+   },
+   {
+    "tr": "Eylemsizlik nedeniyle tabla, itme durduktan sonra da döner.",
+    "en": "Because of inertia, the table turns after the push stops."
+   },
+   {
+    "tr": "Çömlekçi iki eliyle dönen kili biçimlendirir.",
+    "en": "The potter shapes the turning clay with two hands."
+   }
+  ],
+  "code": {
+   "tr": "Volan bir durum (state) tutar: kısa itmeler arasında dönme hızını saklar. `speed = speed * friction + push`",
+   "en": "The flywheel holds state: it stores the turning speed between short pushes. `speed = speed * friction + push`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Figürde çember kütlesini değiştir ve volanı çevir. Ağır çemberin daha uzun döndüğünü gözle.",
+    "en": "In the figure, change the rim mass and spin the flywheel. Observe that a heavy rim turns longer."
+   },
+   "hint": {
+    "tr": "Sürtünme her denemede aynıdır. Yalnız eylemsizlik değişir.",
+    "en": "Friction is the same in each try. Only the inertia changes."
+   },
+   "check": {
+    "kind": "free"
+   }
+  }
+ },
+ "shaduf": {
+  "context": {
+   "tr": "Şaduf (shaduf): bir ucunda kova, öbür ucunda karşı ağırlık olan, su kaldırmak için kullanılan bir kaldıraçtır. Şadufun bilinen en eski resmi, yaklaşık MÖ 2200 tarihli Akad dönemi bir silindir mühürdedir. Bu mührün müze kaydı doğrulanmadı. Mısır'da şaduf MÖ 2000'den sonra görülür. Teb'deki Ipuy mezarındaki yaklaşık MÖ 1250 tarihli bir resim şadufu gösterir.",
+   "en": "Shaduf: a lever with a bucket at one end and a counterweight at the other end, used to lift water. The oldest known picture of a shaduf is on an Akkadian-period cylinder seal from about 2200 BC. The museum record of this seal is not verified. In Egypt, the shaduf appears after 2000 BC. A painting in the tomb of Ipuy at Thebes, about 1250 BC, shows a shaduf."
+  },
+  "how": [
+   {
+    "tr": "Uzun bir sırık, bir destek noktası üzerinde durur.",
+    "en": "A long pole rests on a fulcrum."
+   },
+   {
+    "tr": "Kullanıcı boş kovayı suya doğru aşağı çeker.",
+    "en": "The user pulls the empty bucket down into the water."
+   },
+   {
+    "tr": "Bu sırada öbür uçtaki karşı ağırlık yukarı kalkar.",
+    "en": "At the same time, the counterweight at the other end goes up."
+   },
+   {
+    "tr": "Kullanıcı ipi bırakınca karşı ağırlık aşağı iner ve dolu kovayı kaldırır.",
+    "en": "When the user releases the rope, the counterweight goes down and lifts the full bucket."
+   }
+  ],
+  "code": {
+   "tr": "Karşı ağırlık bir varsayılan değer gibidir: kimse bir şey yapmazsa sistem dengeye döner. `bucket = input ?? balancePosition`",
+   "en": "The counterweight is like a default value: if nobody acts, the system goes back to balance. `bucket = input ?? balancePosition`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir kaldıraç kur. Kısa kola bir ağırlık koy ve uzun koldaki yükü iki kat kuvvet kazancı ile kaldır.",
+    "en": "Build a lever. Put a weight on the short arm and lift the load on the long arm with a mechanical advantage of 2."
+   },
+   "hint": {
+    "tr": "Ağırlık kolu, yük kolunun iki katı uzun olmalı.",
+    "en": "The weight arm must be two times longer than the load arm."
+   },
+   "check": {
+    "kind": "lift",
+    "advantage": 2
+   }
+  }
+ },
+ "pulley": {
+  "context": {
+   "tr": "Makara (pulley): kenarında bir ip kanalı olan ve bir mil üzerinde dönen bir tekerlektir. Makaranın bilinen en eski resmi, Nimrud'daki bir Asur kabartmasındadır. Bu kabartma II. Asurnasirpal döneminden, MÖ 883–859 yıllarındandır ve British Museum'dadır. Plutarkhos, Arşimet'in bileşik makara ile yüklü bir gemiyi tek başına çektiğini yazar. Plutarkhos bu olaydan yaklaşık 300 yıl sonra yazdı, bu nedenle hikâye yarı efsanedir.",
+   "en": "Pulley: a wheel with a groove for a rope on its rim, which turns on an axle. The oldest known picture of a pulley is on an Assyrian relief from Nimrud. The relief is from the reign of Ashurnasirpal II, 883–859 BC, and is in the British Museum. Plutarch writes that Archimedes alone pulled a loaded ship with compound pulleys. Plutarch wrote about 300 years after the event, so the story is semi-legendary."
+  },
+  "how": [
+   {
+    "tr": "Tek bir sabit makara yalnızca kuvvetin yönünü değiştirir.",
+    "en": "A single fixed pulley changes only the direction of the force."
+   },
+   {
+    "tr": "Bileşik makarada (makara bloğu) ip, birçok makaradan geçer.",
+    "en": "In a compound pulley (pulley block), the rope goes around many pulleys."
+   },
+   {
+    "tr": "Yükü taşıyan her ip kolu, ağırlığın bir bölümünü taşır.",
+    "en": "Each rope strand that holds the load carries a part of the weight."
+   },
+   {
+    "tr": "Dört kol varsa kuvvet kazancı dörttür, ama ip dört kat uzun çekilir.",
+    "en": "With four strands the mechanical advantage is four, but the rope is pulled four times as far."
+   }
+  ],
+  "code": {
+   "tr": "Makara bloğu bir çarpan zinciridir: her yeni ip kolu, gereken kuvveti biraz daha azaltır. `effort = load / strands`",
+   "en": "The pulley block is a chain of factors: each new rope strand reduces the necessary force again. `effort = load / strands`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir makara bloğu kur ve yükü dört kat kuvvet kazancı ile kaldır.",
+    "en": "Build a pulley block and lift the load with a mechanical advantage of 4."
+   },
+   "hint": {
+    "tr": "Hareketli makarayı dört ip kolu taşımalı.",
+    "en": "Four rope strands must hold the moving pulley."
+   },
+   "check": {
+    "kind": "lift",
+    "advantage": 4
+   }
+  }
+ },
+ "windlass": {
+  "context": {
+   "tr": "Bocurgat (windlass): bir ipi bir tambura sararak yük kaldıran, yatay bir mildir. İskenderiyeli Heron, MS 1. yüzyılda bocurgatı beş basit makine arasında saydı. Bocurgatın ilk yeri ve tarihi bilinmez. Bazı yazarlar onu Arşimet'e bağlar, ama bu bağlantının kaynağı yoktur. Landels'e göre Yunanlar ve Romalılar bocurgatı krank kolu ile değil, mile takılan çubuklarla çevirdi.",
+   "en": "Windlass: a horizontal shaft that lifts a load by winding a rope onto a drum. Hero of Alexandria listed the windlass among the five simple machines in the 1st century AD. The first place and date of the windlass are not known. Some writers connect it with Archimedes, but no source supports this. According to Landels, Greeks and Romans turned the windlass with bars set into the shaft, not with a crank."
+  },
+  "how": [
+   {
+    "tr": "Bir kişi, mile takılan uzun çubuğu veya kolu çevirir.",
+    "en": "A person turns a long bar or crank on the shaft."
+   },
+   {
+    "tr": "Mil ve tambur birlikte döner.",
+    "en": "The shaft and the drum turn together."
+   },
+   {
+    "tr": "İp tamburun üzerine sarılır ve yükü kaldırır.",
+    "en": "The rope winds onto the drum and lifts the load."
+   },
+   {
+    "tr": "Kuvvet kazancı, kol uzunluğunun tambur yarıçapına oranıdır.",
+    "en": "The mechanical advantage is the crank length divided by the drum radius."
+   }
+  ],
+  "code": {
+   "tr": "Bocurgat bir ölçekleme işlemidir: girişi sabit bir oranla büyütür. `force = effort * (crankLength / drumRadius)`",
+   "en": "The windlass is a scaling operation: it enlarges the input by a fixed ratio. `force = effort * (crankLength / drumRadius)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir krank kolu ve bir ip tamburu ile beş kat kuvvet kazancı elde et.",
+    "en": "Use a crank and a rope drum to get a mechanical advantage of 5."
+   },
+   "hint": {
+    "tr": "Krank kolunun uzunluğu, tambur yarıçapının beş katı olmalı.",
+    "en": "The crank length must be five times the drum radius."
+   },
+   "check": {
+    "kind": "lift",
+    "advantage": 5
+   }
+  }
+ },
+ "archimedes-screw": {
+  "context": {
+   "tr": "Arşimet vidası (Archimedes' screw): eğik bir boru içinde dönen ve suyu yukarı taşıyan bir vidadır. Gelenek bu buluşu MÖ 3. yüzyılda Arşimet'e bağlar. Stephanie Dalley, Ninova'da Sanherib döneminde (MÖ 704–681) daha eski bir su vidası olduğunu öne sürdü. Bu görüş azınlıktadır ve 2024'te yapılan bir mühendislik analizi, o düzeneğin Arşimet vidasından farklı olacağını söyler. Bu nedenle buluşun kişisi ve yeri tartışmalıdır.",
+   "en": "Archimedes' screw: a screw that turns inside a sloped tube and carries water upward. Tradition connects this invention with Archimedes in the 3rd century BC. Stephanie Dalley proposed an earlier water screw at Nineveh under Sennacherib (704–681 BC). This is a minority view, and a 2024 engineering analysis says that device would differ from Archimedes' screw. Thus the inventor and the place are disputed."
+  },
+  "how": [
+   {
+    "tr": "Vidanın alt ucu suyun içindedir.",
+    "en": "The lower end of the screw is in the water."
+   },
+   {
+    "tr": "Bir kişi veya bir çark vidayı döndürür.",
+    "en": "A person or a wheel turns the screw."
+   },
+   {
+    "tr": "Vida sarmal bir eğik düzlemdir ve iki sarmal arasında bir miktar su tutar.",
+    "en": "The screw is a helical inclined plane, and it holds some water between two turns of the helix."
+   },
+   {
+    "tr": "Her turda bu su bir adım yukarı gider.",
+    "en": "With each turn, this water moves one step up."
+   },
+   {
+    "tr": "Su, vidanın üst ucundan bir kanala dökülür.",
+    "en": "The water pours out of the upper end of the screw into a channel."
+   }
+  ],
+  "code": {
+   "tr": "Vida bir döngüdür: her tur, aynı işi bir adım ileride tekrarlar. `for (let turn = 0; turn < n; turn++) { level += pitch }`",
+   "en": "The screw is a loop: each turn repeats the same work one step further. `for (let turn = 0; turn < n; turn++) { level += pitch }`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir sonsuz vida ile bir dişli çarkı döndür. Vidanın her turunda çarkın kaç diş ilerlediğini say.",
+    "en": "Turn a gear with a worm. Count how many teeth the gear advances for each turn of the worm."
+   },
+   "hint": {
+    "tr": "Tek ağızlı bir sonsuz vida, her turda çarkı bir diş ilerletir.",
+    "en": "A single-start worm advances the gear by one tooth for each turn."
+   },
+   "check": {
+    "kind": "free"
+   }
+  }
+ },
+ "ctesibius": {
+  "context": {
+   "tr": "İskenderiyeli Ktesibios, yaklaşık MÖ 270'te çalışan bir mühendisti. Onun su saati, sabit hızla dolan bir kaptaki şamandıra ile saatleri gösterdi. Ktesibios'un kendi yazıları kayboldu; düzeneği Vitruvius ve Heron'un anlatılarından biliyoruz. Kremayer ve dişli çark ayrıntısı Vitruvius'un anlatısından gelir. Şamandıra vanası (float valve): su seviyesine göre suyun girişini açan veya kapatan bir vanadır.",
+   "en": "Ctesibius of Alexandria was an engineer who worked about 270 BC. His water clock showed the hours with a float in a vessel that filled at a constant rate. Ctesibius' own writings are lost; we know the device from the accounts of Vitruvius and Hero. The rack and gear detail comes from the account of Vitruvius. Float valve: a valve that opens or closes the water inflow according to the water level."
+  },
+  "how": [
+   {
+    "tr": "Su, bir şamandıra vanası olan bir depodan geçer.",
+    "en": "Water flows through a tank that has a float valve."
+   },
+   {
+    "tr": "Şamandıra vanası depodaki seviyeyi sabit tutar, bu nedenle akış hızı sabit kalır.",
+    "en": "The float valve keeps the level in the tank constant, so the flow rate stays constant."
+   },
+   {
+    "tr": "Su ikinci bir kabı doldurur ve bu kaptaki şamandıra yavaşça yükselir.",
+    "en": "The water fills a second vessel, and the float in this vessel rises slowly."
+   },
+   {
+    "tr": "Kremayer (rack): üzerinde düz bir sıra diş olan bir çubuktur ve şamandıra ile birlikte yükselir.",
+    "en": "Rack: a bar with a straight row of teeth; it rises with the float."
+   },
+   {
+    "tr": "Kremayer bir dişli çarkı döndürür ve çark bir göstergeyi hareket ettirir.",
+    "en": "The rack turns a gear, and the gear moves a pointer."
+   }
+  ],
+  "code": {
+   "tr": "Şamandıra vanası bir geri besleme döngüsüdür: çıktıyı ölçer ve girdiyi düzeltir. `if (level < target) open(); else close();`",
+   "en": "The float valve is a feedback loop: it measures the output and corrects the input. `if (level < target) open(); else close();`"
+  },
+  "task": {
+   "goal": {
+    "tr": "10 dişli bir dişli çark ile bir kremayeri sür. Kremayer her turda 94,2 mm hareket etmeli.",
+    "en": "Drive a rack with a 10-tooth gear. The rack must move 94.2 mm per turn."
+   },
+   "hint": {
+    "tr": "Modül 3 ile çarkın çapı 30 mm olur. Çevre π × 30 ≈ 94,2 mm olur.",
+    "en": "With module 3, the gear diameter is 30 mm. The circumference is π × 30 ≈ 94.2 mm."
+   },
+   "check": {
+    "kind": "linear",
+    "perTurn": 94.2
+   }
+  }
+ },
+ "first-gears": {
+  "context": {
+   "tr": "Dişli çarkın bilinen en eski anlatımlarından biri, Mekanik Problemler adlı Yunanca bir metindedir. Metin MÖ 4. yüzyıl sonu veya 3. yüzyıl başından kalır. Yazar, Aristoteles okulundan bilinmeyen bir kişidir; Lampsakoslu Straton ve Arkhitas önerilen adlardır. Metin, tapınaklarda ters yönlerde dönen bronz ve demir çarklardan söz eder. Bu çarkların dişli mi yoksa sürtünme ile mi döndüğü belli değildir.",
+   "en": "One of the oldest known descriptions of gear wheels is in a Greek text, the Mechanical Problems. The text is from the late 4th or early 3rd century BC. The author is an unknown member of the school of Aristotle; Strato of Lampsacus and Archytas are proposed names. The text mentions wheels of bronze and iron in temples that turn in opposite directions. It is not clear whether these wheels had teeth or turned by friction."
+  },
+  "how": [
+   {
+    "tr": "Sürücü çark döner ve dişleri karşı çarkın dişlerini iter.",
+    "en": "The driver gear turns, and its teeth push the teeth of the other gear."
+   },
+   {
+    "tr": "İki çark birbirini kavradığı için ters yönlerde döner.",
+    "en": "The two gears mesh, so they turn in opposite directions."
+   },
+   {
+    "tr": "Hız oranı, sürücü çarkın diş sayısının sürülen çarkın diş sayısına oranıdır.",
+    "en": "The speed ratio is the driver tooth count divided by the driven tooth count."
+   },
+   {
+    "tr": "Ara çark (idler): iki çarkın arasına giren ve yönü yeniden çeviren bir çarktır.",
+    "en": "Idler: a gear between two gears that reverses the direction again."
+   },
+   {
+    "tr": "Ara çark yönü değiştirir, ama toplam hız oranını değiştirmez.",
+    "en": "The idler changes the direction, but it does not change the total speed ratio."
+   }
+  ],
+  "code": {
+   "tr": "Bir çark çifti bir çarpma ve bir işaret değişimidir. `out = -in * (driverTeeth / drivenTeeth)`",
+   "en": "A gear pair is a multiplication and a sign change. `out = -in * (driverTeeth / drivenTeeth)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Çıkış mili, sürücü milin her turunda 3 tur ve aynı yönde dönmeli.",
+    "en": "The output axle must turn 3 times for each turn of the driver axle, in the same direction."
+   },
+   "hint": {
+    "tr": "36 dişli sürücü, 12 dişli çıkış çarkı ve aralarına bir ara çark kullan.",
+    "en": "Use a 36-tooth driver, a 12-tooth output gear and an idler between them."
+   },
+   "check": {
+    "kind": "ratio",
+    "value": 3,
+    "same": true
+   }
+  }
+ },
+ "saqiya": {
+  "context": {
+   "tr": "Saqiya (saqiya): hayvan gücü ile çalışan ve dişli çarklarla su kaldıran bir su dolabıdır. İlk yazılı kayıt, IV. Ptolemaios dönemini anlatan Kalliksenos'tan, MÖ 3. yüzyıl sonundandır. İlk resim, koşulu öküzleri gösteren MÖ 2. yüzyıldan bir Helenistik mezar resmidir. Saqiyanın ilk yeri tartışmalıdır: Mısır, İran, Kuş ve Hindistan adaylardır.",
+   "en": "Saqiya: a water wheel that animals drive and that lifts water with gear wheels. The first written record is from Callixenus, who describes the time of Ptolemy IV, in the late 3rd century BC. The first picture is a Hellenistic tomb painting from the 2nd century BC that shows yoked oxen. The first place of the saqiya is disputed: Egypt, Iran, Kush and India are candidates."
+  },
+  "how": [
+   {
+    "tr": "Bir hayvan, dik bir milin çevresinde yürür ve mili döndürür.",
+    "en": "An animal walks around a vertical shaft and turns it."
+   },
+   {
+    "tr": "Mil, yatay duran büyük bir taç çarkı döndürür.",
+    "en": "The shaft turns a large crown gear that lies horizontal."
+   },
+   {
+    "tr": "Taç çark (crown gear): dişleri yüzeyinden dik çıkan bir çarktır ve dik bir çarkı kavrar.",
+    "en": "Crown gear: a gear with teeth that stand out from its face; it meshes with an upright gear."
+   },
+   {
+    "tr": "Bu çark çifti, dönmeyi dik açı ile yatay bir mile aktarır.",
+    "en": "This gear pair transfers the rotation through a right angle to a horizontal shaft."
+   },
+   {
+    "tr": "Yatay mil, suya inen kapları taşıyan dik bir tekerleği döndürür.",
+    "en": "The horizontal shaft turns an upright wheel that carries pots down into the water."
+   }
+  ],
+  "code": {
+   "tr": "Dik açılı aktarım, verinin başka bir yola geçmesi gibidir: değer aynı kalır, yalnızca ekseni değişir. `horizontal.speed = vertical.speed * ratio`",
+   "en": "The right-angle drive is like data moving to a different path: the value stays, only the axis changes. `horizontal.speed = vertical.speed * ratio`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir motoru büyük bir çarka bağla ve bu çarkla küçük bir çarkı döndür. Hayvanın yavaş yürüyüşünün tekerleği nasıl hızlandırdığını gözle.",
+    "en": "Connect a motor to a large gear and use it to turn a small gear. Observe how the slow walk of the animal makes the wheel faster."
+   },
+   "hint": {
+    "tr": "Yavaş giriş için büyük sürücü çark, hızlı çıkış için küçük çark kullan.",
+    "en": "Use a large driver gear for the slow input and a small gear for the fast output."
+   },
+   "check": {
+    "kind": "free"
+   }
+  }
+ },
+ "antikythera": {
+  "context": {
+   "tr": "Antikythera düzeneği, Yunanistan'daki Antikythera adası açığında bir gemi batığında bulunan bronz bir dişli düzeneğidir. Düzenek 82 parçadır, bütünün yaklaşık üçte birini oluşturur ve 30 bronz çarkı korunmuştur. Yapım tarihi tartışmalıdır. Harf biçimleri MÖ 150–100'ü gösterir, ama bazı uzmanlar MÖ 225 ile batığın tarihi olan yaklaşık MÖ 60 arasını kabul eder. Yapımcısı bilinmeyen bir Helenistik Yunan ustasıdır. Düzenek Ay'ın, Güneş'in ve tutulmaların döngülerini gösterdi.",
+   "en": "The Antikythera mechanism is a bronze geared device found in a shipwreck off the island of Antikythera in Greece. It survives in 82 fragments, about one third of the whole, with 30 bronze gears. The date of making is disputed. The letter forms point to 150–100 BC, but some experts accept any date from 225 BC to the wreck, about 60 BC. The maker was an unknown Hellenistic Greek craftsman. The device showed the cycles of the Moon, the Sun and the eclipses."
+  },
+  "how": [
+   {
+    "tr": "Kullanıcı yandaki bir kolu çevirir ve ana çarkı döndürür.",
+    "en": "The user turns a handle on the side, and this turns the main gear."
+   },
+   {
+    "tr": "Bileşik mil (compound arbor): aynı mil üzerinde birlikte dönen iki farklı çarktır.",
+    "en": "Compound arbor: two different gears on the same shaft that turn together."
+   },
+   {
+    "tr": "Bileşik miller sırayla bağlanır ve oranlar birbiriyle çarpılır.",
+    "en": "Compound arbors connect in a series, and their ratios multiply."
+   },
+   {
+    "tr": "Metonik kadran 235 kameri ay (19 yıl), Saros kadranı ise 223 kameri ay sayar.",
+    "en": "The Metonic dial counts 235 lunar months (19 years), and the Saros dial counts 223 lunar months."
+   },
+   {
+    "tr": "Pim-yarık çarkı, Hipparkhos'un Ay kuramına göre Ay'ın değişen hızını gösterir.",
+    "en": "A pin-and-slot gear shows the changing speed of the Moon, after the lunar theory of Hipparchus."
+   }
+  ],
+  "code": {
+   "tr": "Takvim kadranları çok haneli bir sayaçtır: bir hane dolunca bir sonraki hane bir artar. `if (month == 235) { month = 0; cycle += 1 }`",
+   "en": "The calendar dials are a multi-digit counter: when one digit is full, the next digit increases by one. `if (month == 235) { month = 0; cycle += 1 }`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir bileşik mil ile iki kademeli bir dizi kur. Çıkış mili her turda 12 tur ve aynı yönde dönmeli.",
+    "en": "Build a two-stage train with a compound arbor. The output axle must turn 12 times per turn, in the same direction."
+   },
+   "hint": {
+    "tr": "48 dişli sürücü 16 dişli çarkı döndürsün. Aynı mildeki 64 dişli çark, 16 dişli çıkış çarkını döndürsün.",
+    "en": "Let a 48-tooth driver turn a 16-tooth gear. A 64-tooth gear on the same arbor turns a 16-tooth output gear."
+   },
+   "check": {
+    "kind": "ratio",
+    "value": 12,
+    "same": true
+   }
+  }
+ },
+ "water-mill": {
+  "context": {
+   "tr": "Romalı mimar Vitruvius, yaklaşık MÖ 30–15 yıllarında yazdığı Mimarlık Üzerine adlı eserin 10. kitabında bir su değirmenini anlattı. Bu değirmende su, dik bir çarkı döndürür ve dişli çarklar değirmen taşını çevirir. Vitruvius diş sayılarını vermez. Bu nedenle değirmenin dişli oranı bilinmez ve her oran modern bir yeniden yapımdır.",
+   "en": "The Roman architect Vitruvius described a water mill in Book X of his work On Architecture, written about 30–15 BC. In this mill, water turns an upright wheel, and gear wheels turn the millstone. Vitruvius gives no tooth counts. Thus the gear ratio of the mill is not known, and any ratio is a modern reconstruction."
+  },
+  "how": [
+   {
+    "tr": "Akan su, dik su çarkının kanatlarını iter.",
+    "en": "Flowing water pushes the paddles of the upright water wheel."
+   },
+   {
+    "tr": "Su çarkının milinde dik bir dişli tambur vardır.",
+    "en": "The axle of the water wheel carries an upright toothed drum."
+   },
+   {
+    "tr": "Bu tambur, daha küçük ve yatay bir dişli tamburu kavrar.",
+    "en": "This drum meshes with a smaller, horizontal toothed drum."
+   },
+   {
+    "tr": "Küçük tambur daha hızlı döner ve değirmen taşını çevirir.",
+    "en": "The small drum turns faster and turns the millstone."
+   }
+  ],
+  "code": {
+   "tr": "Değirmen bir güç kaynağı ve bir iletim hattıdır: su enerjiyi verir, dişliler bu enerjiyi taşa taşır. `millstone.speed = wheel.speed * (bigTeeth / smallTeeth)`",
+   "en": "The mill is a power source and a transmission: water gives the energy, and the gears carry it to the stone. `millstone.speed = wheel.speed * (bigTeeth / smallTeeth)`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Su çarkını temsil eden sürücü mil ile değirmen taşının milini 5 kat hızlı döndür.",
+    "en": "Use the driver axle as the water wheel and make the millstone axle turn 5 times faster."
+   },
+   "hint": {
+    "tr": "60 dişli bir sürücü çark, 12 dişli bir çarkı döndürsün. Çıkış ters yönde döner.",
+    "en": "Let a 60-tooth driver gear turn a 12-tooth gear. The output turns in the opposite direction."
+   },
+   "check": {
+    "kind": "ratio",
+    "value": 5,
+    "same": false
+   }
+  }
+ },
+ "trip-hammer": {
+  "context": {
+   "tr": "Huan Tan, yaklaşık MS 20'de Han Çini'nde yazdığı Xinlun adlı eserde su gücü ile çalışan bir dövme çekicinden söz eder. Needham'a göre bu metin, su çekicinin bilinen en eski anlatımıdır. Bazı uzmanlar bu metni çekiç değil, su kaldıracı olarak okur. Han dönemi mezar modelleri su çarkı ile çalışan çekiçleri destekler. Metin kam düzeneğini doğrudan anlatmaz, bu nedenle konu tartışmalıdır.",
+   "en": "Huan Tan wrote about a water-powered pounding hammer in his work Xinlun, about AD 20 in Han China. According to Needham, this text is the oldest known description of a water-powered trip hammer. Some scholars read the text as a water lever, not a trip hammer. Han funerary models support hammers driven by water wheels. The text does not directly describe a cam, so the subject is disputed."
+  },
+  "how": [
+   {
+    "tr": "Su çarkı yatay bir mili döndürür.",
+    "en": "A water wheel turns a horizontal shaft."
+   },
+   {
+    "tr": "Kam (cam): mil üzerinde dışa çıkan ve dönerken bir parçayı iten bir çıkıntıdır.",
+    "en": "Cam: a projection on a shaft that pushes a part while the shaft turns."
+   },
+   {
+    "tr": "Kam, çekiç kolunun bir ucunu aşağı bastırır ve çekiç başı yükselir.",
+    "en": "The cam pushes one end of the hammer arm down, and the hammer head goes up."
+   },
+   {
+    "tr": "Kam kolu bırakınca çekiç başı kendi ağırlığı ile düşer ve tahılı döver.",
+    "en": "When the cam releases the arm, the hammer head falls by its own weight and pounds the grain."
+   },
+   {
+    "tr": "Mil üzerindeki her kam, her turda bir vuruş yapar.",
+    "en": "Each cam on the shaft makes one stroke per turn."
+   }
+  ],
+  "code": {
+   "tr": "Kam bir arama tablosudur: milin her açısı için kolun bir konumu vardır. `armHeight = camProfile[angle]`",
+   "en": "The cam is a lookup table: each angle of the shaft gives one position of the arm. `armHeight = camProfile[angle]`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir sürücü mile kam ekle. Kam izleyicisinin her turda bir kez kalkıp düştüğünü gözle.",
+    "en": "Add a cam to a driver axle. Observe that the cam follower rises and falls once per turn."
+   },
+   "hint": {
+    "tr": "Kamın kaldırma değerini değiştir. Okuma değerlerinde kaldırma yüksekliği görünür.",
+    "en": "Change the lift of the cam. The readouts show the lift height."
+   },
+   "check": {
+    "kind": "free"
+   }
+  }
+ },
+ "odometer": {
+  "context": {
+   "tr": "Odometre (odometer): bir aracın aldığı yolu tekerlek turlarını sayarak ölçen bir düzenektir. Vitruvius yaklaşık MÖ 27–15'te bir odometre anlattı: 4 Roma ayağı çaplı tekerlek bir Roma milinde 400 tur döner. 400 dişli bir çark, her Roma milinde bir kutuya bir çakıl taşı düşürür. İskenderiyeli Heron, MS 1. yüzyılda Dioptra adlı eserin 34. bölümünde sonsuz vidalı bir odometre anlattı. Bu düzeneklerin antik çağda gerçekten yapılıp yapılmadığı tartışılır.",
+   "en": "Odometer: a device that measures the distance a vehicle travels by counting the turns of a wheel. Vitruvius described an odometer about 27–15 BC: a wheel 4 Roman feet in diameter turns 400 times in one Roman mile. A wheel with 400 teeth drops one pebble into a box for each Roman mile. Hero of Alexandria described an odometer with worms in chapter 34 of his Dioptra in the 1st century AD. Whether these devices were really built in antiquity is debated."
+  },
+  "how": [
+   {
+    "tr": "Vitruvius'ta tekerleğin göbeğindeki bir pim, her turda 400 dişli bir çarkı bir diş ilerletir.",
+    "en": "In the device of Vitruvius, a pin on the wheel hub advances a 400-tooth wheel by one tooth per turn."
+   },
+   {
+    "tr": "Bu nedenle 400 dişli çark, 400 tekerlek turunda, yani bir Roma milinde bir kez döner.",
+    "en": "Thus the 400-tooth wheel turns once in 400 wheel turns, that is once per Roman mile."
+   },
+   {
+    "tr": "Çarktaki bir delik kutunun üstüne gelince bir çakıl taşı kutuya düşer.",
+    "en": "When a hole in the wheel comes above the box, a pebble falls into the box."
+   },
+   {
+    "tr": "Sonsuz vida (worm): bir dişli çarkı her turda yalnızca bir diş ilerleten bir vidadır; Heron aynı işi sonsuz vidalarla yaptı.",
+    "en": "Worm: a screw that advances a gear by one tooth per turn; Hero did the same work with worms."
+   },
+   {
+    "tr": "Yolcu, kutudaki taşları sayarak yolu mil olarak bulur.",
+    "en": "The traveller counts the pebbles in the box and finds the distance in miles."
+   }
+  ],
+  "code": {
+   "tr": "Odometre bir sayaç ve bir olay tetikleyicidir: sayaç sınıra ulaşınca bir olay olur. `if (++turns == 400) { turns = 0; dropPebble() }`",
+   "en": "The odometer is a counter and an event trigger: when the counter reaches a limit, an event occurs. `if (++turns == 400) { turns = 0; dropPebble() }`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir sonsuz vida ve 40 dişli bir çark ile sayacı sür. Krankı sayaç 5 gösterene kadar çevir.",
+    "en": "Drive the counter with a worm and a 40-tooth gear. Turn the crank until the counter shows 5."
+   },
+   "hint": {
+    "tr": "Sayaç bir turda 10 birim sayar. 40 dişli çark ile her 4 krank turu bir birim ekler.",
+    "en": "The counter counts 10 units per turn. With a 40-tooth gear, each 4 crank turns add one unit."
+   },
+   "check": {
+    "kind": "counter",
+    "value": 5
+   }
+  }
+ },
+ "hero-cart": {
+  "context": {
+   "tr": "İskenderiyeli Heron, yaklaşık MS 10–70 yıllarında yaşadı ve yaklaşık MS 60'ta kendi kendine hareket eden bir araba anlattı. Arabayı düşen bir ağırlık sürer. Bir ip, ağırlıktan tekerlek miline gider ve mil üzerindeki pimlerin çevresine sarılır. Pimler arabanın yolunu önceden belirler. Noel Sharkey 2007'de bu arabaya programlanabilir robot dedi; bu modern bir yorumdur.",
+   "en": "Hero of Alexandria lived about AD 10–70 and described a self-moving cart about AD 60. A falling weight drives the cart. A rope goes from the weight to the wheel axle and winds around pegs on the axle. The pegs set the path of the cart in advance. Noel Sharkey called the cart a programmable robot in 2007; this is a modern interpretation."
+  },
+  "how": [
+   {
+    "tr": "Bir ağırlık yavaşça aşağı iner.",
+    "en": "A weight goes down slowly."
+   },
+   {
+    "tr": "Ağırlığa bağlı ip, tekerlek milini döndürür.",
+    "en": "The rope on the weight turns the wheel axle."
+   },
+   {
+    "tr": "İp mil üzerindeki pimlerin çevresine bir yönde veya öbür yönde sarılır.",
+    "en": "The rope winds around the pegs on the axle in one direction or the other."
+   },
+   {
+    "tr": "Sarma yönü değişince tekerleğin dönme yönü de değişir.",
+    "en": "When the winding direction changes, the turning direction of the wheel also changes."
+   },
+   {
+    "tr": "Sarma yönleri ve sırası, arabanın yolunu belirler.",
+    "en": "The winding directions and their order set the path of the cart."
+   }
+  ],
+  "code": {
+   "tr": "Pimli tambur sıralı bir programdır: komutlar sırayla ve birer kez çalışır. `for (const step of program) { move(step.dir, step.length) }`",
+   "en": "The pegged drum is a sequential program: the commands run in order, one time each. `for (const step of program) { move(step.dir, step.length) }`"
+  },
+  "task": {
+   "goal": {
+    "tr": "Bir ip tamburu ile bir dişli dizisini sür. Tamburun sardığı ip uzunluğunu ve çıkış milinin yönünü gözle.",
+    "en": "Drive a gear train with a rope drum. Observe the rope length on the drum and the direction of the output axle."
+   },
+   "hint": {
+    "tr": "Ara çark ekleyince çıkış yönü değişir.",
+    "en": "When you add an idler, the output direction changes."
+   },
+   "check": {
+    "kind": "free"
+   }
+  }
+ }
+}

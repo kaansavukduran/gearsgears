@@ -6,6 +6,11 @@ import { buildGearFigure, gearFigureSvg, drivenAngle, RATIO, Z1, Z2 } from "./fi
 import { plateHtml } from "../kit/iso-kit";
 import SOURCES from "./data/sources.json";
 import { MAKING, MAKING_SOURCES, PART_KINDS, STATION_MAKING } from "./data/making";
+import { CONTENT } from "./content";
+import { presetFor } from "./engine/presets";
+import { mountWorkshop, decodeMachine } from "./workshop/editor";
+import { mountSimple } from "./widgets/simple";
+import { isDone, markDone } from "./workshop/progress";
 
 type Src = { title: string; org: string | null; year: number | string | null; url: string; type: string };
 function sourceList(list: Src[]) {
@@ -68,7 +73,7 @@ function timeline() {
       .map(
         (s) => `<li><a class="gg-card" href="#/station/${s.id}">
           <span class="gg-num">${String(s.n).padStart(2, "0")}</span>
-          <span class="gg-card-name">${esc(pick(s.name))}</span>
+          <span class="gg-card-name">${esc(pick(s.name))}${isDone(s.id) ? ' <span class="gg-done">✓</span>' : ""}</span>
           <span class="gg-card-date">${esc(pick(s.date))}</span>
           <span class="gg-card-mech">${esc(pick(s.mechanism))}</span>
         </a></li>`,
@@ -95,25 +100,36 @@ function station(id: string) {
   if (!s) return `<p>${tx("notfound")}</p>`;
   const prev = STATIONS[s.n - 2];
   const next = STATIONS[s.n];
+  const c = CONTENT[s.id];
   const pending = `<p class="gg-pending">${tx("station.pending")}</p>`;
   const section = (key: Key, body = pending) => `<section class="gg-sec"><h2>${tx(key)}</h2>${body}</section>`;
   const era = ERAS.find((e) => e.id === s.era)!;
+  const fig = presetFor(s.id);
+  const figBody = fig
+    ? `<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
+    : `<p class="gg-pending">${tx("station.noFigure")}</p>`;
+  const task = c?.task;
+  const taskBody = task
+    ? `<p>${esc(pick(task.goal))}</p><details><summary>${tx("task.hint")}</summary><p>${esc(pick(task.hint))}</p></details>` +
+      (isDone(s.id) ? `<p class="ws-status ok">✓ ${tx("station.done")}</p>` : "") +
+      (task.check.kind === "lift" ? `<p class="gg-note">${tx("task.widget")}</p>` : `<p><a class="gg-btn gg-link" href="#/workshop/task/${s.id}">${tx("station.doTask")} →</a></p>`)
+    : pending;
   return `
     <p class="gg-crumb"><a href="#/">${tx("nav.timeline")}</a> · ${tx("era")} ${era.id} · ${esc(pick(era.name))}</p>
-    <h1 class="gg-h"><span class="gg-num">${String(s.n).padStart(2, "0")}</span> ${esc(pick(s.name))}</h1>
+    <h1 class="gg-h"><span class="gg-num">${String(s.n).padStart(2, "0")}</span> ${esc(pick(s.name))}${isDone(s.id) ? ` <span class="gg-done" title="${tx("station.done")}">✓</span>` : ""}</h1>
     <dl class="gg-facts">
       <div><dt>${tx("station.date")}</dt><dd>${esc(pick(s.date))}</dd></div>
       <div><dt>${tx("station.place")}</dt><dd>${esc(pick(s.place))}</dd></div>
       <div><dt>${tx("station.mechanism")}</dt><dd>${esc(pick(s.mechanism))}</dd></div>
-      <div><dt>${tx("station.code")}</dt><dd><code>${esc(pick(s.code))}</code></dd></div>
       ${s.part ? `<div><dt>${tx("station.part")}</dt><dd>${esc(pick(s.part))}</dd></div>` : ""}
       <div><dt>${tx("station.sources")}</dt><dd>${statusBadge(s.status)}</dd></div>
     </dl>
-    ${section("station.context")}
-    ${section("station.figure")}
-    ${section("station.how")}
+    ${section("station.context", c ? `<p class="gg-prose">${esc(pick(c.context))}</p>` : pending)}
+    ${section("station.figure", figBody)}
+    ${section("station.how", c ? `<ol class="gg-steps">${c.how.map((h) => `<li>${esc(pick(h))}</li>`).join("")}</ol>` : pending)}
+    ${section("station.code", c ? `<p class="gg-prose">${codeHtml(pick(c.code))}</p>` : `<p><code>${esc(pick(s.code))}</code></p>`)}
     ${section("station.making", (STATION_MAKING[s.id]?.length ? `<ol class="gg-makes">${STATION_MAKING[s.id]!.map(makingItem).join("")}</ol>` : `<p class="gg-pending">${tx("making.empty")}</p>`) + `<p><a href="#/making">${tx("making.atlas")} →</a></p>`)}
-    ${section("station.task")}
+    ${section("station.task", taskBody)}
     ${section("station.sources", `<p class="gg-note">${tx("sources.note")}</p>` + sourceList(((SOURCES as Record<string, { sources: Src[] }>)[String(s.n)]?.sources) ?? []))}
     <nav class="gg-pager">
       ${prev ? `<a href="#/station/${prev.id}">← ${tx("station.prev")}: ${esc(pick(prev.name))}</a>` : "<span></span>"}
@@ -121,8 +137,59 @@ function station(id: string) {
     </nav>`;
 }
 
-function simplePage(title: Key, lead: Key) {
-  return `<h1 class="gg-h">${tx(title)}</h1><p class="gg-lead">${tx(lead)}</p><p class="gg-pending">${tx("station.pending")}</p>`;
+/** `kod` parçalarını <code> yapar, kalan metni kaçışlar. */
+function codeHtml(text: string) {
+  return text.split(/(`[^`]*`)/).map((part) => (part.startsWith("`") && part.endsWith("`") ? `<code>${esc(part.slice(1, -1))}</code>` : esc(part))).join("");
+}
+
+let mounted: { destroy(): void }[] = [];
+
+function mountStationFigure(id: string) {
+  const host = document.getElementById("station-fig");
+  const fig = presetFor(id);
+  if (!host || !fig) return;
+  const task = CONTENT[id]?.task;
+  if (fig.kind === "simple") {
+    const target = task?.check.kind === "lift" ? task.check.advantage : undefined;
+    mounted.push(mountSimple(host, { kind: fig.simple, target, onSolved: () => markDone(id) }));
+  } else {
+    mounted.push(mountWorkshop(host, { machine: fig.machine, readOnly: true }));
+  }
+}
+
+function workshopPage(arg?: string, sub?: string) {
+  let title = tx("workshop.title");
+  if (arg === "task" && sub && stationById(sub)) title += ` · ${esc(pick(stationById(sub)!.name))}`;
+  if (arg === "preset" && sub && stationById(sub)) title += ` · ${esc(pick(stationById(sub)!.name))}`;
+  const back = sub && stationById(sub) ? `<p class="gg-crumb"><a href="#/station/${sub}">← ${esc(pick(stationById(sub)!.name))}</a></p>` : "";
+  return `${back}<h1 class="gg-h">${title}</h1><p class="gg-lead">${tx("workshop.lead")}</p><div id="workshop"></div>`;
+}
+
+function mountWorkshopPage(arg?: string, sub?: string) {
+  const host = document.getElementById("workshop");
+  if (!host) return;
+  if (arg === "m" && sub) {
+    const m = decodeMachine(sub);
+    mounted.push(mountWorkshop(host, { machine: m ?? undefined, storageKey: "gearsgears.ws" }));
+    return;
+  }
+  if (arg === "preset" && sub) {
+    const f = presetFor(sub);
+    mounted.push(mountWorkshop(host, { machine: f?.kind === "machine" ? f.machine : undefined, storageKey: null }));
+    return;
+  }
+  if (arg === "task" && sub && CONTENT[sub]?.task) {
+    const task = CONTENT[sub]!.task!;
+    mounted.push(
+      mountWorkshop(host, {
+        storageKey: `gearsgears.task.${sub}`,
+        task: { check: task.check, goal: pick(task.goal), hint: pick(task.hint), station: sub },
+        onSolved: () => markDone(sub),
+      }),
+    );
+    return;
+  }
+  mounted.push(mountWorkshop(host, { storageKey: "gearsgears.ws" }));
 }
 
 function mountHero() {
@@ -215,19 +282,23 @@ function mountHero() {
 function render() {
   stopFigure?.();
   stopFigure = null;
+  for (const m of mounted) m.destroy();
+  mounted = [];
   document.documentElement.lang = getLang();
   const hash = location.hash.replace(/^#/, "") || "/";
-  const [, page, arg] = hash.split("/");
+  const [, page, arg, sub] = hash.split("/");
   let body: string;
   let active = "timeline";
   if (!page) body = timeline();
   else if (page === "station" && arg) body = station(arg);
   else if (page === "making") (body = makingAtlas()), (active = "making");
-  else if (page === "workshop") (body = simplePage("workshop.title", "workshop.lead")), (active = "workshop");
+  else if (page === "workshop") (body = workshopPage(arg, sub)), (active = "workshop");
   else body = `<p>${tx("notfound")}</p>`;
   app.innerHTML = shell(body, active);
   document.title = page === "station" && arg && stationById(arg) ? `${pick(stationById(arg)!.name)} · GearsGears` : "GearsGears";
   if (!page) mountHero();
+  if (page === "station" && arg) mountStationFigure(arg);
+  if (page === "workshop") mountWorkshopPage(arg, sub);
 }
 
 app.addEventListener("click", (e) => {
