@@ -190,7 +190,7 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
           : "";
       const drv = axle?.driver;
       insp.innerHTML = `
-        <h3>${el ? tx(`part.${el.kind}`) : tx("ws.axle")}</h3>
+        <h2 class="ws-h">${el ? tx(`part.${el.kind}`) : tx("ws.axle")}</h2>
         ${el && el.kind === "gear" ? num("teeth", "ws.teeth", 6, 120, 1) : ""}
         ${el && el.kind === "ratchet" ? num("teeth", "ws.teeth", 6, 40, 1) : ""}
         ${el && (el.kind === "pulley" || el.kind === "drum") ? num("radius", "ws.radius", 6, 80, 1) : ""}
@@ -230,7 +230,7 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
     const pend = m.axles.filter((a) => a.driver?.kind === "escapement").map((a) => `<li>${tx("ws.period")}: ${fmt(pendulumPeriod((a.driver as { length: number }).length), 3)} s</li>`);
     const jams = sol.jams.map((j) => `<li class="ws-jam">${tx(`jam.${j.kind}`)}</li>`);
     rd.innerHTML = `
-      <h3>${tx("ws.readouts")}</h3>
+      <h2 class="ws-h">${tx("ws.readouts")}</h2>
       ${rows.length ? `<table><thead><tr><th>${tx("ws.axle")}</th><th>rpm</th><th>${tx("ws.dir")}</th><th>${tx("ws.turns")}</th></tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="ws-help">${tx("ws.empty")}</p>`}
       <ul>${cv.digits ? `<li>${tx("part.counter")}: <b>${cv.value}</b></li>` : ""}${lin.join("")}${cams.join("")}${pend.join("")}</ul>
       ${jams.length ? `<ul>${jams.join("")}</ul>` : ""}
@@ -248,7 +248,7 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
     }
     const status = opts.task.check.kind === "free" ? tx("task.free") : r.ok || solvedOnce ? `✓ ${tx("task.ok")}` : r.reason ? tx(`task.${r.reason}`) : "";
     const meas = r.measured !== null && opts.task.check.kind !== "free" ? ` · ${tx("task.measured")}: ${fmt(r.measured, 3)}` : "";
-    box.innerHTML = `<h3>${tx("station.task")}</h3><p>${esc(opts.task.goal)}</p><details><summary>${tx("task.hint")}</summary><p>${esc(opts.task.hint)}</p></details><p class="ws-status${r.ok || solvedOnce ? " ok" : ""}">${status}${meas}</p>`;
+    box.innerHTML = `<h2 class="ws-h">${tx("station.task")}</h2><p>${esc(opts.task.goal)}</p><details><summary>${tx("task.hint")}</summary><p>${esc(opts.task.hint)}</p></details><p class="ws-status${r.ok || solvedOnce ? " ok" : ""}">${status}${meas}</p>`;
   };
 
   // ---------- işaretçi ----------

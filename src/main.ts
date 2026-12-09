@@ -340,7 +340,7 @@ function sheet(id: string) {
 function printPage(arg?: string) {
   const ids = arg === "all" || !arg ? STATIONS.map((s) => s.id) : stationById(arg) ? [arg] : [];
   const back = arg && arg !== "all" ? `<a href="#/station/${arg}">← ${esc(pick(stationById(arg)!.name))}</a> · ` : "";
-  return `<div class="sh-bar">${back}<button type="button" class="gg-btn" data-action="print">${tx("print.go")}</button> <a class="gg-btn gg-link" href="#/print/all">${tx("print.all")}</a> <span class="gg-note">${tx("print.tip")}</span></div>${ids.map(sheet).join("")}`;
+  return `<div class="sh-bar">${back}<button type="button" class="gg-btn" data-action="print">${tx("print.go")}</button> <a class="gg-btn gg-link" href="#/print/all">${tx("print.all")}</a> <a class="gg-btn gg-link" href="${import.meta.env.BASE_URL}pdf/gearsgears-a4-${getLang()}.pdf" download>${tx("print.pdf")}</a> <span class="gg-note">${tx("print.tip")}</span></div>${ids.map(sheet).join("")}`;
 }
 
 function render() {

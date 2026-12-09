@@ -75,7 +75,7 @@ a{color:var(--anatomy-strong)}
 .ws-ro-bar{margin-top:8px}
 .ws-readout{font:12px var(--anatomy-mono);color:var(--anatomy-text)}
 .ws-side{grid-area:side;display:flex;flex-direction:column;gap:12px;font-size:13px}
-.ws-side h3{font-size:13px;color:var(--anatomy-strong);margin:0 0 6px}
+.ws-side h3,.ws-h{font-size:13px;color:var(--anatomy-strong);margin:0 0 6px}
 .ws-task,.ws-inspector,.ws-readouts{background:var(--anatomy-card);box-shadow:0 0 0 1px var(--anatomy-faint);padding:10px}
 .ws-task:empty{display:none}
 .ws-field{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:6px 0;flex-wrap:wrap}
@@ -175,3 +175,4 @@ a{color:var(--anatomy-strong)}
 .sheet.sh-tight .sh-fig svg{max-height:84mm}
 .sheet.sh-tighter{font-size:7.5pt;line-height:1.32}
 .sheet.sh-tighter .sh-fig svg{max-height:72mm}
+.ws-h{font-size:13px;color:var(--anatomy-strong);margin:0 0 6px}

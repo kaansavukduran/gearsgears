@@ -61,7 +61,7 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   let solved = false;
   host.classList.add("sm");
   host.innerHTML = `<div class="gg-view" role="group" aria-label="${t("iso.view")}"><button type="button" class="gg-btn" data-view="3d" aria-pressed="true">${t("iso.v3d")}</button><button type="button" class="gg-btn" data-view="2d" aria-pressed="false">${t("iso.vSide")}</button></div>
-    <div class="sm-iso"></div><p class="sm-live" data-live></p><div class="ws-canvas" hidden><canvas></canvas></div>
+    <div class="sm-iso"></div><p class="sm-live" data-live></p><div class="ws-canvas" hidden><canvas role="img" aria-label="${t(`sm.k.${opts.kind}` as Key)}"></canvas></div>
     <div class="sm-controls">${params
       .map((p) => `<label class="ws-field">${t(p.label)} <input type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}" data-k="${p.key}"> <output data-o="${p.key}">${p.value} ${p.unit}</output></label>`)
       .join("")}

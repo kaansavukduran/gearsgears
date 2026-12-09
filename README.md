@@ -16,6 +16,11 @@ Canlı / Live: https://kaansavukduran.github.io/gearsgears/
 - Başyapıt figürleri: Antikythera kadranları, güneyi gösteren araba, Pascaline elde zinciri, Fark Makinesi, kademeli tambur, Jacquard kartı, müzik kutusu, fuze, gelgit makinesi, disk-tekerlek integratör.
   Masterpiece figures: Antikythera dials, south-pointing chariot, Pascaline carry chain, Difference Engine, stepped drum, Jacquard card, music box, fusee, tide predictor, wheel-and-disc integrator.
 
+- 3B izometrik figürler: her düzenek ve her basit makine bir tezgâh üstünde, aynı modelle hareket eder. 2B görünüm de seçilebilir.
+  3D isometric figures: every machine and simple machine stands on a bench and moves by the same model. The 2D view can still be chosen.
+- A4 sayfaları: her istasyon için bir sayfa (`#/print/all`). Hazır PDF: `public/pdf/`.
+  A4 sheets: one page per station (`#/print/all`). Ready PDFs: `public/pdf/`.
+
 ## Geliştirme / Development
 
 ```
