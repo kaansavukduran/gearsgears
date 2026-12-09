@@ -49,10 +49,22 @@ export function mountIsoMachine(host: HTMLElement, m: Machine, o: IsoOptions) {
   let visible = true;
   let drag: { x: number; t: number } | null = null;
   let shownT = -1;
+  // Bir <g> yuvası her parça için; yalnız metni değişen yuva yeniden yazılır.
+  // Sabit parçalar (miller, kayışlar) böylece her karede yeniden ayrıştırılmaz.
+  let slots: SVGGElement[] = [];
+  let shown: string[] = [];
   const draw = () => {
     if (Math.abs(shownT - time) < 1e-6) return;
     shownT = time;
-    moving.innerHTML = fig.frame(s, time);
+    const next = fig.parts(s, time);
+    if (next.length !== slots.length) {
+      moving.textContent = "";
+      slots = next.map(() => moving.appendChild(document.createElementNS("http://www.w3.org/2000/svg", "g")));
+      shown = next.map(() => "");
+    }
+    for (let i = 0; i < next.length; i++) {
+      if (next[i] !== shown[i]) { slots[i]!.innerHTML = next[i]!; shown[i] = next[i]!; }
+    }
     out.textContent = readoutOf(m, time, s);
   };
   const tick = (now: number) => {

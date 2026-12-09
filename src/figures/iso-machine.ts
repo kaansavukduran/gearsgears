@@ -114,6 +114,8 @@ export interface IsoMachine {
   P: Projection;
   base: string;
   frame(s: Solution, t: number): string;
+  /** The same parts as frame(), one SVG string per part, back to front. */
+  parts(s: Solution, t: number): string[];
 }
 
 export function buildIsoMachine(m: Machine, width = 640, height = 420): IsoMachine {
@@ -333,8 +335,10 @@ export function buildIsoMachine(m: Machine, width = 640, height = 420): IsoMachi
     return out;
   };
 
-  const frame = (s: Solution, t: number) => {
-    const items: Item[] = [];
+  // Miller ve kayışlar zamanla değişmez: bir kez kurulur.
+  const fixed: Item[] = [];
+  {
+    const items = fixed;
     // Miller: tahtadan en üst parçaya; parçalar arası parçalara bölünür
     for (const a of m.axles) {
       const els = m.elements.filter((e) => e.axle === a.id && e.kind !== "rack" && e.kind !== "worm");
@@ -353,7 +357,6 @@ export function buildIsoMachine(m: Machine, width = 640, height = 420): IsoMachi
         items.push({ d: D([a.x, a.y, capZ + 3]), svg: solidSvg(cylinder(a.x, a.y, 3.2, capZ, 3, P, 20, 0.4), { tone: "hi", lit: isAccent }) + dotsSvg([iso([a.x, a.y, capZ + 3], P)], { size: 0.6, tone: "mid" }) });
       }
     }
-    for (const e of m.elements) items.push(...elementItems(e, ax.get(e.axle)!, s, t));
     for (const bl of m.belts) {
       const ea = byId.get(bl.a), eb = byId.get(bl.b);
       if (!ea || !eb) continue;
@@ -364,9 +367,15 @@ export function buildIsoMachine(m: Machine, width = 640, height = 420): IsoMachi
         items.push({ d: D([(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2, zb]), svg: `<path class="iso-shade" data-shade="2" d="${band}"/>` + lineSvg(band, { tone: "mid" }) });
       }
     }
-    items.sort((p, q) => p.d - q.d);
-    return items.map((i) => i.svg).join("");
-  };
+  }
 
-  return { width, height, P, base, frame };
+  const partsOf = (s: Solution, t: number) => {
+    const items: Item[] = [...fixed];
+    for (const e of m.elements) items.push(...elementItems(e, ax.get(e.axle)!, s, t));
+    items.sort((p, q) => p.d - q.d);
+    return items.map((i) => i.svg);
+  };
+  const frame = (s: Solution, t: number) => partsOf(s, t).join("");
+
+  return { width, height, P, base, frame, parts: partsOf };
 }
