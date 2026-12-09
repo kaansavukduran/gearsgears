@@ -87,8 +87,10 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   const btn = (a: string) => host.querySelector<HTMLButtonElement>(`[data-a="${a}"]`)!;
 
   // ---------- sahne ----------
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  const small = Math.min(innerWidth, innerHeight) < 600;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: !small });
+  // Küçük ekran: kenar yumuşatma yok, daha az piksel, daha küçük gölge haritası (telefon GPU'su için).
+  renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1.5 : 1.75));
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -106,7 +108,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   keyL.position.set(c0.x + R * 0.5, R * 1.1, c0.z + R * 0.7);
   keyL.target.position.copy(c0);
   keyL.castShadow = true;
-  keyL.shadow.mapSize.set(2048, 2048);
+  keyL.shadow.mapSize.set(small ? 1024 : 2048, small ? 1024 : 2048);
   Object.assign(keyL.shadow.camera, { left: -R, right: R, top: R, bottom: -R, near: 10, far: R * 4 });
   keyL.shadow.bias = -0.0004;
   keyL.shadow.normalBias = 0.6;
@@ -167,6 +169,8 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   let still = 0; // hareketsiz kare sayısı: sahne durunca çizim de durur
   let last = performance.now();
   let shownRead = "";
+  let disposed = false;
+  let ready = false; // gölgelendiriciler derlenene kadar çizim yok (ana iş parçacığı bloklanmaz)
   const setPlay = (on: boolean) => {
     if (!built.timed) return;
     playing = on;
@@ -288,7 +292,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   };
   function wake() {
     still = 0;
-    if (!raf && visible) { last = performance.now(); raf = requestAnimationFrame(frame); }
+    if (!raf && visible && ready) { last = performance.now(); raf = requestAnimationFrame(frame); }
   }
   const io = new IntersectionObserver(([en]) => {
     visible = !!en?.isIntersecting;
@@ -297,11 +301,13 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   io.observe(canvas);
   setPlay(playing);
   resize();
-  wake();
+  // KHR_parallel_shader_compile varsa derleme arka planda yapılır.
+  renderer.compileAsync(scene, camera).catch(() => {}).finally(() => { if (disposed) return; ready = true; wake(); });
 
   return {
     wake() { dirty = true; wake(); },
     destroy() {
+      disposed = true;
       if (raf) cancelAnimationFrame(raf);
       io.disconnect(); ro.disconnect();
       document.removeEventListener("keydown", onKey);

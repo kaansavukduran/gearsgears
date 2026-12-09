@@ -1,5 +1,6 @@
 // Basit makine figürleri (yandan görünüm, canvas): kaldıraç, eğik düzlem, makara bloğu, çıkrık.
 // Model ideal (sürtünmesiz): mekanik avantaj (MA) = yük / kuvvet.
+import { whenNearAndIdle } from "../three/defer";
 import { t, type Key } from "../i18n";
 import { paletteOf, type Palette } from "../workshop/render";
 import { figureSvg } from "../../kit/iso-kit";
@@ -135,13 +136,14 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   const glHost = host.querySelector<HTMLElement>(".sm-gl")!;
   let gl: { destroy(): void; wake(): void } | null = null;
   let glLoading = false;
+  let cancelGl = () => {};
   let glDirty = true;
   // 3B (WebGL) görünüm: Three.js yalnız açılınca yüklenir.
   const openGl = () => {
     if (gl || glLoading) { gl?.wake(); return; }
     glLoading = true;
     glHost.innerHTML = `<p class="gg-note">${t("p3d.loading")}</p>`;
-    Promise.all([import("../three/mount3d"), import("../three/simple3d")]).then(([pl, sm]) => {
+    cancelGl = whenNearAndIdle(glHost, () => Promise.all([import("../three/mount3d"), import("../three/simple3d")]).then(([pl, sm]) => {
       glLoading = false;
       if (view !== "gl") { glHost.innerHTML = ""; return; }
       if (!pl.webglOk()) { setView("3d"); return; }
@@ -153,7 +155,7 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
         readout: () => liveText() ?? "",
         dispose: () => model.dispose(),
       }, { fig: t("iso.vgl"), title: t(`sm.k.${opts.kind}` as Key) });
-    }).catch((err) => { console.error(err); glLoading = false; setView("3d"); });
+    }).catch((err) => { console.error(err); glLoading = false; setView("3d"); }));
   };
   let iso: IsoSimple | null = null;
   const isoHost = host.querySelector<HTMLElement>(".sm-iso")!;
@@ -442,7 +444,7 @@ export function mountSimple(host: HTMLElement, opts: SimpleOptions) {
   return {
     destroy() {
       cancelAnimationFrame(raf);
-      gl?.destroy();
+      cancelGl(); gl?.destroy();
       rs.disconnect();
       themeObs.disconnect();
     },
