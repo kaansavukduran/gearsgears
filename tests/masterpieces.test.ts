@@ -1,0 +1,82 @@
+import { describe, it, expect } from "vitest";
+import {
+  pascalAdd, digitsValue, toDigits, ninesComplement,
+  diffColumns, diffStep, POLYS,
+  integrate, exactOf,
+  chariotStep, pointerWorld, type Pose,
+  MOON_PER_YEAR, antikytheraAt, eclipseAt,
+} from "../src/engine/masterpieces";
+
+describe("Pascaline", () => {
+  it("999 + 1 = 1000, elde zinciri birler→onlar→yüzler", () => {
+    const steps = pascalAdd(toDigits(999, 4), 0, 1);
+    expect(digitsValue(steps.at(-1)!.digits)).toBe(1000);
+    expect(steps.map((s) => s.carryFrom)).toEqual([null, 0, 1, 2]);
+  });
+  it("toplama doğru, taşma sıfıra döner", () => {
+    for (const [a, p, n] of [[123, 0, 9], [47, 1, 5], [9990, 0, 7]] as const) {
+      const steps = pascalAdd(toDigits(a, 4), p, n);
+      expect(digitsValue(steps.at(-1)!.digits)).toBe((a + n * 10 ** p) % 10000);
+    }
+  });
+  it("9'a tümleyen", () => {
+    expect(digitsValue(ninesComplement(toDigits(1234, 4)))).toBe(8765);
+  });
+});
+
+describe("Fark Makinesi", () => {
+  for (const id of Object.keys(POLYS) as (keyof typeof POLYS)[]) {
+    it(`${POLYS[id].label} tablosu yalnız toplama ile doğru`, () => {
+      const { f, order } = POLYS[id];
+      let cols = diffColumns(f, order);
+      for (let x = 0; x < 30; x++) {
+        expect(cols[0]).toBe(f(x));
+        cols = diffStep(cols);
+      }
+    });
+  }
+  it("x² sütunları 0, 1, 2", () => expect(diffColumns(POLYS.square.f, 2)).toEqual([0, 1, 2]));
+});
+
+describe("İntegratör", () => {
+  it("y' = −y, y(1) ≈ e⁻¹", () => {
+    const pts = integrate("decay", 1, 0.0005);
+    expect(Math.abs(pts.at(-1)!.y - exactOf("decay", 1))).toBeLessThan(0.001);
+  });
+  it("y'' = −y, y(π) ≈ −1", () => {
+    const pts = integrate("oscillator", Math.PI, 0.0005);
+    expect(Math.abs(pts.at(-1)!.y + 1)).toBeLessThan(0.005);
+  });
+});
+
+describe("Güneyi gösteren araba", () => {
+  const run = (k: number) => {
+    let p: Pose = { x: 0, y: 0, heading: 0, pointer: Math.PI / 2 };
+    const start = pointerWorld(p);
+    for (let i = 0; i < 2000; i++) p = chariotStep(p, 0.5, Math.sin(i / 70), 40, k);
+    return { p, drift: pointerWorld(p) - start };
+  };
+  it("k = 1: figür dünyaya göre sabit, araba dönüyor", () => {
+    const { p, drift } = run(1);
+    expect(Math.abs(drift)).toBeLessThan(1e-9);
+    expect(Math.abs(p.heading)).toBeGreaterThan(0.1);
+  });
+  it("k ≠ 1: figür kayar", () => expect(Math.abs(run(1.05).drift)).toBeGreaterThan(0.01));
+});
+
+describe("Antikythera", () => {
+  it("ay dizisi 254/19", () => expect(MOON_PER_YEAR).toBeCloseTo(254 / 19, 12));
+  it("19 yıl sonra Metonik kadran başa döner", () => {
+    expect(antikytheraAt(19.0001).metonic).toBe(0);
+    expect(antikytheraAt(19.0001).month).toBe(235);
+  });
+  it("Saros: tutulma deseni 223 ayda bir tekrar eder", () => {
+    for (let m = 0; m < 223; m++) expect(eclipseAt(m)).toEqual(eclipseAt(m + 223));
+  });
+  it("bir Saros'ta makul sayıda tutulma", () => {
+    let n = 0;
+    for (let m = 0; m < 223; m++) n += Number(eclipseAt(m).solar) + Number(eclipseAt(m).lunar);
+    expect(n).toBeGreaterThan(50);
+    expect(n).toBeLessThan(90);
+  });
+});

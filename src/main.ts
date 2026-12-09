@@ -11,6 +11,7 @@ import { CONTENT } from "./content";
 import { presetFor } from "./engine/presets";
 import { mountWorkshop, decodeMachine } from "./workshop/editor";
 import { mountSimple } from "./widgets/simple";
+import { mountMasterpiece, MASTERPIECE } from "./widgets/masterpiece";
 import { isDone, markDone } from "./workshop/progress";
 
 type Src = { title: string; org: string | null; year: number | string | null; url: string; type: string };
@@ -110,6 +111,9 @@ function station(id: string) {
   const figBody = fig
     ? `<div class="gg-fig" id="station-fig"></div>${fig.kind === "machine" ? `<p><a class="gg-btn gg-link" href="#/workshop/preset/${s.id}">${tx("station.openWorkshop")} →</a></p>` : ""}${fig.kind === "machine" && fig.machine.elements.some((e) => e.kind === "counter") ? `<p class="gg-note">${tx("ws.carryNote")}</p>` : ""}`
     : `<p class="gg-pending">${tx("station.noFigure")}</p>`;
+  const mp = MASTERPIECE[s.id]
+    ? `<h3 class="gg-h3">${tx("mp.title")}</h3><div class="gg-mp" id="station-mp"></div><p class="gg-note">${tx("mp.note")}</p>`
+    : "";
   const task = c?.task;
   const taskBody = task
     ? `<p>${esc(pick(task.goal))}</p><details><summary>${tx("task.hint")}</summary><p>${esc(pick(task.hint))}</p></details>` +
@@ -127,7 +131,7 @@ function station(id: string) {
       <div><dt>${tx("station.sources")}</dt><dd>${statusBadge(s.status)}</dd></div>
     </dl>
     ${section("station.context", c ? `<p class="gg-prose">${esc(pick(c.context))}</p>` : pending)}
-    ${section("station.figure", figBody)}
+    ${section("station.figure", figBody + mp)}
     ${section("station.how", c ? `<ol class="gg-steps">${c.how.map((h) => `<li>${esc(pick(h))}</li>`).join("")}</ol>` : pending)}
     ${section("station.code", c ? `<p class="gg-prose">${codeHtml(pick(c.code))}</p>` : `<p><code>${esc(pick(s.code))}</code></p>`)}
     ${section("station.making", (STATION_MAKING[s.id]?.length ? `<ol class="gg-makes">${STATION_MAKING[s.id]!.map(makingItem).join("")}</ol>` : `<p class="gg-pending">${tx("making.empty")}</p>`) + `<p><a href="#/making">${tx("making.atlas")} →</a></p>`)}
@@ -147,6 +151,8 @@ function codeHtml(text: string) {
 let mounted: { destroy(): void }[] = [];
 
 function mountStationFigure(id: string) {
+  const mpHost = document.getElementById("station-mp");
+  if (mpHost && MASTERPIECE[id]) mounted.push(mountMasterpiece(mpHost, MASTERPIECE[id]!));
   const host = document.getElementById("station-fig");
   const fig = presetFor(id);
   if (!host || !fig) return;
