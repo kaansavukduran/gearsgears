@@ -120,8 +120,10 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
       <button type="button" class="gg-btn" data-act="reset">${tx("ws.reset")}</button>
       <button type="button" class="gg-btn" data-act="clear">${tx("ws.clear")}</button>
       <button type="button" class="gg-btn" data-act="share">${tx("ws.share")}</button>
+      <button type="button" class="gg-btn" data-act="gl" aria-pressed="false">${tx("ws.gl")}</button>
       <label class="ws-free"><input type="checkbox" data-act="free"${free ? " checked" : ""}> ${tx("ws.free")}</label>
     </div>
+    <div class="ws-gl" hidden></div>
     <div class="ws-side">
       <div class="ws-task" data-task></div>
       <div class="ws-inspector" data-inspector></div>
@@ -149,7 +151,41 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
   const persist = () => {
     if (!ro && opts.storageKey) localStorage.setItem(opts.storageKey, encodeMachine(m));
   };
+  // ---------- 3B önizleme (Three.js yalnız açılınca yüklenir) ----------
+  let gl: { destroy(): void } | null = null;
+  let glOpen = false;
+  let glTimer = 0;
+  let glToken = 0;
+  const glHost = () => host.querySelector<HTMLElement>(".ws-gl");
+  const mountGl = () => {
+    const box = glHost();
+    if (!box) return;
+    const my = ++glToken;
+    gl?.destroy();
+    gl = null;
+    if (!m.elements.length) { box.innerHTML = `<p class="gg-note">${tx("ws.glEmpty")}</p>`; return; }
+    box.innerHTML = `<p class="gg-note">${tx("p3d.loading")}</p>`;
+    const snap = structuredClone(m);
+    import("../three/mount3d").then((mod) => {
+      if (my !== glToken || !glOpen) return;
+      if (!mod.webglOk()) { box.innerHTML = `<p class="gg-note">${tx("p3d.nogl")}</p>`; return; }
+      gl = mod.mountMachine3D(box, snap, { fig: tx("iso.vgl"), title: tx("workshop.title") });
+    }).catch((err) => { console.error(err); box.innerHTML = `<p class="gg-note">${tx("p3d.nogl")}</p>`; });
+  };
+  const setGl = (on: boolean) => {
+    const box = glHost();
+    const b = host.querySelector<HTMLButtonElement>('[data-act="gl"]');
+    if (!box || !b) return;
+    glOpen = on;
+    box.hidden = !on;
+    b.setAttribute("aria-pressed", String(on));
+    b.textContent = on ? tx("ws.glClose") : tx("ws.gl");
+    clearTimeout(glTimer);
+    if (on) { mountGl(); box.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+    else { glToken++; gl?.destroy(); gl = null; box.innerHTML = ""; }
+  };
   const changed = () => {
+    if (glOpen) { clearTimeout(glTimer); glTimer = window.setTimeout(mountGl, 600); }
     sol = solve(m);
     persist();
     renderSide();
@@ -425,6 +461,8 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
           time = 0;
           changed();
         }
+      } else if (act === "gl") {
+        setGl(!glOpen);
       } else if (act === "share") {
         const url = new URL(location.href);
         url.hash = `#/workshop/m/${encodeMachine(m)}`;
@@ -611,6 +649,9 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
 
   return {
     destroy() {
+      clearTimeout(glTimer);
+      glToken++;
+      gl?.destroy();
       cancelAnimationFrame(raf);
       io.disconnect();
       rs.disconnect();
