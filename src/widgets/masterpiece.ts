@@ -61,10 +61,16 @@ export function mountMasterpiece(host: HTMLElement, kind: Masterpiece, onSolved?
       if (dead) return;
       if (!pl.webglOk()) { glHost.remove(); return; }
       const model = ms.buildMaster3D(kind, label);
+      let shownE = 0;
       gl = pl.mountScene(glHost, {
         root: model.root, center: model.center, size: model.size, pickables: model.pickables,
-        timed: false, explodable: false,
-        step(dt) { const d = dirty; dirty = false; return model.apply(state, dt) || d; },
+        timed: false, explodable: true,
+        step(dt, e) {
+          let d = dirty;
+          dirty = false;
+          if (e !== shownE) { shownE = e; model.explode(e); d = true; }
+          return model.apply(state, dt) || d;
+        },
         readout: () => state.read ?? "",
         dispose: () => model.dispose(),
       }, { fig: t("iso.vgl"), title: label });

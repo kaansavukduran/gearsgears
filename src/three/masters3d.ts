@@ -14,6 +14,8 @@ export interface MasterModel {
   pickables: THREE.Object3D[];
   /** Yeni durum ve geçen süre; bir şey hareket ettiyse true. */
   apply(s: Live, dt: number): boolean;
+  /** İçini aç: 0 kapalı, 1 açık. */
+  explode(e: number): void;
   dispose(): void;
 }
 
@@ -112,6 +114,17 @@ function crankX(len: number, m: THREE.Material = M.steel) {
   return g;
 }
 
+/** İçini aç: her nesne grubu kendi yönünde e kadar kayar. Nesneler bulundukları ebeveyn içinde bir ara gruba alınır. */
+function exploder(spec: [THREE.Vector3, THREE.Object3D[]][]) {
+  const gs = spec.filter(([, objs]) => objs.length && objs[0]!.parent).map(([dir, objs]) => {
+    const g = new THREE.Group();
+    objs[0]!.parent!.add(g);
+    for (const o of objs) g.add(o);
+    return { g, dir };
+  });
+  return (e: number) => { for (const { g, dir } of gs) g.position.copy(dir).multiplyScalar(e); };
+}
+
 const disposeAll = (root: THREE.Object3D) => root.traverse((o) => {
   const m = o as THREE.Mesh;
   if (!m.isMesh) return;
@@ -180,8 +193,9 @@ function pascaline(label: string): MasterModel {
     g.fillStyle = "#5a4418"; g.font = "italic 600 26px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("Blaise Pascal · 1642", w / 2, h / 2 + 2);
   }), 0, caseY + caseH / 2, 46.2, { metalness: 0.6, roughness: 0.35 }));
   let carry = -1, seenCarry = -1, carryT = 0, liftShown = [0, 0, 0];
+  const explode = exploder([[v3(0, 30, 0), wheels], [v3(0, 46, 0), wins]]);
   return {
-    root, center: v3(0, 30, 0), size: v3(260, 60, 130), pickables: pick,
+    root, center: v3(0, 30, 0), size: v3(260, 60, 130), pickables: pick, explode,
     apply(s, dt) {
       const digits = (s.digits as number[] | undefined) ?? [0, 0, 0, 0];
       let moving = false;
@@ -248,8 +262,9 @@ function difference(label: string): MasterModel {
   });
   root.add(decal(208, 9, nameTex, 14.15, 0, 29));
   let crankShown = 0, crankGoal = 0, lastX = 0, flashT = 0;
+  const explode = exploder([...wheels.map((col, j) => [v3(0, 0, 56), [...col, caps[j]!]] as [THREE.Vector3, THREE.Object3D[]]), [v3(50, 0, 0), [crank]]]);
   return {
-    root, center: v3(0, 50, 0), size: v3(240, 110, 110), pickables: pick,
+    root, center: v3(0, 50, 0), size: v3(240, 110, 110), pickables: pick, explode,
     apply(s, dt) {
       const cols = (s.cols as number[] | undefined) ?? [];
       const x = (s.x as number | undefined) ?? 0;
@@ -359,8 +374,9 @@ function stepped(label: string): MasterModel {
     const mp = digitMap(Math.floor(Math.abs(v) / 10 ** j) % 10);
     if (m.map !== mp) { m.map = mp; m.needsUpdate = true; }
   });
+  const explode = exploder([[v3(0, 34, -36), [carriage]], [v3(0, 26, 0), pinions], [v3(50, 0, 0), [crank]]]);
   return {
-    root, center: v3(0, 40, -6), size: v3(320, 80, 170), pickables: pick,
+    root, center: v3(0, 40, -6), size: v3(320, 80, 170), pickables: pick, explode,
     apply(s, dt) {
       const ks = (s.drums as number[] | undefined) ?? [0, 0, 0];
       const shift = (s.shift as number | undefined) ?? 0;
@@ -461,6 +477,7 @@ function antikythera(label: string): MasterModel {
     g.fillStyle = "#2c1d0c"; g.font = "600 18px Georgia, serif"; g.textAlign = "center"; g.fillText(name, c, w - 10);
   });
   const backs: { ptr: THREE.Group; turns: number; cells: number; key: string }[] = [];
+  const backObjs: THREE.Object3D[] = [];
   for (const [i, sp] of [[0, { turns: 5, cells: 235, name: "Meton 235", key: "metonic" }], [1, { turns: 4, cells: 223, name: "Saros 223", key: "saros" }]] as const) {
     const yy = cy + (i === 0 ? 42 : -44);
     const m = new THREE.Mesh(new THREE.CircleGeometry(38, 48), new THREE.MeshStandardMaterial({ map: spiralTex(sp.turns, sp.cells, sp.name), roughness: 0.5, metalness: 0.5 }));
@@ -472,6 +489,7 @@ function antikythera(label: string): MasterModel {
     (ptr.children[1] as THREE.Mesh).position.set(0, 30, 0);
     backs.push({ ptr, turns: sp.turns, cells: sp.cells, key: sp.key });
     root.add(m, ptr);
+    backObjs.push(m, ptr);
   }
   // Yan krank (+X)
   const crank = crankX(22, M.bronze);
@@ -489,8 +507,9 @@ function antikythera(label: string): MasterModel {
   tag(gears, "gear", pick);
   root.add(gears);
   let shown = 0;
+  const explode = exploder([[v3(0, 0, 60), [fd, hub, sunP, moonP]], [v3(0, 0, -50), backObjs], [v3(-50, 0, 0), [gears]], [v3(50, 0, 0), [crank]]]);
   return {
-    root, center: v3(0, 100, 0), size: v3(220, 240, 110), pickables: pick,
+    root, center: v3(0, 100, 0), size: v3(220, 240, 110), pickables: pick, explode,
     apply(s, dt) {
       const years = (s.years as number | undefined) ?? 0;
       const f = follow(shown, years, dt, 12);
@@ -565,8 +584,9 @@ function chariot(label: string): MasterModel {
   tag(cart, "chariot", pick);
   root.add(cart);
   let hShown: number | null = null, roll = 0, lastDist = 0;
+  const explode = exploder([[v3(0, 46, 0), [fig]], [v3(0, 22, 0), [diff]]]);
   return {
-    root, center: v3(0, 30, 0), size: v3(250, 80, 250), pickables: pick,
+    root, center: v3(0, 30, 0), size: v3(250, 80, 250), pickables: pick, explode,
     apply(s, dt) {
       const h = (s.heading as number | undefined) ?? -Math.PI / 2;
       const a = (s.pointer as number | undefined) ?? Math.PI / 2;
@@ -638,8 +658,9 @@ function integrator(label: string): MasterModel {
     }
   };
   let shownKey = "";
+  const explode = exploder([[v3(0, 34, 0), [pen, penX, penZ]]]);
   return {
-    root, center: v3(0, 30, 0), size: v3(300, 80, 160), pickables: pick,
+    root, center: v3(0, 30, 0), size: v3(300, 80, 160), pickables: pick, explode,
     apply(s) {
       const m = (s.mode as string | undefined) ?? "decay";
       if (m !== mode) { mode = m; build(m); }
@@ -740,8 +761,9 @@ function fusee(label: string): MasterModel {
     tag(fusG, on ? "fuseeCone" : "drum", pick);
   };
   let uShown = -1, spinShown = 0, lastSpin = 0, balT = 0;
+  const explode = exploder([[v3(0, 50, 0), [outG]], [v3(0, 36, 0), [bal]]]);
   return {
-    root, center: v3(0, 40, 0), size: v3(240, 90, 150), pickables: pick,
+    root, center: v3(0, 40, 0), size: v3(240, 90, 150), pickables: pick, explode,
     apply(s, dt) {
       const on = (s.withFusee as boolean | undefined) ?? true;
       if (on !== mode) { mode = on; buildFusee(on); uShown = -1; }
@@ -837,8 +859,9 @@ function jacquard(label: string): MasterModel {
   root.add(clothM);
   root.add(rod(v3(-96, y0 + 44, 44), v3(96, y0 + 44, 44), 5, M.oak, 20));
   let key = "", liftShown = Array<number>(NW).fill(0), prismShown = 0, prismGoal = 0, lastCur = -1;
+  const explode = exploder([[v3(0, 30, -50), [prism, cards]]]);
   return {
-    root, center: v3(0, 95, -10), size: v3(260, 230, 190), pickables: pick,
+    root, center: v3(0, 95, -10), size: v3(260, 230, 190), pickables: pick, explode,
     apply(s, dt) {
       const grid = (s.grid as boolean[][] | undefined) ?? [];
       const cur = (s.cur as number | undefined) ?? -1;
@@ -921,8 +944,9 @@ function musicBox(label: string): MasterModel {
   tag(key3, "windKey", pick);
   root.add(key3);
   let gkey = "", angShown = 0, angGoal = 0, lastCur = -1, pluck = Array<number>(COLS).fill(0);
+  const explode = exploder([[v3(0, 44, 0), [drum]]]);
   return {
-    root, center: v3(0, 40, 0), size: v3(240, 110, 170), pickables: pick,
+    root, center: v3(0, 40, 0), size: v3(240, 110, 170), pickables: pick, explode,
     apply(s, dt) {
       const grid = (s.grid as boolean[][] | undefined) ?? [];
       const cur = (s.cur as number | undefined) ?? -1;
@@ -1017,8 +1041,9 @@ function tide(label: string): MasterModel {
   root.add(wire);
   const wireM = mat(0xb3261e, 0.5, 0.2);
   let key = "";
+  const explode = exploder([[v3(60, 0, 0), [drum]], [v3(0, 0, 30), cranks]]);
   return {
-    root, center: v3(0, 80, 10), size: v3(300, 170, 140), pickables: pick,
+    root, center: v3(0, 80, 10), size: v3(300, 170, 140), pickables: pick, explode,
     apply(s) {
       const amps = (s.amps as number[] | undefined) ?? TIDE.map((c) => c.amp);
       const tH = (s.tH as number | undefined) ?? 0;
