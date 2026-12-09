@@ -18,6 +18,8 @@ Canlı / Live: https://kaansavukduran.github.io/gearsgears/
 
 - 3B izometrik figürler: her düzenek ve her basit makine bir tezgâh üstünde, aynı modelle hareket eder. 2B görünüm de seçilebilir.
   3D isometric figures: every machine and simple machine stands on a bench and moves by the same model. The 2D view can still be chosen.
+- 3B masa oynatıcısı (Three.js): istasyonlar, basit makineler ve 10 başyapıt (Pascaline, Fark Makinesi, Antikythera, Jacquard ve diğerleri) döndürülebilir, yakınlaştırılabilir ve parçalarına ayrılabilir. WebGL yoksa izometrik görünüm açılır.
+  3D desk player (Three.js): stations, simple machines and 10 masterpieces can be orbited, zoomed and opened up. Without WebGL the isometric view opens.
 - A4 sayfaları: her istasyon için bir sayfa (`#/print/all`). Hazır PDF: `public/pdf/`.
   A4 sheets: one page per station (`#/print/all`). Ready PDFs: `public/pdf/`.
 
