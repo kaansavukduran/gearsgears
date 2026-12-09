@@ -278,7 +278,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
       if (camera.position.distanceTo(camGoal.pos) < 0.5) { camGoal = null; controls.update(); }
       moving = true;
     } else damping = controls.update();
-    if (built.step(playing ? dt * speed : 0, explode)) moving = true;
+    if (built.step(built.timed ? (playing ? dt * speed : 0) : dt, explode)) moving = true;
     if (dirty) { moving = true; dirty = false; }
     renderer.render(scene, camera);
     const r = built.readout();
