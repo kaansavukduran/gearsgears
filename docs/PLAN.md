@@ -1,8 +1,18 @@
-# GearsGears · Plan v0.4
+# GearsGears · Plan v0.5
 
-Tarih: 2026-12-09 · Durum: Faz 1–9 uygulandı, Faz 0 ve Faz 10 kısmen açık · Önceki sürümler: v0.1, v0.2, v0.3 (SUPERSEDED)
+Tarih: 2026-12-09 · Durum: Faz 1–10 uygulandı, Faz 0 ağ izni bekliyor · Önceki sürümler: v0.1–v0.4 (SUPERSEDED)
 
-## v0.4 durum
+## v0.5 değişiklikleri
+
+| Alan | Durum | Kanıt |
+|---|---|---|
+| 3B izometrik düzenek figürü (bütün Atölye önayarları) | CONFIRMED | `src/figures/iso-machine.ts`, `src/figures/mount-iso.ts`; ekran görüntüsü ile kontrol edildi. 2B üstten görünüm düğmesi duruyor. |
+| 3B basit makineler: kaldıraç, eğik düzlem, makara bloğu, çıkrık, volan, yay matkabı | CONFIRMED | `src/figures/iso-simple.ts`; 2B yandan görünüm düğmesi duruyor. |
+| A4 sayfaları | CONFIRMED | `#/print/<istasyon>`, `#/print/all`; 39 sayfa A4 yüksekliğine sığıyor (ölçüldü). Hazır PDF: `public/pdf/gearsgears-a4-tr.pdf`, `-en.pdf`. |
+| Erişilebilirlik | CONFIRMED (kısmi) | Playwright denetimi 9 sayfada: adsız düğme/bağlantı 0, etiketsiz giriş 0, adsız figür 0, başlık atlama 0. Lighthouse puanı ölçülmedi: paket kurulumu bu oturumda izin almadı. Renk karşıtlığı ölçülmedi. |
+| Faz 0: kaynak tam metinleri | OPEN | Bu ortamın ağı kaynak sitelerine kapalı (DNS hatası). `docs/research/verification.json` 155 kaynağı "okunamadı" olarak listeler. Ağ izni verilirse aynı iş yeniden çalıştırılır. |
+
+## v0.4 durum (SUPERSEDED, kayıt için)
 
 Etiketler: CONFIRMED = kodda var ve test veya ekran görüntüsü ile kontrol edildi. OPEN = yapılmadı.
 
@@ -15,7 +25,7 @@ Etiketler: CONFIRMED = kodda var ve test veya ekran görüntüsü ile kontrol ed
 | Yapım figürleri: bölme plakası, Vitruvius sarmalı, menevişleme, kayıp mum | CONFIRMED | `src/widgets/making.ts` |
 | Başyapıt figürleri | CONFIRMED | `src/widgets/masterpiece.ts`, `tests/masterpieces.test.ts` |
 | Faz 0: kaynak tam metinlerini okumak | OPEN | Kaynaklar arama ile bulundu, tam metin okunmadı (`SOURCED`). |
-| A4 yazdırma sayfaları, Lighthouse ölçümü | OPEN | |
+| A4 yazdırma sayfaları | CONFIRMED (v0.5) | |
 
 Başyapıt kabul ölçütleri (§6):
 
