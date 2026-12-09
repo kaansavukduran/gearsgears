@@ -168,3 +168,6 @@ export const STATION_MAKING: Record<string, number[]> = {
   "pendulum-clock": [3, 33], leibniz: [2, 33], orrery: [4], "music-box": [37, 15], jacquard: [38], arithmometer: [4],
   "difference-engine": [7, 27], "analytical-engine": [7], "tide-predictor": [29], odhner: [7], "differential-analyzer": [8, 9], curta: [8],
 };
+
+/** Yapım kaydı → etkileşimli figür. */
+export const MAKING_WIDGET: Record<number, "dividing" | "helix" | "temper" | "lostwax"> = { 3: "dividing", 13: "temper", 22: "helix", 32: "lostwax" };

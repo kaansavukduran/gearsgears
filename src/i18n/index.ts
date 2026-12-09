@@ -8,6 +8,7 @@ export type Key = keyof typeof tr;
 const KEY = "gearsgears.lang";
 
 function initial(): Lang {
+  if (typeof location === "undefined" || typeof localStorage === "undefined") return "tr";
   const param = new URLSearchParams(location.search).get("lang");
   if (param === "tr" || param === "en") return param;
   const saved = localStorage.getItem(KEY);
@@ -20,8 +21,8 @@ let lang: Lang = initial();
 export const getLang = () => lang;
 export function setLang(next: Lang) {
   lang = next;
-  localStorage.setItem(KEY, next);
-  document.documentElement.lang = next;
+  if (typeof localStorage !== "undefined") localStorage.setItem(KEY, next);
+  if (typeof document !== "undefined") document.documentElement.lang = next;
 }
 export const t = (key: Key) => DICTS[lang][key] ?? key;
 export const pick = (value: L) => value[lang];

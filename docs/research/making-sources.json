@@ -1,0 +1,1285 @@
+[
+ {
+  "part": "gear",
+  "era_label": "Hellenistic Greece (Antikythera mechanism)",
+  "date": "c. end of 2nd century BC (Freeth et al. 2006); exact date debated",
+  "method": "Small bronze gear wheels with hand-made triangular teeth (~1.5 mm long). Teeth and spacing are not perfectly uniform, showing hand work. That the wheels were cut from bronze sheet and the teeth were filed is widely assumed but NOT confirmed by the sources found.",
+  "tools": [
+   "hand tools (files/saws assumed, UNKNOWN)"
+  ],
+  "materials": [
+   "bronze"
+  ],
+  "what_changed_from_previous": "First known geared calculating device; no earlier surviving precision gearing.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism (Nature 444:587-591)",
+    "org": "Freeth et al. / NASA ADS",
+    "year": 2006,
+    "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+    "type": "peer-reviewed"
+   },
+   {
+    "title": "The Antikythera Mechanism (Mechanical Engineering feature)",
+    "org": "ASME",
+    "year": 2018,
+    "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/EngineeringTopics/TechnologySociety/0918_MEM_FEA_antikythera-mechanism.pdf",
+    "type": "magazine"
+   },
+   {
+    "title": "Decoding an Ancient Computer: Greek Technology Tracked the Heavens",
+    "org": "Scientific American",
+    "year": 2009,
+    "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/",
+    "type": "magazine"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Roman and medieval watermills",
+  "date": "Vitruvius' watermill description c. 40-10 BC; lantern/trundle gearing in medieval mills",
+  "method": "Right-angle drive by a large wooden pit/cog wheel with pegged or mortised wooden cogs meshing with a lantern pinion (trundle): staves mortised between two wooden discs. Built by millwrights with woodworking tools; worn cogs replaced individually.",
+  "tools": [
+   "axe, adze, saw, chisel, auger (general carpentry; not itemised in sources)"
+  ],
+  "materials": [
+   "oak and other hardwoods",
+   "later iron reinforcement"
+  ],
+  "what_changed_from_previous": "Gearing scaled up to carry power (millstones) rather than to compute; made of wood by carpenters instead of bronze by instrument makers.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "A-Z glossary: lantern pinion",
+    "org": "The Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/glossary/a-z-glossary/3411",
+    "type": "museum/archive"
+   },
+   {
+    "title": "Watermill",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Watermill",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Vertical waterwheel",
+    "org": "Penn State, Materials Technology and Art History",
+    "year": null,
+    "url": "https://engr.psu.edu/MTAH/articles/vertical_waterwheel.htm",
+    "type": "university"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Late medieval iron clocks",
+  "date": "Salisbury clock dated 1386 or earlier (date disputed); BM examples c.1520",
+  "method": "Wrought-iron wheels forged by smiths: crossings forged into the band, teeth individually marked out by hand on each wheel and shaped by hand. Direct evidence that 14th-c. teeth were FILED was not found; 16th-c. museum examples show individually marked teeth.",
+  "tools": [
+   "forge, hammer, anvil",
+   "marking tools",
+   "files (assumed, not confirmed for 14th c.)"
+  ],
+  "materials": [
+   "wrought iron",
+   "some brass bushes"
+  ],
+  "what_changed_from_previous": "Gears move from wood (mills) to forged iron for clocks; layout still by hand, tooth by tooth.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Salisbury Cathedral clock",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Clock (museum number 1958,1006.2138)",
+    "org": "British Museum",
+    "year": null,
+    "url": "https://www.britishmuseum.org/collection/object/H_1958-1006-2138",
+    "type": "museum"
+   },
+   {
+    "title": "How early turret clocks worked",
+    "org": "University of Bristol",
+    "year": null,
+    "url": "https://clocks.ggy.bris.ac.uk/parish-clocks/worked/",
+    "type": "university"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "17th-century clock workshop",
+  "date": "Hooke design c.1670 (UNCONFIRMED); oldest surviving engine Humphrey Marsh 1668-1672",
+  "method": "Wheel-cutting engine: a divided plate indexes the wheel blank; a rotating cutter in a hinged frame is swung into the blank to cut each space. Hooke designed a wheel-cutting engine per a Hooke biography timeline, but primary proof and exact date not found.",
+  "tools": [
+   "wheel-cutting engine",
+   "index/division plate",
+   "rotary cutter"
+  ],
+  "materials": [
+   "brass",
+   "steel cutters"
+  ],
+  "what_changed_from_previous": "Tooth spacing set by a machine's index plate instead of hand marking: first mechanised accuracy in gear making.",
+  "status": "CORRECTED",
+  "sources": [
+   {
+    "title": "Large wheel engine used to cut the teeth of clocks (Humphrey Marsh, 1668-1672)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co484251",
+    "type": "museum"
+   },
+   {
+    "title": "Robert Hooke: life and times",
+    "org": "roberthooke.org",
+    "year": null,
+    "url": "https://www.roberthooke.org/life-times-h4.html",
+    "type": "website"
+   },
+   {
+    "title": "Wheel cutting engine",
+    "org": "Royal Museums Greenwich",
+    "year": null,
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79726",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "18th-century commercial tool trade",
+  "date": "1751 dated Lancashire engine; Wyke & Green catalogue 1750s-1770s",
+  "method": "Wheel-cutting engines made commercially in Lancashire and sold to clock and watchmakers by mail-order catalogue.",
+  "tools": [
+   "wheel-cutting engine"
+  ],
+  "materials": [
+   "brass",
+   "steel"
+  ],
+  "what_changed_from_previous": "Engines became standard bought tools rather than one-off workshop builds.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Wheel cutting engine, 1770-1785",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co2034/wheel-cutting-engine-1770-1785",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Precision dividing",
+  "date": "Ramsden engine completed c.1774-75 (described in print 1777)",
+  "method": "Circular dividing engine: a tangent (endless) screw driven by a precision screw cut on Ramsden's own screw-cutting lathe advances a large toothed plate (45 in) so circles can be divided automatically and accurately (error < half second of arc reported). Used for instrument scales, not clock gears, but same indexing principle.",
+  "tools": [
+   "dividing engine",
+   "screw-cutting lathe",
+   "endless screw"
+  ],
+  "materials": [
+   "brass",
+   "steel"
+  ],
+  "what_changed_from_previous": "Division accuracy moved from hand division to machine division driven by a precise screw.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Dividing Engine",
+    "org": "Smithsonian National Air and Space Museum, Time and Navigation",
+    "year": null,
+    "url": "https://timeandnavigation.si.edu/multimedia-asset/dividing-engine",
+    "type": "museum"
+   },
+   {
+    "title": "Circular instrument dividing engine (Troughton 1778, similar to Ramsden c.1775)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60571",
+    "type": "museum"
+   },
+   {
+    "title": "Jesse Ramsden: Circular Dividing Engines",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Jesse_Ramsden:_Circular_Dividing_Engines",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Theory of tooth form",
+  "date": "Camus c.1733 (cycloidal theory); Euler 'De aptissima figura...' usually dated 1760s; Willis c.1838",
+  "method": "Cycloidal tooth profiles (rolling-circle construction; inventor unknown, claimed for Desargues, de la Hire, Roemer, Camus) used in clocks; Euler analysed the involute; Robert Willis showed involute advantages and introduced the odontograph and 14.5 degree pressure angle (c.1838).",
+  "tools": [
+   "drawing instruments",
+   "odontograph (from c.1838)"
+  ],
+  "materials": [
+   "n/a"
+  ],
+  "what_changed_from_previous": "Teeth designed by geometry for constant speed ratio instead of by eye.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Cycloidal Gears",
+    "org": "University of Denver (E. Tuttle)",
+    "year": null,
+    "url": "https://mysite.du.edu/~etuttle/tech/cycloid.htm",
+    "type": "university"
+   },
+   {
+    "title": "Involute gear",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Involute_gear",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "5000 years of gears",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+    "type": "trade blog"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Industrial milling of gears",
+  "date": "1864 US patent 45,294 (J.R. Brown, formed relieved cutter); Brown universal milling machine 1865 (SMG)",
+  "method": "Formed milling cutters shaped to one tooth space cut each gap in turn on a milling machine with indexing head.",
+  "tools": [
+   "milling machine",
+   "formed relieved cutter",
+   "dividing head"
+  ],
+  "materials": [
+   "cast iron",
+   "steel"
+  ],
+  "what_changed_from_previous": "Machine-shop milling replaces clockmaker's engines for engineering gears.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Brown and Sharpe first universal milling machine",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46508/brown-and-sharpe-first-universal-milling-machine-milling-machine",
+    "type": "museum"
+   },
+   {
+    "title": "5000 years of gears",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/5000-years-of-gears",
+    "type": "trade blog"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Generating methods: hobbing",
+  "date": "Schiele British patent 2896, Dec 1856; Pfauter German patent 1897 (No. 112082, differential); first Pfauter machine by 1900",
+  "method": "Hobbing: a worm-shaped cutter (hob) and gear blank rotate together so teeth are generated continuously; Pfauter's differential allowed helical gears.",
+  "tools": [
+   "hobbing machine",
+   "hob"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Teeth generated by continuous rolling motion instead of one formed cut per gap.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "The Original Hobbing Machine",
+    "org": "Evolvent Design",
+    "year": null,
+    "url": "https://evolventdesign.com/blogs/history/hobbing-machine-patent",
+    "type": "trade blog"
+   },
+   {
+    "title": "This is our story (Gleason-Pfauter)",
+    "org": "Gleason",
+    "year": null,
+    "url": "https://gleason.com/en/operations/gleason-pfauter-maschinenfabrik-gmbh-ludwigsburg-germany/this-is-our-story",
+    "type": "company"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Generating methods: gear shaping",
+  "date": "1896 (Fellows Gear Shaper Co. founded 13 July 1896, Springfield VT)",
+  "method": "Gear shaper uses a hardened cutter shaped like a gear that reciprocates while cutter and blank roll together, generating the teeth.",
+  "tools": [
+   "gear shaper",
+   "gear-shaped cutter"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Replaced formed-cutter milling for mass production (automotive).",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Edwin R. Fellows",
+    "org": "American Precision Museum",
+    "year": null,
+    "url": "https://americanprecision.org/profile/edwin-r-fellows-2/",
+    "type": "museum"
+   },
+   {
+    "title": "Machine of the month: gear shapers",
+    "org": "American Precision Museum",
+    "year": null,
+    "url": "https://americanprecision.org/learning-resources/machine-of-the-month-gear-shapers/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "gear",
+  "era_label": "Finishing hardened gears",
+  "date": "Maag grinding machines 1918 (Gear Technology timeline); Maag firm started 1913",
+  "method": "Grinding of tooth flanks after hardening with saucer-shaped wheels and automatic wheel-wear compensation.",
+  "tools": [
+   "gear grinding machine"
+  ],
+  "materials": [
+   "hardened steel"
+  ],
+  "what_changed_from_previous": "Accuracy after heat treatment; precision gears for cars/aircraft.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Maag Gear Wheel Co",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://www.gracesguide.co.uk/Maag_Gear_Wheel_Co",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Milestones in Gear Technology",
+    "org": "Gleason",
+    "year": null,
+    "url": "https://www.gleason.com/en/facts-and-news/about-gleason/milestones-in-gear-technology",
+    "type": "company"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Prehistory/antiquity: bows",
+  "date": "Composite bows attested from 2nd millennium BC (origin debated)",
+  "method": "Energy stored by bending wood; composite bows laminate horn (belly), wood core and sinew (back) with glue.",
+  "tools": [
+   "knives, scrapers, glue pots (UNKNOWN detail)"
+  ],
+  "materials": [
+   "wood",
+   "horn",
+   "sinew",
+   "animal glue"
+  ],
+  "what_changed_from_previous": "First spring storage of energy.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Composite bow",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Composite_bow",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Reassessing the Evidence for the Composite Bow in Ancient Eurasia",
+    "org": "UCL Discovery",
+    "year": 2025,
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10216659/1/Reassessing%20the%20Evidence%20for%20the%20Composite%20Bow%20in%20Ancient%20Eurasia.pdf",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "15th-century spring-driven clocks",
+  "date": "Burgundy clock c.1430-1435 (earliest surviving spring-driven clock with fusee)",
+  "method": "Coiled steel mainspring with a fusee to even out force. Springs became possible through 15th-c. metallurgy; uneven steel quality made springs variable. How these first mainsprings were hammered/hardened is UNKNOWN in the sources found.",
+  "tools": [
+   "forge",
+   "hammer",
+   "fusee-cutting (UNKNOWN)"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Spring replaces falling weight, making portable clocks possible.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "The key to miniaturisation: the Fusee, early 15th century",
+    "org": "Oxford Cabinet (University of Oxford)",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/15166",
+    "type": "university"
+   },
+   {
+    "title": "Fusee (horology)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fusee_(horology)",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Clocks exhibition",
+    "org": "The Frick Collection",
+    "year": null,
+    "url": "https://www.frick.org/exhibitions/clocks/clocks",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Pre-industrial spring making (documented 18th-19th c.)",
+  "date": "Blakey 1780 text; 19th-c. workshop manuals",
+  "method": "Watch springs hammered out of round steel wire to a width gauge, ends punched and filed, coiled with binding wire, heated over charcoal, hardened in oil, then tempered ('blazed off') until blue. Specialist spring makers did this.",
+  "tools": [
+   "hammer",
+   "gauge",
+   "punch",
+   "file",
+   "charcoal fire",
+   "oil bath"
+  ],
+  "materials": [
+   "carbon steel wire"
+  ],
+  "what_changed_from_previous": "Specialist trade; tempering colour used as control.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Mainspring",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Mainspring",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Heat treatments",
+    "org": "Horopedia",
+    "year": null,
+    "url": "https://horopedia.org/?p=37180",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Balance spring (hairspring)",
+  "date": "Huygens published 25 Feb 1675 (Journal des Scavans); Hooke claimed 1658, Tompion watch signed 1675",
+  "method": "Fine spiral steel spring regulating the balance; made by drawing/flattening fine wire and coiling. Priority disputed.",
+  "tools": [
+   "drawplate",
+   "flattening rolls/hammer (UNKNOWN detail)"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Watch accuracy jumps; springs now regulate, not just power.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Pre-balance-spring era watch movement by Thomas Tompion c.1671",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557653/pre-balance-spring-era-watch-movement-by-thomas-tompion-c1671-verge-watch-movement",
+    "type": "museum"
+   },
+   {
+    "title": "Watch with Hooke balance spring",
+    "org": "The Metropolitan Museum of Art",
+    "year": null,
+    "url": "https://www.metmuseum.org/art/collection/search/194081",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Crucible steel for springs",
+  "date": "1740s (Huntsman, clockmaker, dissatisfied with spring steel; Sheffield works c.1740)",
+  "method": "Huntsman melted blister steel in clay crucibles to get uniform cast steel for clock and watch springs; unpatented, kept secret.",
+  "tools": [
+   "clay crucibles",
+   "coke furnace"
+  ],
+  "materials": [
+   "crucible (cast) steel"
+  ],
+  "what_changed_from_previous": "Uniform steel replaces variable imported (German) steel.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Benjamin Huntsman",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Benjamin Huntsman clock",
+    "org": "Sheffield Museums",
+    "year": null,
+    "url": "https://www.sheffieldmuseums.org.uk/whats-on/benjamin-huntsman-clock/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Drawn high-carbon spring wire",
+  "date": "Webster & Horsfall cast-steel wire c.1830-1834; Horsfall heat-treatment patent 1853/1854",
+  "method": "Steel wire drawn through dies; Horsfall's patented heat treatment (patenting) made high-carbon, high-tensile wire practical.",
+  "tools": [
+   "drawbench and dies",
+   "heat-treatment furnaces"
+  ],
+  "materials": [
+   "high-carbon steel"
+  ],
+  "what_changed_from_previous": "Strong uniform spring wire made industrially.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Manufacturing innovations",
+    "org": "Webster & Horsfall (WH Group)",
+    "year": null,
+    "url": "https://whgroup.org/our-story/2020/03/manufacturing-innovations",
+    "type": "company"
+   },
+   {
+    "title": "Piano wire",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Piano_wire",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "spring",
+  "era_label": "Carriage leaf springs",
+  "date": "Leaf springs on French carriages mid-17th c.; Elliott 1804 patent (perchless carriage)",
+  "method": "Stacked steel leaves; Elliott's patent was for mounting on springs without a perch, NOT the invention of the elliptic spring (Grace's Guide).",
+  "tools": [
+   "forge",
+   "hammer"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Springs used for suspension.",
+  "status": "CORRECTED",
+  "sources": [
+   {
+    "title": "Obadiah Elliot",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Obadiah_Elliot",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Leaf spring",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Leaf_spring",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "shaft-bearing",
+  "era_label": "Antiquity: wooden axles and grease",
+  "date": "Roman period (Cato, Pliny); Neupotz hoard; Pompeii cart 79 AD",
+  "method": "Wooden axles running in wooden hubs lined with iron nave bushings; greased with boiled olive lees (Cato) or pig fat (Pliny). Bronze bushings in Roman wheels NOT confirmed (iron found).",
+  "tools": [
+   "carpentry tools",
+   "forge for iron bushings"
+  ],
+  "materials": [
+   "wood",
+   "iron",
+   "animal fat / olive lees"
+  ],
+  "what_changed_from_previous": "Metal liners reduce wear of wooden hubs.",
+  "status": "CORRECTED",
+  "sources": [
+   {
+    "title": "Roman wagon technology",
+    "org": "humanist.de (J. Weller)",
+    "year": null,
+    "url": "https://humanist.de/rome/rts/wagon.html",
+    "type": "website"
+   },
+   {
+    "title": "Bearing (mechanical)",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Bearing_(mechanical)",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "shaft-bearing",
+  "era_label": "Jewel bearings",
+  "date": "English patent no. 371, 1704 (Fatio de Duillier with Peter and Jacob Debaufre)",
+  "method": "Pierced natural rubies (later garnet, diamond) drilled and polished to hold pivots in watches; Clockmakers' Company challenged the patent.",
+  "tools": [
+   "jeweller's drills, polishing laps (UNKNOWN detail)"
+  ],
+  "materials": [
+   "natural ruby",
+   "garnet",
+   "diamond"
+  ],
+  "what_changed_from_previous": "Hard stone replaces brass holes; less wear and friction.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Watch (jewelled bearings history)",
+    "org": "The Metropolitan Museum of Art",
+    "year": null,
+    "url": "https://www.metmuseum.org/art/collection/search/194095",
+    "type": "museum"
+   },
+   {
+    "title": "Jewel bearing",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Jewel_bearing",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "shaft-bearing",
+  "era_label": "Synthetic jewels",
+  "date": "Verneuil announced 1902, details 1904",
+  "method": "Flame fusion: alumina powder melted in oxyhydrogen flame, crystal grows on lowered pedestal; made jewel bearings cheap.",
+  "tools": [
+   "Verneuil furnace"
+  ],
+  "materials": [
+   "synthetic ruby/sapphire"
+  ],
+  "what_changed_from_previous": "Natural stones replaced by mass-made synthetic ones.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Making gemstones",
+    "org": "Science History Institute (Distillations)",
+    "year": null,
+    "url": "https://www.sciencehistory.org/distillations/magazine/making-gemstones",
+    "type": "museum"
+   },
+   {
+    "title": "Verneuil method",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Verneuil_method",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "shaft-bearing",
+  "era_label": "Ball bearings",
+  "date": "Vaughan UK patent No. 2006, 1794 ('Iron ball bearings for carriage wheel-axles'); Fischer ball-grinding machine 1883",
+  "method": "1794: cast-iron balls in grooves, brittle. 1883: Friedrich Fischer's grinding mill made many uniform hardened steel balls at once (accuracy ~0.02 mm).",
+  "tools": [
+   "foundry (1794)",
+   "ball grinding mill (1883)"
+  ],
+  "materials": [
+   "cast iron",
+   "hardened steel"
+  ],
+  "what_changed_from_previous": "Rolling replaces sliding; mass-made precise balls enable bicycles/cars.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Philip Vaughan",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Philip_Vaughan",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Schaeffler celebrates 125th anniversary of ball grinding mill",
+    "org": "Machinery (UK)",
+    "year": null,
+    "url": "https://www.machinery.co.uk/content/news/schaeffler-celebrates-125th-anniversary-of-ball-grinding-mill",
+    "type": "trade press"
+   }
+  ]
+ },
+ {
+  "part": "screw",
+  "era_label": "Archimedean water screw (Vitruvius)",
+  "date": "Vitruvius, De Architectura X.6, 1st c. BC",
+  "method": "A round beam's ends divided into eight; lines along and around it form a grid. Pitched withes of willow or agnus castus are fixed obliquely at successive intersections to lay out the helix, built up until diameter = 1/8 length; enclosed in pitched boards bound with iron; set at 3-4-5 slope.",
+  "tools": [
+   "compass/straightedge for grid",
+   "carpentry tools"
+  ],
+  "materials": [
+   "timber",
+   "willow or agnus castus withes",
+   "pitch",
+   "iron bands"
+  ],
+  "what_changed_from_previous": "Helix laid out geometrically by hand rather than cut.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Vitruvius, On Architecture 10.6 (Morgan trans.)",
+    "org": "Perseids / Tufts",
+    "year": 1914,
+    "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.6.1-10.6.4",
+    "type": "primary text"
+   }
+  ]
+ },
+ {
+  "part": "screw",
+  "era_label": "Precision screw-cutting lathes",
+  "date": "Ramsden c.1775; Maudslay c.1797-1800",
+  "method": "Leadscrew geared to the spindle by change wheels drives a slide rest so the tool cuts a uniform thread; previously screws cut by hand.",
+  "tools": [
+   "screw-cutting lathe",
+   "leadscrew",
+   "change wheels",
+   "slide rest"
+  ],
+  "materials": [
+   "iron",
+   "steel",
+   "brass"
+  ],
+  "what_changed_from_previous": "Thread pitch determined by a master screw, not hand skill.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Henry Maudslay's original screw-cutting lathe, c.1800",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+    "type": "museum"
+   },
+   {
+    "title": "Jesse Ramsden",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://gracesguide.co.uk/Jesse_Ramsden",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "screw",
+  "era_label": "Thread standardisation",
+  "date": "1841 (Whitworth paper to Institution of Civil Engineers); Sellers 60 degree US standard 1864",
+  "method": "Whitworth averaged existing practice: 55 degree angle, set pitches per diameter; first national thread standard.",
+  "tools": [
+   "standard taps, dies and gauges"
+  ],
+  "materials": [
+   "steel"
+  ],
+  "what_changed_from_previous": "Interchangeable nuts and bolts between makers.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Letter Circular 18: screw threads",
+    "org": "NIST / National Bureau of Standards",
+    "year": 1923,
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/LC/nbslettercircular18.pdf",
+    "type": "government"
+   },
+   {
+    "title": "#234 The United States Standard Screw Threads",
+    "org": "ASME",
+    "year": null,
+    "url": "https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/234-the-united-states-standard-screw-threads",
+    "type": "professional society"
+   }
+  ]
+ },
+ {
+  "part": "lathe",
+  "era_label": "Egypt (Ptolemaic)",
+  "date": "Tomb of Petosiris relief, c. 300 BC (oldest known depiction)",
+  "method": "Two-person lathe: one pulls a strap to spin the work back and forth, the other holds the cutting tool. Archaeological pivots suggest wood turning from late 8th-7th c. BC.",
+  "tools": [
+   "strap/bow-driven lathe",
+   "hand chisel"
+  ],
+  "materials": [
+   "wood"
+  ],
+  "what_changed_from_previous": "Rotary cutting instead of carving.",
+  "status": "CORRECTED",
+  "sources": [
+   {
+    "title": "Oldest known representation of a lathe, tomb of Petosiris, c.300 BC (lantern slide)",
+    "org": "Cornell University Library",
+    "year": null,
+    "url": "https://digital.library.cornell.edu/catalog/ss:39357603",
+    "type": "university"
+   },
+   {
+    "title": "Two pivots of the 7th century BCE",
+    "org": "Egyptian Expedition",
+    "year": null,
+    "url": "https://egyptianexpedition.org/articles/two-pivots-of-the-7th-century-bce/",
+    "type": "research article"
+   }
+  ]
+ },
+ {
+  "part": "lathe",
+  "era_label": "Medieval pole lathe",
+  "date": "In use by the 13th century at the latest",
+  "method": "Treadle cord wraps the work and is returned by a springy pole: reciprocating motion, single operator, standing.",
+  "tools": [
+   "pole lathe",
+   "gouges and chisels"
+  ],
+  "materials": [
+   "wood",
+   "greenwood"
+  ],
+  "what_changed_from_previous": "One person, hands free; replaced bow/strap lathes.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Wooden pole lathe",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46289/wooden-pole-lathe",
+    "type": "museum"
+   },
+   {
+    "title": "Pole lathe",
+    "org": "Museum Wales",
+    "year": null,
+    "url": "https://museum.wales/collections/online/object/1f5aa9bf-fc4c-3112-9a00-6d4fad9789d8?page=85",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "lathe",
+  "era_label": "Treadle (continuous) lathe",
+  "date": "Pictured in Moxon's Mechanick Exercises (1600s)",
+  "method": "Treadle and crank drive a flywheel for continuous rotation.",
+  "tools": [
+   "treadle lathe",
+   "flywheel",
+   "crank"
+  ],
+  "materials": [
+   "wood",
+   "iron"
+  ],
+  "what_changed_from_previous": "Continuous rotation instead of back-and-forth.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "In Defense of the Spring-Pole Lathe",
+    "org": "Fine Woodworking",
+    "year": 2026,
+    "url": "https://www.finewoodworking.com/2026/11/04/in-defense-of-the-spring-pole-lathe",
+    "type": "magazine"
+   }
+  ]
+ },
+ {
+  "part": "lathe",
+  "era_label": "Slide rest and all-metal lathe",
+  "date": "French slide rest 1772 illustrated; Ramsden c.1775; Maudslay c.1797-1800",
+  "method": "Tool clamped in a slide rest moved by screws, not held by hand; Maudslay did NOT invent the slide rest but popularised slide rest + leadscrew + change gears.",
+  "tools": [
+   "slide rest",
+   "leadscrew",
+   "micrometer dial"
+  ],
+  "materials": [
+   "iron",
+   "steel"
+  ],
+  "what_changed_from_previous": "Accuracy built into the machine.",
+  "status": "CORRECTED",
+  "sources": [
+   {
+    "title": "Henry Maudslay: Machine Tools",
+    "org": "Grace's Guide",
+    "year": null,
+    "url": "https://www.gracesguide.co.uk/Henry_Maudslay:_Machine_Tools",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Henry Maudslay",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Henry_Maudslay",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "rope-pulley",
+  "era_label": "Ancient Egypt rope",
+  "date": "c. 4000-3500 BC (Egyptian rope)",
+  "method": "Fibres twisted into yarn, yarns into strands, strands laid into rope; papyrus stems for heavy cordage.",
+  "tools": [
+   "hand twisting tools"
+  ],
+  "materials": [
+   "papyrus",
+   "reed fibres"
+  ],
+  "what_changed_from_previous": "First cordage.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Ropewalk",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ropewalk",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "The story of rope (Plymouth Cordage Co.)",
+    "org": "Project Gutenberg",
+    "year": 1916,
+    "url": "https://gutenberg.org/files/71807/71807-h/71807-h.htm",
+    "type": "historic book"
+   }
+  ]
+ },
+ {
+  "part": "rope-pulley",
+  "era_label": "Ropewalks (naval)",
+  "date": "Chatham Ropery (dates vary: 1728 / 1786-91); steam power 1836",
+  "method": "Strands laid out along a long walk (~346 m at Chatham) and twisted and closed; >200 men for a large cable before steam.",
+  "tools": [
+   "ropewalk",
+   "hooks/whirls",
+   "forming machine"
+  ],
+  "materials": [
+   "hemp"
+  ],
+  "what_changed_from_previous": "Long continuous ropes; later steam-powered.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Our buildings",
+    "org": "The Historic Dockyard Chatham (Master Ropemakers)",
+    "year": null,
+    "url": "https://thedockyard.co.uk/master-ropemakers/about-us/our-buildings/",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "rope-pulley",
+  "era_label": "Portsmouth Block Mills",
+  "date": "Proposed 1802; first sets Jan and May 1803; large blocks 1805; 130,000 blocks in 1808",
+  "method": "Brunel-designed, Maudslay-built sequence of machines (sawing, boring, mortising, shaping, coaking) each doing one step; sheaves of lignum vitae. 10 unskilled men claimed to replace 110 skilled blockmakers.",
+  "tools": [
+   "coaking machine",
+   "mortising machine",
+   "circular saws",
+   "shaping engine"
+  ],
+  "materials": [
+   "elm",
+   "lignum vitae",
+   "iron"
+  ],
+  "what_changed_from_previous": "First integrated machine line for quantity production.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Original coaking machine, installed at Portsmouth (1804)",
+    "org": "Science Museum Group",
+    "year": null,
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46697",
+    "type": "museum"
+   },
+   {
+    "title": "The Portsmouth Block Mills: the start of a revolution",
+    "org": "Historic England",
+    "year": null,
+    "url": "https://historicengland.org.uk/research/results/reports/7165/THEPORTSMOUTHBLOCKMILLS-THESTARTOFAREVOLUTION",
+    "type": "government heritage"
+   }
+  ]
+ },
+ {
+  "part": "metalwork",
+  "era_label": "Lost-wax casting",
+  "date": "Earliest objects mid-5th millennium BC (Mehrgarh); Nahal Mishmar hoard c.4500-3800 BC",
+  "method": "Wax model (often on ceramic core) invested in clay mould, wax melted out, metal poured, mould broken.",
+  "tools": [
+   "clay moulds",
+   "crucible",
+   "furnace"
+  ],
+  "materials": [
+   "copper",
+   "arsenical copper",
+   "later bronze"
+  ],
+  "what_changed_from_previous": "Complex metal shapes.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Lost-wax casting evidence (J. Archaeol. Sci.: Reports article s12520-023-01731-6)",
+    "org": "Springer",
+    "year": 2023,
+    "url": "https://link.springer.com/article/10.1007/s12520-023-01731-6",
+    "type": "peer-reviewed"
+   },
+   {
+    "title": "Nahal Mishmar metallurgy (AJA 113.4)",
+    "org": "American Journal of Archaeology",
+    "year": 2009,
+    "url": "https://ajaonline.org/wp-content/uploads/2011/04/AJA1134Amzallag_0.pdf",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "part": "metalwork",
+  "era_label": "Files",
+  "date": "Hand-cut for centuries; first working file-cutting machine c.1750; machine files dominant only mid-19th c.",
+  "method": "Forged blank, each tooth struck with a chisel and hammer, then hardened.",
+  "tools": [
+   "hammer",
+   "chisel",
+   "forge"
+  ],
+  "materials": [
+   "iron",
+   "steel"
+  ],
+  "what_changed_from_previous": "Machine cutting (c.1750 onward) replaced hand-cut teeth.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Hand tool: file",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/technology/hand-tool/File",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "A Treatise on Files and Rasps (Nicholson)",
+    "org": "Internet Archive",
+    "year": 1878,
+    "url": "https://ia600802.us.archive.org/29/items/ATreatiseOnFilesAndRasps1878/A%20Treatise%20on%20Files%20and%20Rasps%201878.pdf",
+    "type": "historic book"
+   }
+  ]
+ },
+ {
+  "part": "metalwork",
+  "era_label": "Wire drawing",
+  "date": "Wire-drawers in Augsburg 1351, Nuremberg 1360; water power by mid-14th c.; Biringuccio 1540",
+  "method": "Metal pulled through tapering holes in a drawplate; water mills powered the heavy drawing.",
+  "tools": [
+   "drawplate",
+   "drawbench",
+   "water mill"
+  ],
+  "materials": [
+   "iron",
+   "brass"
+  ],
+  "what_changed_from_previous": "Drawn wire replaces hammered wire.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Wire-drawing bench, Nuremberg, before 1565",
+    "org": "Oxford Cabinet (University of Oxford)",
+    "year": null,
+    "url": "https://www.cabinet.ox.ac.uk/node/14826",
+    "type": "university"
+   },
+   {
+    "title": "Wire drawing (Historical Metallurgy)",
+    "org": "Historical Metallurgy Society",
+    "year": null,
+    "url": "https://hmsjournal.org/index.php/home/article/download/242/231/231",
+    "type": "peer-reviewed"
+   }
+  ]
+ },
+ {
+  "part": "metalwork",
+  "era_label": "Crucible steel",
+  "date": "1740s (Huntsman)",
+  "method": "See spring entry: crucible melting gives uniform steel.",
+  "tools": [
+   "clay crucibles",
+   "coke furnace"
+  ],
+  "materials": [
+   "crucible steel"
+  ],
+  "what_changed_from_previous": "Uniform tool and spring steel.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "Benjamin Huntsman",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/biography/Benjamin-Huntsman",
+    "type": "encyclopedia"
+   }
+  ]
+ },
+ {
+  "part": "wood",
+  "era_label": "Millwright gearing",
+  "date": "Medieval to 19th century; teeth in cast-iron mortise wheels in 18th-19th c.",
+  "method": "Replaceable wooden cogs (apple, cherry, hornbeam; also beech, pear) cut to shape and inserted into wooden or cast-iron wheels; worn cogs replaced individually.",
+  "tools": [
+   "saw",
+   "chisel",
+   "spokeshave"
+  ],
+  "materials": [
+   "apple",
+   "hornbeam",
+   "beech",
+   "pear",
+   "oak"
+  ],
+  "what_changed_from_previous": "Wood-on-iron meshing quieter; easy repair.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "The Stone Nut Gear Wheel",
+    "org": "Newhall Mill",
+    "year": null,
+    "url": "https://newhallmill.uk/stone-nut-gear-wheel",
+    "type": "museum"
+   },
+   {
+    "title": "A-Z glossary (cog timbers)",
+    "org": "The Mills Archive",
+    "year": null,
+    "url": "https://new.millsarchive.org/glossary/a-z-glossary/2854",
+    "type": "museum/archive"
+   },
+   {
+    "title": "Hornbeam",
+    "org": "MFA Boston CAMEO",
+    "year": null,
+    "url": "https://cameo.mfa.org/wiki/Hornbeam",
+    "type": "museum"
+   }
+  ]
+ },
+ {
+  "part": "program-media",
+  "era_label": "Music box pinned cylinder",
+  "date": "1796 (Antoine Favre, Geneva; contested)",
+  "method": "Pins punched into drilled holes in a brass cylinder so all stand at one height, then trued ('shaved') on a lathe; cylinder filled with cement. Pins pluck a tuned steel comb.",
+  "tools": [
+   "drill",
+   "punch",
+   "lathe with abrasive stone"
+  ],
+  "materials": [
+   "brass",
+   "steel pins",
+   "cement filler"
+  ],
+  "what_changed_from_previous": "Comb replaces bells; pinned cylinder stores tune.",
+  "status": "DISPUTED",
+  "sources": [
+   {
+    "title": "Music box",
+    "org": "Encyclopaedia Britannica",
+    "year": null,
+    "url": "https://www.britannica.com/art/music-box",
+    "type": "encyclopedia"
+   },
+   {
+    "title": "Re: Music Box Rebuilding",
+    "org": "Mechanical Music Digest",
+    "year": 1995,
+    "url": "https://www.mmdigest.com/Archives/Digests/199511/1995.11.15.05.html",
+    "type": "practitioner forum"
+   }
+  ]
+ },
+ {
+  "part": "program-media",
+  "era_label": "Jacquard punched cards",
+  "date": "Patented 1804; mechanism problems solved after 1815 (Breton)",
+  "method": "Chain of laced pasteboard cards, one card per weft row; holes let spring pins/hooks lift warp threads. How cards were punched (card-cutting machine) not documented in sources found.",
+  "tools": [
+   "card-cutting machine (details UNKNOWN)"
+  ],
+  "materials": [
+   "pasteboard"
+  ],
+  "what_changed_from_previous": "Loop of cards replaces Bouchon/Falcon paper and Vaucanson tape.",
+  "status": "CONFIRMED",
+  "sources": [
+   {
+    "title": "1801: Punched cards control Jacquard loom",
+    "org": "Computer History Museum",
+    "year": null,
+    "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+    "type": "museum"
+   },
+   {
+    "title": "Punch Cards",
+    "org": "Smithsonian",
+    "year": null,
+    "url": "https://www.si.edu/spotlight/punch-cards",
+    "type": "museum"
+   },
+   {
+    "title": "Jacquard loom",
+    "org": "Columbia University Computing History",
+    "year": null,
+    "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
+    "type": "university"
+   }
+  ]
+ }
+]

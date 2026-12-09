@@ -1,8 +1,42 @@
-# GearsGears · Plan v0.3
+# GearsGears · Plan v0.4
 
-Tarih: 2026-12-09 · Durum: Faz 1 başladı · Önceki sürümler: v0.1, v0.2 (SUPERSEDED)
+Tarih: 2026-12-09 · Durum: Faz 1–9 uygulandı, Faz 0 ve Faz 10 kısmen açık · Önceki sürümler: v0.1, v0.2, v0.3 (SUPERSEDED)
 
-## v0.3 değişiklikleri
+## v0.4 durum
+
+Etiketler: CONFIRMED = kodda var ve test veya ekran görüntüsü ile kontrol edildi. OPEN = yapılmadı.
+
+| Alan | Durum | Kanıt |
+|---|---|---|
+| 39 istasyon, iki dil, zaman çizgisi | CONFIRMED | `src/data/stations.ts`, `src/content/*.json`, `tests/content.test.ts` |
+| Her istasyonda canlı figür | CONFIRMED | `src/engine/presets.ts`, salt-okunur Atölye veya basit makine figürü |
+| Atölye: parçalar, kilitlenme, görev kontrolü, paylaşım bağlantısı | CONFIRMED | `src/workshop/editor.ts`, `tests/engine.test.ts`, e2e betiği |
+| Yapım katmanı ve Yapım Atlası (39 kayıt) | CONFIRMED | `src/data/making.ts`, `tests/making.test.ts` |
+| Yapım figürleri: bölme plakası, Vitruvius sarmalı, menevişleme, kayıp mum | CONFIRMED | `src/widgets/making.ts` |
+| Başyapıt figürleri | CONFIRMED | `src/widgets/masterpiece.ts`, `tests/masterpieces.test.ts` |
+| Faz 0: kaynak tam metinlerini okumak | OPEN | Kaynaklar arama ile bulundu, tam metin okunmadı (`SOURCED`). |
+| A4 yazdırma sayfaları, Lighthouse ölçümü | OPEN | |
+
+Başyapıt kabul ölçütleri (§6):
+
+| İstasyon | Ölçüt | Durum |
+|---|---|---|
+| Antikythera | Ay dizisi 64/38 · 48/24 · 127/32 = 254/19; Meton 235 ay = 19 yıl; Saros deseni 223 ayda tekrar eder | CONFIRMED (test). Tutulma işaretleri basit düğüm modelidir, gerçek yazıt değildir. "Bilinen bir tutulma tarihi" ölçütü OPEN. |
+| Güneyi gösteren araba | Oran doğruysa figür sapması 0; oran hatasında kayma | CONFIRMED (test) |
+| Kule saati | 12:1 akrep dizisi (36/12 · 48/12) | CONFIRMED (önayar) |
+| Pascaline | 999 + 1 = 1000, elde zinciri birler→onlar→yüzler→binler | CONFIRMED (test, ekran görüntüsü) |
+| Fark Makinesi | x², x³, x² + x + 41 tabloları yalnız toplama ile doğru | CONFIRMED (test) |
+| Diferansiyel Analizör | y′ = −y ve y″ = −y; hata < 0.005 | CONFIRMED (test) |
+
+Ek figürler: fuze (yaylı saat), kademeli tambur (Leibniz, Arithmometre, Odhner, Curta), delikli kart (Jacquard), pimli silindir ve ses (müzik kutusu), sinüs toplamı (Kelvin gelgit makinesi).
+
+Bilinen sınırlar:
+
+1. Atölye sayaçları sürekli elde kullanır. Adımlı elde yalnız Pascaline figüründe vardır.
+2. Bölüm 3'teki tarih tablosu SUPERSEDED. Güncel tarihler `src/data/stations.ts` içindedir.
+3. Gelgit genlikleri örnek bir liman içindir (ASSUMED). Periyotlar standart bileşen değerleridir.
+
+## v0.3 değişiklikleri (SUPERSEDED, kayıt için)
 
 1. **Yapım katmanı eklendi.** Her istasyon, parçalarının o dönemde nasıl yapıldığını öğretir. Yöntem sonraki dönemde değiştiyse yeni yöntem de gösterilir.
 2. **Yapım Atlası** sayfası eklendi. 9 parça türü, 39 kayıt: dişli çark, yay, mil ve yatak, vida, torna, ip ve makara, metal işleme, ahşap parçalar, program ortamı (pim, kart).

@@ -1,0 +1,577 @@
+{
+  "pendulum-clock": {
+    "context": {
+      "tr": "Christiaan Huygens sarkaçlı saati 1656 yılının sonunda Lahey'de icat etti. Saatçi Salomon Coster ilk saatleri yaptı ve Huygens 16 Haziran 1657'de patent aldı. Sarkaç (pendulum): bir noktadan asılı, sabit bir sürede salınan ağırlıktır. Sarkaç, saatin zaman ölçüsünü eski foliot düzeninden çok daha kararlı yaptı. Çapa eşapman (anchor escapement) 1670'te Wadham Koleji saatinde görülür; bu saati Joseph Knibb yaptı. Çapa eşapmanı kimin icat ettiği tartışmalıdır: William Clement, Robert Hooke ve Knibb adları anılır.",
+      "en": "Christiaan Huygens invented the pendulum clock in The Hague at the end of 1656. The clockmaker Salomon Coster built the first clocks, and Huygens received a patent on 16 June 1657. Pendulum: a weight that hangs from a point and swings in a fixed time. The pendulum made the time base of the clock much more stable than the older foliot. The anchor escapement appears in 1670 in the Wadham College clock, which Joseph Knibb made. The inventor of the anchor escapement is disputed: William Clement, Robert Hooke and Knibb are all named."
+    },
+    "how": [
+      {
+        "tr": "Bir ağırlık veya zemberek, dişli çark dizisine sürekli bir kuvvet verir.",
+        "en": "A weight or a spring applies a constant force to the gear train."
+      },
+      {
+        "tr": "Dizinin son çarkı eşapman çarkıdır; eşapman (escapement) bu çarkı adım adım serbest bırakır.",
+        "en": "The last wheel of the train is the escape wheel; the escapement releases this wheel step by step."
+      },
+      {
+        "tr": "Sarkaç her salınımda çapayı sallar ve çapa eşapman çarkından bir dişi geçirir.",
+        "en": "On each swing, the pendulum rocks the anchor, and the anchor lets one tooth of the escape wheel pass."
+      },
+      {
+        "tr": "Her diş geçişinde eşapman çarkı sarkaca küçük bir itme verir ve sarkaç durmaz.",
+        "en": "At each tooth, the escape wheel gives the pendulum a small push, so the pendulum does not stop."
+      },
+      {
+        "tr": "Küçük salınımlarda periyot, salınımın genişliğine değil, sarkacın uzunluğuna bağlıdır: T = 2π√(L/g).",
+        "en": "For small swings, the period depends on the length of the pendulum, not on the width of the swing: T = 2π√(L/g)."
+      },
+      {
+        "tr": "Bir saniyede bir vuruş yapan sarkaç yaklaşık 0,994 m uzunluktadır ve dişli dizisi akrep ile yelkovanı döndürür.",
+        "en": "A pendulum that beats once per second is about 0.994 m long, and the gear train turns the hands."
+      }
+    ],
+    "code": {
+      "tr": "Sarkaç, bir işlemcinin saat sinyali gibidir: sabit frekansta bir 'tik' üretir. Sistemin geri kalanı her tikte bir adım ilerler: `on tick() { escapeWheel += 1 }`.",
+      "en": "The pendulum is like the clock signal of a processor: it makes a 'tick' at a fixed frequency. The rest of the system moves one step on each tick: `on tick() { escapeWheel += 1 }`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Bir eşapman ve sarkaç kur. Eşapman çarkı sürücünün her turunda 30 adım ilerlesin.",
+        "en": "Build an escapement with a pendulum. Make the escape wheel advance 30 steps per driver turn."
+      },
+      "hint": {
+        "tr": "30 dişli bir eşapman çarkı kullan. Çapa her salınımda bir diş geçirir.",
+        "en": "Use an escape wheel with 30 teeth. The anchor lets one tooth pass on each swing."
+      },
+      "check": {
+        "kind": "steps",
+        "perTurn": 30
+      }
+    }
+  },
+  "leibniz": {
+    "context": {
+      "tr": "Gottfried Wilhelm Leibniz hesap makinesini 1671'de tasarladı. İlk modeli 1673'te yaptırdı ve Londra'da Royal Society'ye gösterdi. Pascaline yalnızca toplama ve çıkarma yapıyordu; Leibniz çarpma ve bölmeyi de makineye yaptırmak istedi. Bunun için kademeli tamburu (stepped drum) buldu: uzunlukları farklı dokuz dişi olan bir silindir. Bugün tek bir makine kalmıştır ve Hannover'deki Gottfried Wilhelm Leibniz Kütüphanesi'ndedir. Bu makine 1690'lı yıllardan sonra yapıldı.",
+      "en": "Gottfried Wilhelm Leibniz designed his calculating machine in 1671. He had the first model built in 1673 and showed it to the Royal Society in London. The Pascaline could only add and subtract; Leibniz wanted a machine that could also multiply and divide. For this he invented the stepped drum: a cylinder with nine teeth of different lengths. Only one machine survives today, in the Gottfried Wilhelm Leibniz Library in Hanover. This machine was made after 1690."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı bir sayının her basamağını bir ayar düğmesiyle girer.",
+        "en": "The user sets each digit of a number with a setting knob."
+      },
+      {
+        "tr": "Ayar düğmesi, küçük bir dişli çarkı kademeli tamburun uzunluğu boyunca kaydırır.",
+        "en": "The setting knob slides a small gear along the length of the stepped drum."
+      },
+      {
+        "tr": "Kol bir tur döndüğünde tambur da bir tur döner ve küçük çarka 0 ile 9 arasında diş geçirir.",
+        "en": "When the crank turns once, the drum turns once and engages the small gear with 0 to 9 teeth."
+      },
+      {
+        "tr": "Küçük çark, sonuç sayacındaki basamağı bu diş sayısı kadar ilerletir.",
+        "en": "The small gear advances the digit in the result counter by that number of teeth."
+      },
+      {
+        "tr": "Bir basamak 9'u geçince elde düzeneği bir sonraki basamağa 1 ekler.",
+        "en": "When a digit goes past 9, the carry mechanism adds 1 to the next digit."
+      },
+      {
+        "tr": "Çarpma için kol birkaç kez döndürülür ve hareketli taşıyıcı bir basamak kaydırılır.",
+        "en": "For multiplication, the user turns the crank several times and shifts the movable carriage by one digit."
+      }
+    ],
+    "code": {
+      "tr": "Leibniz makinesi çarpmayı tekrarlı toplama ile yapar. Her kol turu bir toplamadır: `for (i = 0; i < b; i++) { result += a }`.",
+      "en": "The Leibniz machine multiplies by repeated addition. Each turn of the crank is one addition: `for (i = 0; i < b; i++) { result += a }`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Tekrarlı toplama ile 7 × 3 işlemini yap. Sayaç 21 göstersin.",
+        "en": "Calculate 7 × 3 by repeated addition. Make the counter show 21."
+      },
+      "hint": {
+        "tr": "Her sürücü turunda sayaca 7 ekle. Sürücüyü 3 tur döndür. Elde ile ikinci basamak ilerler.",
+        "en": "Add 7 to the counter on each driver turn. Turn the driver 3 times. The carry advances the second digit."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 21
+      }
+    }
+  },
+  "orrery": {
+    "context": {
+      "tr": "Orrery, Güneş, gezegenler ve Ay'ın hareketini dişli çarklarla gösteren bir modeldir. Londra'da George Graham ve Thomas Tompion ilk modeli yaklaşık 1704–1710 yıllarında yaptı. John Rowley 1712–1713'te bir kopyasını 4. Orrery Kontu Charles Boyle için yaptı. Model, adını bu kontun unvanından aldı. Rowley'in kopyası bugün Londra'daki Science Museum'dadır. Orrery, gökyüzü hareketlerini öğretmek ve göstermek için kullanıldı.",
+      "en": "An orrery is a model that shows the motion of the Sun, the planets and the Moon with gears. In London, George Graham and Thomas Tompion made the first model in about 1704–1710. In 1712–1713, John Rowley made a copy for Charles Boyle, the 4th Earl of Orrery. The model took its name from the title of this earl. Rowley's copy is now in the Science Museum in London. People used the orrery to teach and show the motions of the sky."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı bir krank kolunu döndürür ve bu kol ana mili çevirir.",
+        "en": "The user turns a crank, and the crank turns the main axle."
+      },
+      {
+        "tr": "Ana mil, her gök cismi için ayrı bir dişli çark dizisini sürer.",
+        "en": "The main axle drives a separate gear train for each body in the sky."
+      },
+      {
+        "tr": "Her dizinin oranı, o cismin bir turunun süresine göre seçilir.",
+        "en": "The ratio of each train is set by the time that body needs for one orbit."
+      },
+      {
+        "tr": "Eş eksenli miller (coaxial arbors), yani iç içe geçmiş borular, farklı hızları aynı merkezden dışarı taşır.",
+        "en": "Coaxial arbors, which are tubes that fit one inside another, carry the different speeds out from one centre."
+      },
+      {
+        "tr": "Her borunun ucundaki kol bir gezegeni veya Ay'ı kendi hızında döndürür.",
+        "en": "An arm at the end of each tube turns a planet or the Moon at its own speed."
+      }
+    ],
+    "code": {
+      "tr": "Orrery bir simülasyondur: tek bir zaman girişini, her nesne için sabit bir oranla çarpar. `for (body of bodies) { body.angle = t * body.ratio }`.",
+      "en": "An orrery is a simulation: it multiplies one time input by a fixed ratio for each object. `for (body of bodies) { body.angle = t * body.ratio }`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Ay kolunu, Dünya kolunun her turunda 12 tur döndür. İki kol aynı yönde dönsün.",
+        "en": "Make the Moon arm turn 12 times for each turn of the Earth arm. Both arms must turn in the same direction."
+      },
+      "hint": {
+        "tr": "96 dişli bir çarkla 8 dişli bir çarkı sür. Yönü düzeltmek için bir ara çark ekle. Gerçek değer yaklaşık 12,4'tür.",
+        "en": "Drive an 8-tooth gear with a 96-tooth gear. Add an idler gear to correct the direction. The real value is about 12.4."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 12,
+        "same": true
+      }
+    }
+  },
+  "music-box": {
+    "context": {
+      "tr": "Saatçi Antoine Favre (Favre-Salomon), 15 Şubat 1796'da Cenevre Sanat Derneği'ne yeni bir müzik düzeneği tanıttı. Bu düzenekte çan veya çekiç yoktu. Sesi akort edilmiş çelik dişler üretiyordu. Bu buluş, silindirli müzik kutusunun başlangıcı oldu. Müzik kutusu, bir melodiyi mekanik bir parçanın üzerinde saklar ve onu tekrar tekrar çalar.",
+      "en": "The watchmaker Antoine Favre (Favre-Salomon) presented a new music movement to the Geneva Arts Society on 15 February 1796. This movement had no bells or hammers. Tuned steel teeth made the sound. This invention was the start of the cylinder music box. A music box stores a melody on a mechanical part and plays it again and again."
+    },
+    "how": [
+      {
+        "tr": "Kurulmuş bir zemberek, pimli silindiri yavaşça döndürür.",
+        "en": "A wound spring turns the pinned cylinder slowly."
+      },
+      {
+        "tr": "Silindirin yüzeyindeki her pim, bir notanın zamanını ve yüksekliğini belirler.",
+        "en": "Each pin on the surface of the cylinder sets the time and the pitch of one note."
+      },
+      {
+        "tr": "Tarak, her biri bir notaya akort edilmiş çelik dişlerden oluşur.",
+        "en": "The comb is a row of steel teeth, and each tooth is tuned to one note."
+      },
+      {
+        "tr": "Bir pim bir dişi kaldırıp bıraktığında diş titreşir ve ses çıkarır.",
+        "en": "When a pin lifts and releases a tooth, the tooth vibrates and makes a sound."
+      },
+      {
+        "tr": "Bir dişli çark dizisi ve küçük bir hava freni (pervane) silindirin hızını sabit tutar.",
+        "en": "A gear train and a small air brake (fan) keep the speed of the cylinder constant."
+      }
+    ],
+    "code": {
+      "tr": "Pimli silindir, programın veri olarak saklanmasıdır. Silindir bir dizidir; her konum bir zaman adımıdır: `for (t of steps) { for (n of cylinder[t]) play(n) }`.",
+      "en": "The pinned cylinder stores a program as data. The cylinder is an array, and each position is one time step: `for (t of steps) { for (n of cylinder[t]) play(n) }`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Silindirden hava frenine giden bir dizi kur. Hava freni milinin, silindirin her turunda 12 tur dönmesini sağla.",
+        "en": "Build a train from the cylinder to the air brake. Make the air brake axle turn 12 times per cylinder turn."
+      },
+      "hint": {
+        "tr": "96 dişli bir çarkla 8 dişli bir çarkı sür. Tek bir çark çifti yönü ters çevirir.",
+        "en": "Drive an 8-tooth gear with a 96-tooth gear. One gear pair reverses the direction."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 12,
+        "same": false
+      }
+    }
+  },
+  "jacquard": {
+    "context": {
+      "tr": "Joseph-Marie Jacquard, Lyon'da delikli kartla çalışan dokuma tezgâhını geliştirdi. Tezgâhın tarihi genellikle 1804 olarak verilir; Computer History Museum ilk gösterimi 1801 olarak verir. Jacquard, Jacques de Vaucanson'un 1745 tarihli tezgâhı üzerine çalıştı. Daha önce desenli kumaş için bir işçi, çözgü ipliklerini elle seçip kaldırıyordu. Delikli kart (punched card): deliklerin konumu bilgi taşıyan bir karttır. Kartlar deseni sakladı ve işçinin bu işini makineye verdi.",
+      "en": "Joseph-Marie Jacquard developed a loom in Lyon that worked with punched cards. The usual date of the loom is 1804; the Computer History Museum gives 1801 for the first demonstration. Jacquard built on the loom of Jacques de Vaucanson from 1745. Before this, for patterned cloth, a worker selected and lifted the warp threads by hand. Punched card: a card in which the position of the holes carries information. The cards stored the pattern and gave this task of the worker to the machine."
+    },
+    "how": [
+      {
+        "tr": "Her kart, kumaşın bir sırasının desenini delikler olarak taşır.",
+        "en": "Each card carries the pattern of one row of the cloth as holes."
+      },
+      {
+        "tr": "Kartlar bir zincir olarak birbirine bağlanır ve dört yüzlü bir silindirin üzerinden geçer.",
+        "en": "The cards are joined in a chain and pass over a four-sided cylinder."
+      },
+      {
+        "tr": "Silindir kartı bir iğne sırasına doğru iter.",
+        "en": "The cylinder pushes the card against a row of needles."
+      },
+      {
+        "tr": "Bir delik varsa iğne delikten geçer ve bağlı kanca çözgü ipliğini kaldırır.",
+        "en": "Where there is a hole, the needle goes through it, and the connected hook lifts a warp thread."
+      },
+      {
+        "tr": "Delik yoksa kart iğneyi geri iter ve o iplik aşağıda kalır.",
+        "en": "Where there is no hole, the card pushes the needle back, and that thread stays down."
+      },
+      {
+        "tr": "Atkı ipliği geçtikten sonra silindir döner ve bir sonraki kartı getirir.",
+        "en": "After the weft thread passes, the cylinder turns and brings the next card."
+      }
+    ],
+    "code": {
+      "tr": "Kart zinciri, makineden ayrı duran ve değiştirilebilen bir programdır. Her kart bir bit dizisidir: `for (card of deck) { lift(threads where card[i] == 1) }`.",
+      "en": "The chain of cards is a program that is separate from the machine and can be replaced. Each card is a row of bits: `for (card of deck) { lift(threads where card[i] == 1) }`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Kart silindirini adım adım ilerlet. Sürücünün her turunda silindir 1 adım ilerlesin.",
+        "en": "Advance the card cylinder step by step. Make the cylinder advance 1 step per driver turn."
+      },
+      "hint": {
+        "tr": "Bir cırcır veya Malta haçı kullan. Her sürücü turu bir kart getirmelidir.",
+        "en": "Use a ratchet or a Geneva pair. Each driver turn must bring one card."
+      },
+      "check": {
+        "kind": "steps",
+        "perTurn": 1
+      }
+    }
+  },
+  "arithmometer": {
+    "context": {
+      "tr": "Charles Xavier Thomas de Colmar, arithmometre için 18 Kasım 1820'de Paris'te patent aldı. Seri üretim 1851'de başladı ve yaklaşık 1914–1915'e kadar sürdü. Makine, Leibniz'in kademeli tamburunu kullandı. Arithmometre, büro ve işyerlerinde yaygın olarak satılan ilk mekanik hesap makinesi olarak bilinir. Bankalar, sigorta şirketleri ve mühendisler uzun hesapları bu makineyle yaptı.",
+      "en": "Charles Xavier Thomas de Colmar received a patent for the arithmometer in Paris on 18 November 1820. Serial production started in 1851 and continued until about 1914–1915. The machine used the stepped drum of Leibniz. The arithmometer is known as the first mechanical calculator that sold widely to offices and businesses. Banks, insurance companies and engineers did long calculations with this machine."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı her basamağı bir sürgüyü 0 ile 9 arasındaki bir konuma getirerek girer.",
+        "en": "The user sets each digit by moving a slider to a position from 0 to 9."
+      },
+      {
+        "tr": "Her sürgü, kendi kademeli tamburunun üzerinde küçük bir dişli çarkı kaydırır.",
+        "en": "Each slider moves a small gear along its own stepped drum."
+      },
+      {
+        "tr": "Kol bir tur döndüğünde bütün tamburlar birlikte döner ve sonuç sayaçlarına sayıyı ekler.",
+        "en": "When the crank turns once, all the drums turn together and add the number to the result counters."
+      },
+      {
+        "tr": "Bir basamak 9'u geçince elde düzeneği bir sonraki basamağa 1 ekler.",
+        "en": "When a digit goes past 9, the carry mechanism adds 1 to the next digit."
+      },
+      {
+        "tr": "Bir kol, toplama ile çıkarma arasında dönüş yönünü değiştirir.",
+        "en": "A lever changes the direction of rotation between addition and subtraction."
+      },
+      {
+        "tr": "Çarpma için kullanıcı taşıyıcıyı bir basamak kaydırır ve kolu yeniden döndürür.",
+        "en": "For multiplication, the user shifts the carriage by one digit and turns the crank again."
+      }
+    ],
+    "code": {
+      "tr": "Arithmometre, aynı algoritmayı seri üretilen bir makinede çalıştırır. Taşıyıcıyı kaydırmak 10 ile çarpmaktır: `result += a * 10**pos`.",
+      "en": "The arithmometer runs the same algorithm on a mass-produced machine. Shifting the carriage multiplies by 10: `result += a * 10**pos`."
+    },
+    "task": {
+      "goal": {
+        "tr": "25 × 4 işlemini yap. Sayaç 100 göstersin.",
+        "en": "Calculate 25 × 4. Make the counter show 100."
+      },
+      "hint": {
+        "tr": "Her sürücü turunda 25 ekle ve 4 tur döndür. Elde iki kez sonraki basamağa geçer.",
+        "en": "Add 25 on each driver turn and turn 4 times. The carry moves into the next digits."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 100
+      }
+    }
+  },
+  "difference-engine": {
+    "context": {
+      "tr": "Charles Babbage, Fark Makinesi fikrini 14 Haziran 1822'de önerdi. O dönemde matematik tablolarını insanlar elle hesaplıyor ve bu tablolarda çok hata oluyordu. Makine, sonlu farklar (finite differences) yöntemiyle polinom tablolarını yalnızca toplama ile hesaplayacaktı. Babbage, Fark Makinesi No. 2'yi 1847–1849 yıllarında tasarladı, ama yapamadı. Londra'daki Science Museum hesap bölümünü 1991'de, yazıcıyı 2002'de tamamladı. Makine 31 basamaklı sonuçlar verir.",
+      "en": "Charles Babbage proposed the Difference Engine on 14 June 1822. At that time, people calculated mathematical tables by hand, and the tables had many errors. The machine was to calculate polynomial tables only by addition, with the method of finite differences. Babbage designed Difference Engine No. 2 in 1847–1849, but he did not build it. The Science Museum in London completed the calculating section in 1991 and the printer in 2002. The machine gives results with 31 digits."
+    },
+    "how": [
+      {
+        "tr": "Sonlu farklar yöntemi şunu kullanır: n. dereceden bir polinomun n. farkı sabittir.",
+        "en": "The method of finite differences uses this fact: the nth difference of a polynomial of degree n is constant."
+      },
+      {
+        "tr": "Kullanıcı başlangıç değerini ve farkları fark sütunlarına elle girer.",
+        "en": "The user sets the start value and the differences on the difference columns by hand."
+      },
+      {
+        "tr": "Her sütun, sayaç çarklarından oluşan bir basamak yığınıdır.",
+        "en": "Each column is a stack of digit wheels."
+      },
+      {
+        "tr": "Kol döndükçe her sütun kendi değerini soldaki sütuna ekler.",
+        "en": "As the crank turns, each column adds its value to the column on its left."
+      },
+      {
+        "tr": "Elde düzeneği, 9'u geçen basamaklardan bir sonraki basamağa 1 taşır.",
+        "en": "The carry mechanism moves 1 to the next digit from each digit that goes past 9."
+      },
+      {
+        "tr": "Her kol döngüsünün sonunda sonuç sütunu tablonun bir sonraki değerini gösterir.",
+        "en": "At the end of each crank cycle, the result column shows the next value of the table."
+      }
+    ],
+    "code": {
+      "tr": "Fark Makinesi bir polinomu çarpma yapmadan, yalnızca ardışık toplamalarla hesaplar. x² için: `y += d1; d1 += d2` (d2 = 2 sabit).",
+      "en": "The Difference Engine calculates a polynomial without multiplication, only by repeated addition. For x²: `y += d1; d1 += d2` (d2 = 2, constant)."
+    },
+    "task": {
+      "goal": {
+        "tr": "Farklar yöntemiyle 5² değerini bul. Sayaç 25 göstersin.",
+        "en": "Find 5² with the method of differences. Make the counter show 25."
+      },
+      "hint": {
+        "tr": "1 ile başla. Sırayla 3, 5, 7 ve 9 ekle. Her toplamada eklenen sayı 2 artar.",
+        "en": "Start at 1. Add 3, 5, 7 and 9 in turn. The number you add grows by 2 each time."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 25
+      }
+    }
+  },
+  "analytical-engine": {
+    "context": {
+      "tr": "Charles Babbage, Analitik Makine'yi 1834'ten başlayarak Londra'da tasarladı ve tasarımı 1846'ya kadar geliştirdi. Bu makine, tek bir tablo yerine her türlü hesabı yapabilecek genel amaçlı bir makineydi. Luigi Menabrea, Ekim 1842'de makine hakkında bir makale yayımladı. Ada Lovelace bu makaleyi 1843'te İngilizceye çevirdi ve uzun notlar ekledi; notları A.A.L. diye imzaladı. Notlardan biri, Bernoulli sayılarını hesaplayan adım adım bir yöntem verir. Babbage makineyi hiçbir zaman tamamlamadı.",
+      "en": "Charles Babbage designed the Analytical Engine in London from 1834 and developed the design until 1846. This was a general-purpose machine that could do any calculation, not only one type of table. Luigi Menabrea published a paper about the machine in October 1842. Ada Lovelace translated this paper into English in 1843 and added long notes, which she signed A.A.L. One of the notes gives a step-by-step method to calculate the Bernoulli numbers. Babbage never completed the machine."
+    },
+    "how": [
+      {
+        "tr": "Delikli kartlar, Jacquard tezgâhındaki gibi, makineye işlemleri ve sayıları verir.",
+        "en": "Punched cards, as in the Jacquard loom, give the operations and the numbers to the machine."
+      },
+      {
+        "tr": "Store (bellek), sayaç çarklarından oluşan sütunlarda sayıları saklar.",
+        "en": "The store (memory) keeps numbers in columns of digit wheels."
+      },
+      {
+        "tr": "Mill (işlem birimi), store'dan iki sayı alır ve bir aritmetik işlem yapar.",
+        "en": "The mill (processing unit) takes two numbers from the store and does one arithmetic operation."
+      },
+      {
+        "tr": "Mill sonucu store'daki bir sütuna geri yazar.",
+        "en": "The mill writes the result back to a column in the store."
+      },
+      {
+        "tr": "Makine bir sonuca göre kartları ileri veya geri atlayabilir ve bir işlem dizisini tekrarlayabilir.",
+        "en": "The machine can move forward or back in the cards after a result and repeat a sequence of operations."
+      }
+    ],
+    "code": {
+      "tr": "Store ve mill, bugünkü bellek ve işlemciye karşılık gelir. Kartlarla döngü ve koşul mümkündür: `while (n > 0) { acc = acc * x; n -= 1 }`.",
+      "en": "The store and the mill match today's memory and processor. The cards make loops and conditions possible: `while (n > 0) { acc = acc * x; n -= 1 }`."
+    },
+    "task": null
+  },
+  "tide-predictor": {
+    "context": {
+      "tr": "William Thomson (sonradan Lord Kelvin), Glasgow'da çalışan bir fizikçiydi. Onun tasarladığı ilk gelgit tahmin makinesini A. Légé & Co. 1872'de Londra'da yaptı; ikinci model 1873'te geldi. Limanlar ve gemiler, gelgitin yüksekliğini ve zamanını önceden bilmek zorundaydı. Gelgit, farklı periyotlu birçok dalganın toplamı olarak yazılabilir. Makine 10 gelgit bileşenini topladı ve bir yılın gelgitini yaklaşık 4 saatte çizdi.",
+      "en": "William Thomson (later Lord Kelvin) was a physicist who worked in Glasgow. A. Légé & Co. built the first tide-predicting machine to his design in London in 1872; a second model followed in 1873. Ports and ships needed to know the height and the time of the tide in advance. A tide can be written as the sum of many waves with different periods. The machine added 10 tidal components and drew the tides of one year in about 4 hours."
+    },
+    "how": [
+      {
+        "tr": "Bir el kolu, ana mili döndürür ve dişli çarklar her bileşen için ayrı bir krankı sürer.",
+        "en": "A hand crank turns the main shaft, and gears drive a separate crank for each component."
+      },
+      {
+        "tr": "Her dişli oranı, bir bileşenin periyoduna göre seçilir.",
+        "en": "Each gear ratio is set by the period of one component."
+      },
+      {
+        "tr": "Krank-kızak (Scotch yoke): dönen bir pim, bir kızağı sinüs eğrisine göre aşağı yukarı hareket ettirir.",
+        "en": "Scotch yoke: a turning pin moves a slide up and down along a sine curve."
+      },
+      {
+        "tr": "Her kızak bir makara taşır ve tek bir ip bütün makaraların üzerinden geçer.",
+        "en": "Each slide carries a pulley, and one cord passes over all the pulleys."
+      },
+      {
+        "tr": "İpin ucu, bütün kızak hareketlerinin toplamı kadar hareket eder.",
+        "en": "The end of the cord moves by the sum of all the slide motions."
+      },
+      {
+        "tr": "İpin ucundaki kalem, dönen bir kâğıt tamburu üzerine gelgit eğrisini çizer.",
+        "en": "A pen at the end of the cord draws the tide curve on a turning paper drum."
+      }
+    ],
+    "code": {
+      "tr": "Makine bir Fourier toplamını mekanik olarak hesaplar. Her krank bir terimdir ve ip toplamı yapar: `h = sum(A[i] * cos(w[i]*t + p[i]))`.",
+      "en": "The machine calculates a Fourier sum mechanically. Each crank is one term, and the cord adds them: `h = sum(A[i] * cos(w[i]*t + p[i]))`."
+    },
+    "task": {
+      "goal": {
+        "tr": "İkinci bir bileşen krankı kur. Bu krank, sürücünün her turunda 2 tur ve aynı yönde dönsün.",
+        "en": "Build a second component crank. Make it turn 2 times per driver turn, in the same direction."
+      },
+      "hint": {
+        "tr": "48 dişli bir çarkla 24 dişli bir çarkı sür. Yön için araya bir ara çark koy.",
+        "en": "Drive a 24-tooth gear with a 48-tooth gear. Put an idler gear between them for the direction."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 2,
+        "same": true
+      }
+    }
+  },
+  "odhner": {
+    "context": {
+      "tr": "İsveçli mühendis Willgodt Odhner, St. Petersburg'da çalıştı. İlk tasarımını 1873'te yaptı, ilk prototip 1875'te çıktı ve 1877'de 14 makine yapıldı. Seri üretim 1890'da başladı. Odhner, Leibniz'in büyük kademeli tamburu yerine ince bir değişken dişli çark (pinwheel) kullandı. Bu çark makineyi daha küçük ve hafif yaptı. Patent tarihi olarak 1873 veya 1874 anılır, ama bu tarih doğrulanmamıştır.",
+      "en": "The Swedish engineer Willgodt Odhner worked in St Petersburg. He made his first design in 1873, a prototype followed in 1875, and 14 machines were built in 1877. Serial production started in 1890. Odhner used a thin pinwheel in place of the large stepped drum of Leibniz. This wheel made the machine smaller and lighter. A patent date of 1873 or 1874 is often given, but this date is not verified."
+    },
+    "how": [
+      {
+        "tr": "Değişken dişli çark, kenarından dışarı çıkabilen dokuz pimi olan ince bir disktir.",
+        "en": "The pinwheel is a thin disc with nine pins that can come out of its edge."
+      },
+      {
+        "tr": "Kullanıcı bir ayar kolunu 0 ile 9 arasında bir konuma getirir.",
+        "en": "The user moves a setting lever to a position from 0 to 9."
+      },
+      {
+        "tr": "Ayar kolu bir kam halkasını çevirir ve bu halka o kadar pimi dışarı iter.",
+        "en": "The setting lever turns a cam ring, and the ring pushes out that number of pins."
+      },
+      {
+        "tr": "El kolu bir tur döndüğünde dışarıdaki pimler sonuç sayacını o kadar diş ilerletir.",
+        "en": "When the crank turns once, the extended pins advance the result counter by that number of teeth."
+      },
+      {
+        "tr": "Kolu ters yönde döndürmek sayıyı çıkarır.",
+        "en": "Turning the crank in the reverse direction subtracts the number."
+      },
+      {
+        "tr": "Çarpma ve bölme için kullanıcı taşıyıcıyı bir basamak kaydırır.",
+        "en": "For multiplication and division, the user shifts the carriage by one digit."
+      }
+    ],
+    "code": {
+      "tr": "Odhner makinesi küçük bir aritmetik birim (ALU) gibidir: aynı parça hem toplar hem çıkarır. Yön bir işaret bitidir: `result += (forward ? +a : -a)`.",
+      "en": "The Odhner machine is like a small arithmetic logic unit (ALU): the same part adds and subtracts. The direction is a sign bit: `result += (forward ? +a : -a)`."
+    },
+    "task": {
+      "goal": {
+        "tr": "15 sayısını 3 kez ekle, sonra 1 kez çıkar. Sayaç 30 göstersin.",
+        "en": "Add 15 three times, then subtract it once. Make the counter show 30."
+      },
+      "hint": {
+        "tr": "Sürücüyü 3 tur ileri, sonra 1 tur geri döndür. Geri tur sayacı azaltır.",
+        "en": "Turn the driver 3 times forward, then 1 time back. The reverse turn makes the counter smaller."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 30
+      }
+    }
+  },
+  "differential-analyzer": {
+    "context": {
+      "tr": "Vannevar Bush ve Harold Hazen, MIT'de diferansiyel analizörü 1928'de yapmaya başladı ve 1931'de tamamladı. Bush makineyi Ekim 1931'de Journal of the Franklin Institute dergisinde tanıttı. Mühendisler ve fizikçiler, elle çözmesi çok uzun süren diferansiyel denklemleri çözmek zorundaydı. Diferansiyel denklem: bir büyüklüğü, kendi değişim hızı ile ilişkilendiren bir denklemdir. Makine bu denklemleri döner miller ve integratörlerle çözdü.",
+      "en": "Vannevar Bush and Harold Hazen started to build the differential analyzer at MIT in 1928 and completed it in 1931. Bush described the machine in the Journal of the Franklin Institute in October 1931. Engineers and physicists had to solve differential equations that took a very long time by hand. Differential equation: an equation that relates a quantity to its own rate of change. The machine solved these equations with turning shafts and integrators."
+    },
+    "how": [
+      {
+        "tr": "Her değişken, bir milin kaç tur döndüğü ile gösterilir.",
+        "en": "Each variable is shown by the number of turns of a shaft."
+      },
+      {
+        "tr": "İntegratörde (integrator) yatay bir disk döner ve küçük bir tekerlek diskin yüzeyine dayanır.",
+        "en": "In the integrator, a flat disc turns, and a small wheel rests on the surface of the disc."
+      },
+      {
+        "tr": "Tekerleğin diskin merkezine olan uzaklığı, integrali alınan değeri gösterir.",
+        "en": "The distance of the wheel from the centre of the disc shows the value to integrate."
+      },
+      {
+        "tr": "Tekerleğin toplam dönüşü, bu değerin disk dönüşüne göre integralini verir.",
+        "en": "The total rotation of the wheel gives the integral of that value with respect to disc rotation."
+      },
+      {
+        "tr": "Tork yükseltici, tekerleğin zayıf çıkışını sonraki milleri döndürecek kadar güçlendirir.",
+        "en": "A torque amplifier makes the weak output of the wheel strong enough to turn the next shafts."
+      },
+      {
+        "tr": "Dişli çarklar ve miller integratörleri birbirine bağlar ve bir çıktı masası sonucu eğri olarak çizer.",
+        "en": "Gears and shafts connect the integrators, and an output table draws the result as a curve."
+      }
+    ],
+    "code": {
+      "tr": "İntegratör, küçük adımlarla toplama yapar. Miller arasındaki dişli oranı bir sabitle çarpmadır: `y += f(x) * dx; z = k * y`.",
+      "en": "The integrator adds in small steps. A gear ratio between shafts multiplies by a constant: `y += f(x) * dx; z = k * y`."
+    },
+    "task": {
+      "goal": {
+        "tr": "Bir değişkeni 3 ile çarp. Çıkış mili sürücünün her turunda 3 tur ve ters yönde dönsün.",
+        "en": "Multiply a variable by 3. Make the output shaft turn 3 times per driver turn, in the reverse direction."
+      },
+      "hint": {
+        "tr": "72 dişli bir çarkla 24 dişli bir çarkı sür. Ters yön, eksi işaretli bir sabit demektir.",
+        "en": "Drive a 24-tooth gear with a 72-tooth gear. The reverse direction means a negative constant."
+      },
+      "check": {
+        "kind": "ratio",
+        "value": 3,
+        "same": false
+      }
+    }
+  },
+  "curta": {
+    "context": {
+      "tr": "Avusturyalı mühendis Curt Herzstark, Curta hesap makinesini tasarladı. Tasarımın büyük bölümünü Buchenwald toplama kampında tutsakken yaptı. Makine Lihtenştayn'da, Mauren'deki Contina AG tarafından 1948'de piyasaya çıktı; bazı kaynaklar 1947 der. Üretim 1972'ye kadar sürdü ve yaklaşık 140.000 makine yapıldı. Curta, dört işlemi yapan ve elde taşınan silindir biçiminde bir makineydi. Elektronik cep hesap makineleri gelince yerini onlara bıraktı.",
+      "en": "The Austrian engineer Curt Herzstark designed the Curta calculator. He did most of the design while he was a prisoner in the Buchenwald concentration camp. Contina AG of Mauren, Liechtenstein, put the machine on the market in 1948; some sources say 1947. Production continued until 1972, and about 140,000 machines were made. The Curta was a hand-held cylinder that did all four arithmetic operations. Electronic pocket calculators replaced it."
+    },
+    "how": [
+      {
+        "tr": "Kullanıcı sayıyı makinenin yan yüzündeki sürgülerle girer.",
+        "en": "The user sets the number with sliders on the side of the machine."
+      },
+      {
+        "tr": "Makinenin merkezinde tek bir kademeli tambur, bütün basamaklar için çalışır.",
+        "en": "A single stepped drum in the centre of the machine works for all the digits."
+      },
+      {
+        "tr": "Üstteki kol bir tur döndüğünde tambur sayıyı sonuç sayacına ekler.",
+        "en": "When the crank on top turns once, the drum adds the number to the result counter."
+      },
+      {
+        "tr": "Çıkarma için kullanıcı kolu yukarı çeker ve makine tümleyen ile toplama yapar.",
+        "en": "For subtraction, the user pulls the crank up, and the machine adds the complement."
+      },
+      {
+        "tr": "Çarpma için kullanıcı üst gövdeyi bir basamak döndürür ve kolu yeniden çevirir.",
+        "en": "For multiplication, the user turns the top body by one digit and turns the crank again."
+      }
+    ],
+    "code": {
+      "tr": "Curta, çıkarmayı tümleyen ile toplama olarak yapar; bilgisayarlar da negatif sayıları benzer biçimde işler. `a - b == a + (10**n - b)` (taşan basamak atılır).",
+      "en": "The Curta subtracts by adding the complement; computers handle negative numbers in a similar way. `a - b == a + (10**n - b)` (the overflow digit is dropped)."
+    },
+    "task": {
+      "goal": {
+        "tr": "Tekrarlı toplama ile 6 × 7 işlemini yap. Sayaç 42 göstersin.",
+        "en": "Calculate 6 × 7 by repeated addition. Make the counter show 42."
+      },
+      "hint": {
+        "tr": "Her sürücü turunda 6 ekle. Sürücüyü 7 tur döndür.",
+        "en": "Add 6 on each driver turn. Turn the driver 7 times."
+      },
+      "check": {
+        "kind": "counter",
+        "value": 42
+      }
+    }
+  }
+}
