@@ -176,3 +176,9 @@ a{color:var(--anatomy-strong)}
 .sheet.sh-tighter{font-size:7.5pt;line-height:1.32}
 .sheet.sh-tighter .sh-fig svg{max-height:72mm}
 .ws-h{font-size:13px;color:var(--anatomy-strong);margin:0 0 6px}
+
+/* WCAG AA contrast: the kit's muted grey is below 4.5:1 on page and card. */
+.iso{--anatomy-muted:#8a8a8a}
+.iso[data-theme="light"]{--anatomy-muted:#6b6b6f}
+[data-theme="light"] .gg-badge[data-status="DISPUTED"]{color:#b4232a;box-shadow:0 0 0 1px #b4232a}
+[data-theme="light"] .gg-badge[data-status="CONFIRMED"]{color:#1d6b40;box-shadow:0 0 0 1px #1d6b40}

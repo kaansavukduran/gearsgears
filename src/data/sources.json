@@ -53,6 +53,13 @@
     "year": 2006,
     "url": "https://www.nature.com/articles/440755a",
     "type": "paper"
+   },
+   {
+    "title": "Bow drill",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Bow_drill",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -83,7 +90,7 @@
   ]
  },
  "5": {
-  "status": "SOURCED",
+  "status": "DISPUTED",
   "sources": [
    {
     "title": "Potter's wheel",
@@ -105,6 +112,13 @@
     "year": null,
     "url": "https://worldhistory.org/article/1859/mesopotamian-inventions/",
     "type": "secondary"
+   },
+   {
+    "title": "Potter's wheel",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Potter's_wheel",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -128,7 +142,7 @@
   ]
  },
  "7": {
-  "status": "SOURCED",
+  "status": "DISPUTED",
   "sources": [
    {
     "title": "Wall panel (Nimrud siege relief)",
@@ -143,11 +157,18 @@
     "year": null,
     "url": "https://math.nyu.edu/Archimedes/Siege/Plutarch.html",
     "type": "primary"
+   },
+   {
+    "title": "Pulley",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Pulley",
+    "type": "encyclopedia"
    }
   ]
  },
  "8": {
-  "status": "ASSUMED",
+  "status": "SOURCED",
   "sources": [
    {
     "title": "Windlass",
@@ -174,6 +195,13 @@
     "year": 2003,
     "url": "https://muse.jhu.edu/article/40151/",
     "type": "paper"
+   },
+   {
+    "title": "Archimedes' screw",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Archimedes'_screw",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -212,6 +240,13 @@
     "year": null,
     "url": "https://www.repository.cam.ac.uk/handle/1810/336330?show=full",
     "type": "paper"
+   },
+   {
+    "title": "Gear",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Gear",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -269,6 +304,13 @@
     "year": null,
     "url": "https://cts.perseids.org/read/latinLit/phi1056/phi001/perseus-eng1/10.5.1-10.5.2",
     "type": "primary"
+   },
+   {
+    "title": "Watermill",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Watermill",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -307,6 +349,13 @@
     "year": null,
     "url": "https://britannica.com/EBchecked/topic/425201/odometer",
     "type": "encyclopedia"
+   },
+   {
+    "title": "Odometer",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Odometer",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -326,6 +375,13 @@
     "year": null,
     "url": "https://mathshistory.st-andrews.ac.uk/SH/heron_sh.pdf",
     "type": "secondary"
+   },
+   {
+    "title": "Hero of Alexandria",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Hero_of_Alexandria",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -364,6 +420,13 @@
     "year": null,
     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co894",
     "type": "museum"
+   },
+   {
+    "title": "Su Song",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Su_Song",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -433,6 +496,13 @@
     "year": null,
     "url": "https://www.cabinet.ox.ac.uk/giovanni-dondis-astrarium-1364-0",
     "type": "museum"
+   },
+   {
+    "title": "Astrarium",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Astrarium",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -535,6 +605,13 @@
     "year": null,
     "url": "https://en.wikipedia.org/wiki/Anchor_escapement",
     "type": "encyclopedia"
+   },
+   {
+    "title": "Pendulum clock",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Pendulum_clock",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -566,6 +643,13 @@
     "year": null,
     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co56970",
     "type": "museum"
+   },
+   {
+    "title": "Orrery",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Orrery",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -578,6 +662,13 @@
     "year": null,
     "url": "https://www.musikautomaten.admin.ch/mma/en/home/sonderausstellung/all-special-exhibitions-at-one-glance/melodic-gold.html",
     "type": "museum"
+   },
+   {
+    "title": "Music box",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Music_box",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -597,6 +688,13 @@
     "year": null,
     "url": "https://columbia.edu/cu/computinghistory/jacquard.html",
     "type": "secondary"
+   },
+   {
+    "title": "Jacquard machine",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Jacquard_machine",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -616,6 +714,13 @@
     "year": null,
     "url": "https://www.mhs.ox.ac.uk/staff/saj/arithmometer/",
     "type": "museum"
+   },
+   {
+    "title": "Arithmometer",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Arithmometer",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -647,6 +752,13 @@
     "year": null,
     "url": "https://psychclassics.yorku.ca/Lovelace/menabrea.htm",
     "type": "primary"
+   },
+   {
+    "title": "Analytical engine",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Analytical_engine",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -659,6 +771,13 @@
     "year": null,
     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
     "type": "museum"
+   },
+   {
+    "title": "Tide-predicting machine",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -671,6 +790,13 @@
     "year": null,
     "url": "https://si.edu/object/odhner-arithmometer:nmah_690749",
     "type": "museum"
+   },
+   {
+    "title": "Odhner Arithmometer",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Odhner_Arithmometer",
+    "type": "encyclopedia"
    }
   ]
  },
@@ -702,6 +828,13 @@
     "year": null,
     "url": "https://si.edu/object/curta-type-i-calculating-machine:nmah_690690",
     "type": "museum"
+   },
+   {
+    "title": "Curta",
+    "org": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Curta",
+    "type": "encyclopedia"
    }
   ]
  }
