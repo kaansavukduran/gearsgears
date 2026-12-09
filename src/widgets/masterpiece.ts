@@ -227,10 +227,11 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Han
   let last = 0;
   let playing = false;
   let solvedOnce = false;
+  let fontBoost = 1;
   const c: Ctx = {
     ctx, get P() { return P; }, W: spec.W, H: spec.H,
     text(s, x, y, align = "left", color = P.text, size = 11) {
-      ctx.fillStyle = color; ctx.font = `${size}px ui-monospace, monospace`; ctx.textAlign = align; ctx.textBaseline = "middle"; ctx.fillText(s, x, y);
+      ctx.fillStyle = color; ctx.font = `${(size * fontBoost).toFixed(1)}px ui-monospace, monospace`; ctx.textAlign = align; ctx.textBaseline = "middle"; ctx.fillText(s, x, y);
     },
     circle(x, y, r, stroke = P.hi, fill, w = 1.2) {
       ctx.beginPath(); ctx.arc(x, y, Math.max(0, r), 0, Math.PI * 2);
@@ -251,6 +252,7 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved?: () => void): Han
   const resize = () => {
     const w = Math.max(280, canvas.parentElement!.getBoundingClientRect().width);
     const h = Math.round((w * spec.H) / spec.W);
+    fontBoost = Math.min(1.4, Math.max(1, 0.8 / (w / spec.W)));
     const dpr = Math.min(2, devicePixelRatio || 1);
     canvas.width = w * dpr; canvas.height = h * dpr;
     canvas.style.width = `${w}px`; canvas.style.height = `${h}px`;
