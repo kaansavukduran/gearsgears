@@ -3,10 +3,19 @@ export const ELEVATION = 30;
 export const SHADES = 4;
 const RADIANS = Math.PI / 180;
 const UNIT = Math.sqrt(1.6);
-export function cameraOf({ scale, azimuth = AZIMUTH, elevation = ELEVATION }) {
+function cameraOfUncached({ scale, azimuth = AZIMUTH, elevation = ELEVATION }) {
     const a = azimuth * RADIANS;
     const e = elevation * RADIANS;
     return { sinA: Math.sin(a), cosA: Math.cos(a), sinE: Math.sin(e), cosE: Math.cos(e), k: scale * UNIT };
+}
+let lastCamera = null;
+let lastKey = [NaN, NaN, NaN];
+/** cameraOf is called for every projected point; the trig is cached for the last camera. */
+export function cameraOf({ scale, azimuth = AZIMUTH, elevation = ELEVATION }) {
+  if (lastCamera && lastKey[0] === scale && lastKey[1] === azimuth && lastKey[2] === elevation) return lastCamera;
+  lastKey = [scale, azimuth, elevation];
+  lastCamera = cameraOfUncached({ scale, azimuth, elevation });
+  return lastCamera;
 }
 export function iso([x, y, z], projection) {
     const { origin } = projection;
@@ -21,9 +30,13 @@ export function depthOf([x, y, z], projection) {
     const { sinA, cosA, sinE, cosE } = cameraOf(projection);
     return (x * cosA + y * sinA) * cosE + z * sinE;
 }
-const tenth = (value) => {
-    const text = (Math.round(value * 10) / 10).toFixed(1).replace(/\.0$/, "");
-    return text === "-0" ? "0" : text;
+/** One decimal, no trailing ".0", no "-0". Built from integers: this runs for every projected point. */
+export const tenth = (value) => {
+  const r = Math.round(value * 10);
+  if (r === 0) return "0";
+  if (r % 10 === 0) return String(r / 10);
+  const whole = Math.trunc(r / 10);
+  return (r < 0 && whole === 0 ? "-0." : whole + ".") + Math.abs(r % 10);
 };
 export function pathOf(points, closed = false) {
     if (!points.length)
