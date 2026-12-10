@@ -15,7 +15,7 @@ import { mountMasterpiece, MASTERPIECE } from "./widgets/masterpiece";
 import { whenNearAndIdle } from "./three/defer";
 import { mountIsoMachine } from "./figures/mount-iso";
 import { stillOf } from "./figures/still";
-import { isDone, markDone } from "./workshop/progress";
+import { isDone, markDone, doneSet } from "./workshop/progress";
 
 type Src = { title: string; org: string | null; year: number | string | null; url: string; type: string };
 function sourceList(list: Src[]) {
@@ -75,19 +75,22 @@ function statusBadge(status: string) {
 }
 
 function timeline() {
+  const done = doneSet(); // localStorage bir kez okunur
   const eras = ERAS.map((era) => {
-    const cards = STATIONS.filter((s) => s.era === era.id)
+    const list = STATIONS.filter((s) => s.era === era.id);
+    const k = list.filter((s) => done.has(s.id)).length;
+    const cards = list
       .map(
-        (s) => `<li><a class="gg-card" href="#/station/${s.id}">
+        (s) => `<li data-q="${esc(`${pick(s.name)} ${pick(s.mechanism)} ${pick(s.date)} ${String(s.n).padStart(2, "0")}`.toLocaleLowerCase(getLang()))}"><a class="gg-card" href="#/station/${s.id}">
           <span class="gg-num">${String(s.n).padStart(2, "0")}</span>
-          <span class="gg-card-name">${esc(pick(s.name))}${isDone(s.id) ? ' <span class="gg-done">✓</span>' : ""}</span>
+          <span class="gg-card-name">${esc(pick(s.name))}${done.has(s.id) ? ` <span class="gg-done" title="${tx("station.done")}">✓</span>` : ""}</span>
           <span class="gg-card-date">${esc(pick(s.date))}</span>
           <span class="gg-card-mech">${esc(pick(s.mechanism))}</span>
         </a></li>`,
       )
       .join("");
     return `<section class="gg-era">
-      <h2><span class="gg-era-n">${tx("era")} ${era.id}</span> ${esc(pick(era.name))} <span class="gg-era-span">${esc(pick(era.span))}</span></h2>
+      <h2><span class="gg-era-n">${tx("era")} ${era.id}</span> ${esc(pick(era.name))} <span class="gg-era-k" aria-label="${tx("prog.eraLabel")}">${k}/${list.length}</span> <span class="gg-era-span">${esc(pick(era.span))}</span></h2>
       <ol class="gg-cards">${cards}</ol>
     </section>`;
   }).join("");
@@ -99,7 +102,36 @@ function timeline() {
     </section>
     <h1 class="gg-h">${tx("timeline.title")}</h1>
     <p class="gg-lead">${tx("timeline.lead")}</p>
-    ${eras}`;
+    ${progressBlock(done)}
+    <div class="gg-find"><label for="gg-q">${tx("find.label")}</label> <input id="gg-q" class="gg-q" type="search" autocomplete="off" placeholder="${tx("find.ph")}"> <span class="gg-note" data-found aria-live="polite"></span></div>
+    ${eras}
+    <p class="gg-note" data-none hidden>${tx("find.none")}</p>`;
+}
+
+function progressBlock(done: Set<string>) {
+  const n = STATIONS.filter((s) => done.has(s.id)).length;
+  const next = STATIONS.find((s) => !done.has(s.id));
+  const go = next
+    ? `<a class="gg-btn gg-link" href="#/station/${next.id}">${n ? tx("prog.continue") : tx("prog.start")}: ${esc(pick(next.name))} →</a>`
+    : `<span>${tx("prog.all")}</span>`;
+  return `<div class="gg-prog"><progress max="${STATIONS.length}" value="${n}" aria-label="${tx("prog.label")}"></progress> <span class="gg-prog-n">${n}/${STATIONS.length} ${tx("prog.done")}</span> ${go}</div>`;
+}
+
+// İstasyon arama: ad, mekanizma, tarih veya numara (yazarken süzer).
+function filterTimeline(q: string) {
+  const needle = q.trim().toLocaleLowerCase(getLang());
+  let shown = 0;
+  for (const sec of app.querySelectorAll<HTMLElement>(".gg-era")) {
+    let any = false;
+    for (const li of sec.querySelectorAll<HTMLElement>("li[data-q]")) {
+      const hit = !needle || li.dataset.q!.includes(needle);
+      li.hidden = !hit;
+      if (hit) { any = true; shown++; }
+    }
+    sec.hidden = !any;
+  }
+  app.querySelector<HTMLElement>("[data-found]")!.textContent = needle ? tx("find.count").replace("{n}", String(shown)) : "";
+  app.querySelector<HTMLElement>("[data-none]")!.hidden = shown > 0;
 }
 
 function station(id: string) {
@@ -376,7 +408,10 @@ function render() {
   else body = `<p>${tx("notfound")}</p>`;
   app.innerHTML = shell(body, active);
   document.title = page === "print" ? `GearsGears · A4` : page === "station" && arg && stationById(arg) ? `${pick(stationById(arg)!.name)} · GearsGears` : "GearsGears";
-  if (!page) mountHero();
+  if (!page) {
+    mountHero();
+    app.querySelector<HTMLInputElement>("#gg-q")!.addEventListener("input", (e) => filterTimeline((e.target as HTMLInputElement).value));
+  }
   if (page === "station" && arg) mountStationFigure(arg);
   if (page === "workshop") mountWorkshopPage(arg, sub);
   if (page === "print") {

@@ -342,5 +342,15 @@
   "mp.ak.epoch": "Epoch: Freeth 2014 (FM1 = 12 May 205 BC, Julian calendar). The model is synchronised to the total lunar eclipse of 16 February 208 BC; it predicts the partial solar eclipse of 17 July 207 BC by itself.",
   "p3d.shot": "Image",
   "p3d.shotLabel": "Save the view as PNG",
-  "p3d.shotDone": "Image saved"
+  "p3d.shotDone": "Image saved",
+  "prog.label": "Progress",
+  "prog.done": "stations done",
+  "prog.continue": "Continue",
+  "prog.start": "Start",
+  "prog.all": "All stations are done.",
+  "prog.eraLabel": "Done in this era",
+  "find.label": "Find a station",
+  "find.ph": "name, mechanism, date",
+  "find.count": "Matches: {n}",
+  "find.none": "No station matches this search."
 }
