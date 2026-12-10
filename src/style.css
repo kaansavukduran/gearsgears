@@ -3,6 +3,9 @@ html{color-scheme:dark}
 body[data-theme="light"]{color-scheme:light}
 body{margin:0;background:var(--anatomy-page);color:var(--anatomy-text);font:15px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--anatomy-strong)}
+.gg-skip{position:absolute;left:12px;top:-60px;z-index:80;padding:8px 12px;background:var(--anatomy-card);color:var(--anatomy-strong);box-shadow:0 0 0 2px #3f9a5c;border-radius:6px}
+.gg-skip:focus{top:8px}
+.gg-main:focus{outline:none}
 .gg-head{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:12px max(16px,calc(50% - 440px));background:var(--anatomy-page);box-shadow:0 1px 0 var(--anatomy-faint)}
 .gg-brand{font-family:var(--anatomy-mono);font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--anatomy-strong)}
 .gg-nav{display:flex;gap:16px;flex:1;flex-wrap:wrap}

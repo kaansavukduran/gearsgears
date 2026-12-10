@@ -2,6 +2,15 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.8.0 · 2026-12-10
+
+- "İçeriğe geç" bağlantısı: Tab ile ilk odaklanan öğe, menüyü atlar.
+  "Skip to content" link as the first Tab stop.
+- "/" tuşu zaman çizgisinde arama kutusuna gider.
+  "/" focuses the station search on the timeline.
+- Sayfa değişince odak yeni içeriğe geçer; ekran okuyucu yeni sayfayı okur.
+  Focus moves to the new content on navigation.
+
 ## 1.7.0 · 2026-12-10
 
 - İlerleme yedeği (ana sayfa): ilerleme kısa bir kod olur (örnek: `GG1-35x7`). Kodu kopyala, başka cihazda yapıştır ve yükle. Kodda denetim karakteri var: yanlış yazılan kod reddedilir.

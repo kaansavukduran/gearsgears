@@ -350,7 +350,7 @@
   "prog.all": "All stations are done.",
   "prog.eraLabel": "Done in this era",
   "find.label": "Find a station",
-  "find.ph": "name, mechanism, date",
+  "find.ph": "name, mechanism, date ( / )",
   "find.count": "Matches: {n}",
   "find.none": "No station matches this search.",
   "sw.update": "A new version is ready.",
@@ -368,5 +368,6 @@
   "bk.loaded": "Progress loaded.",
   "bk.reset": "Reset progress",
   "bk.confirm": "Delete all progress? This cannot be undone.",
-  "bk.cleared": "Progress reset."
+  "bk.cleared": "Progress reset.",
+  "nav.skip": "Skip to content"
 }
