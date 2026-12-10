@@ -1,0 +1,11 @@
+{
+  "name": "GearsGears",
+  "short_name": "GearsGears",
+  "description": "Makineleri icat sırasıyla öğren. Learn machines in the order they were invented.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17181b",
+  "theme_color": "#17181b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
