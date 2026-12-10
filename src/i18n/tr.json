@@ -355,5 +355,18 @@
   "find.none": "Bu aramaya uyan istasyon yok.",
   "sw.update": "Yeni sürüm yüklendi.",
   "sw.reload": "Yenile",
-  "sw.offline": "Çevrimdışısın. Önceden açılan sayfalar çalışır."
+  "sw.offline": "Çevrimdışısın. Önceden açılan sayfalar çalışır.",
+  "bk.title": "İlerleme yedeği",
+  "bk.lead": "İlerleme yalnız bu tarayıcıda saklanır. Kodu kaydet, başka cihazda yapıştırıp yükle.",
+  "bk.code": "Kod",
+  "bk.copy": "Kopyala",
+  "bk.copied": "Kod panoya kopyalandı.",
+  "bk.copyFail": "Kopyalanamadı. Kodu elle seç ve kopyala.",
+  "bk.paste": "Kodu yapıştır",
+  "bk.load": "Yükle",
+  "bk.bad": "Kod geçersiz. Harfleri denetle.",
+  "bk.loaded": "İlerleme yüklendi.",
+  "bk.reset": "İlerlemeyi sıfırla",
+  "bk.confirm": "Bütün ilerleme silinsin mi? Bu işlem geri alınamaz.",
+  "bk.cleared": "İlerleme sıfırlandı."
 }

@@ -355,5 +355,18 @@
   "find.none": "No station matches this search.",
   "sw.update": "A new version is ready.",
   "sw.reload": "Reload",
-  "sw.offline": "You are offline. Pages you opened before still work."
+  "sw.offline": "You are offline. Pages you opened before still work.",
+  "bk.title": "Progress backup",
+  "bk.lead": "Progress is stored only in this browser. Save the code, then paste and load it on another device.",
+  "bk.code": "Code",
+  "bk.copy": "Copy",
+  "bk.copied": "Code copied to the clipboard.",
+  "bk.copyFail": "Could not copy. Select the code and copy it by hand.",
+  "bk.paste": "Paste a code",
+  "bk.load": "Load",
+  "bk.bad": "The code is not valid. Check the letters.",
+  "bk.loaded": "Progress loaded.",
+  "bk.reset": "Reset progress",
+  "bk.confirm": "Delete all progress? This cannot be undone.",
+  "bk.cleared": "Progress reset."
 }

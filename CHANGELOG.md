@@ -2,6 +2,13 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.7.0 · 2026-12-10
+
+- İlerleme yedeği (ana sayfa): ilerleme kısa bir kod olur (örnek: `GG1-35x7`). Kodu kopyala, başka cihazda yapıştır ve yükle. Kodda denetim karakteri var: yanlış yazılan kod reddedilir.
+  Progress backup: a short code you can copy and load on another device; a check character rejects typos.
+- "İlerlemeyi sıfırla" düğmesi, onay sorusuyla.
+  "Reset progress", with a confirmation.
+
 ## 1.6.0 · 2026-12-10
 
 - Telefonda 3B araç çubuğu kısaldı: "Görünüm:" öneki gizli, düğmeler tek satıra sığar ve modeli daha az kapatır. Ekran okuyucu yine tam metni okur.
