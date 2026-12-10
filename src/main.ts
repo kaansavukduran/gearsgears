@@ -54,6 +54,7 @@ let stopFigure: (() => void) | null = null;
 function shell(body: string, active: string) {
   const link = (href: string, key: Key, id: string) => `<a href="${href}"${active === id ? ' aria-current="page"' : ""}>${tx(key)}</a>`;
   return `
+  <a class="gg-skip" href="#" data-skip>${tx("nav.skip")}</a>
   <header class="gg-head">
     <a class="gg-brand" href="#/">${tx("app.title")}</a>
     <nav class="gg-nav">
@@ -66,7 +67,7 @@ function shell(body: string, active: string) {
       <button type="button" class="gg-btn" data-action="lang" aria-label="${tx("nav.lang.label")}">${tx("nav.lang")}</button>
     </div>
   </header>
-  <main class="gg-main">${body}</main>
+  <main class="gg-main" id="gg-main" tabindex="-1">${body}</main>
   <footer class="gg-foot"><a href="https://github.com/kaansavukduran/gearsgears/blob/main/CHANGELOG.md">v${__APP_VERSION__}</a></footer>`;
 }
 
@@ -103,7 +104,7 @@ function timeline() {
     <h1 class="gg-h">${tx("timeline.title")}</h1>
     <p class="gg-lead">${tx("timeline.lead")}</p>
     ${progressBlock(done)}
-    <div class="gg-find"><label for="gg-q">${tx("find.label")}</label> <input id="gg-q" class="gg-q" type="search" autocomplete="off" placeholder="${tx("find.ph")}"> <span class="gg-note" data-found aria-live="polite"></span></div>
+    <div class="gg-find"><label for="gg-q">${tx("find.label")}</label> <input id="gg-q" class="gg-q" type="search" autocomplete="off" placeholder="${tx("find.ph")}" aria-keyshortcuts="/"> <span class="gg-note" data-found aria-live="polite"></span></div>
     ${eras}
     <p class="gg-note" data-none hidden>${tx("find.none")}</p>`;
 }
@@ -459,6 +460,11 @@ function render() {
 }
 
 app.addEventListener("click", (e) => {
+  if ((e.target as HTMLElement).closest("[data-skip]")) {
+    e.preventDefault();
+    app.querySelector<HTMLElement>("#gg-main")?.focus();
+    return;
+  }
   const jump = (e.target as HTMLElement).closest<HTMLElement>("[data-jump]");
   if (jump) {
     e.preventDefault();
@@ -491,6 +497,18 @@ if (savedTheme === "light" || savedTheme === "dark") document.body.dataset.theme
 addEventListener("hashchange", () => {
   render();
   scrollTo(0, 0);
+  // Sayfa geçişi: odak yeni içeriğe gider (ekran okuyucu yeni sayfayı okur).
+  app.querySelector<HTMLElement>("#gg-main")?.focus({ preventScroll: true });
+});
+// "/" kısayolu: zaman çizgisinde arama kutusuna git.
+addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const tag = (e.target as HTMLElement).tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target as HTMLElement).isContentEditable) return;
+  const q = app.querySelector<HTMLInputElement>("#gg-q");
+  if (!q) return;
+  e.preventDefault();
+  q.focus();
 });
 render();
 

@@ -350,7 +350,7 @@
   "prog.all": "Bütün istasyonlar tamamlandı.",
   "prog.eraLabel": "Bu çağda tamamlanan",
   "find.label": "İstasyon ara",
-  "find.ph": "ad, mekanizma, tarih",
+  "find.ph": "ad, mekanizma, tarih ( / )",
   "find.count": "Sonuç: {n}",
   "find.none": "Bu aramaya uyan istasyon yok.",
   "sw.update": "Yeni sürüm yüklendi.",
@@ -368,5 +368,6 @@
   "bk.loaded": "İlerleme yüklendi.",
   "bk.reset": "İlerlemeyi sıfırla",
   "bk.confirm": "Bütün ilerleme silinsin mi? Bu işlem geri alınamaz.",
-  "bk.cleared": "İlerleme sıfırlandı."
+  "bk.cleared": "İlerleme sıfırlandı.",
+  "nav.skip": "İçeriğe geç"
 }
