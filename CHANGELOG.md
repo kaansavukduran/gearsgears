@@ -2,6 +2,13 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.2.0 · 2026-12-10
+
+- Çevrimdışı kullanım: site ilk ziyaretten sonra internet olmadan açılır, 3B sahneler dahil. PDF dosyaları önbelleğe girmez.
+  Offline use: after the first visit the site opens without a network, 3D scenes included. PDFs are not cached.
+- Kurulabilir uygulama (PWA: Progressive Web App): simge, uygulama bildirimi (manifest), tema rengi.
+  Installable app: icon, web app manifest, theme colour.
+
 ## 1.1.0 · 2026-12-10
 
 - 3B oynatıcı klavyeyle tam kullanılır: oklar döndürür ve eğer, + ve − yakınlaştırır, R görünümü sıfırlar, O içini açar, F tam ekran yapar. Sol ve sağ ok zamanı kaydıran sahnelerde Shift ile döndürür.

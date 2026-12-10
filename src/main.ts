@@ -429,3 +429,8 @@ addEventListener("hashchange", () => {
   scrollTo(0, 0);
 });
 render();
+
+// Çevrimdışı kullanım: yalnız yayın derlemesinde.
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  addEventListener("load", () => { navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {}); });
+}
