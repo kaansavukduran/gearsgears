@@ -15,7 +15,7 @@ import { mountMasterpiece, MASTERPIECE } from "./widgets/masterpiece";
 import { whenNearAndIdle } from "./three/defer";
 import { mountIsoMachine } from "./figures/mount-iso";
 import { stillOf } from "./figures/still";
-import { isDone, markDone, doneSet } from "./workshop/progress";
+import { isDone, markDone, doneSet, setDone, encodeProgress, decodeProgress } from "./workshop/progress";
 
 type Src = { title: string; org: string | null; year: number | string | null; url: string; type: string };
 function sourceList(list: Src[]) {
@@ -114,7 +114,33 @@ function progressBlock(done: Set<string>) {
   const go = next
     ? `<a class="gg-btn gg-link" href="#/station/${next.id}">${n ? tx("prog.continue") : tx("prog.start")}: ${esc(pick(next.name))} →</a>`
     : `<span>${tx("prog.all")}</span>`;
-  return `<div class="gg-prog"><progress max="${STATIONS.length}" value="${n}" aria-label="${tx("prog.label")}"></progress> <span class="gg-prog-n">${n}/${STATIONS.length} ${tx("prog.done")}</span> ${go}</div>`;
+  return `<div class="gg-prog"><progress max="${STATIONS.length}" value="${n}" aria-label="${tx("prog.label")}"></progress> <span class="gg-prog-n">${n}/${STATIONS.length} ${tx("prog.done")}</span> ${go}</div>
+    <details class="gg-backup"><summary>${tx("bk.title")}</summary>
+      <p class="gg-note">${tx("bk.lead")}</p>
+      <p><span>${tx("bk.code")}:</span> <code data-bcode>${encodeProgress(done)}</code> <button type="button" class="gg-btn" data-action="bk-copy">${tx("bk.copy")}</button></p>
+      <p><label for="gg-bk">${tx("bk.paste")}</label> <input id="gg-bk" class="gg-q" autocomplete="off" spellcheck="false" placeholder="GG1-…"> <button type="button" class="gg-btn" data-action="bk-load">${tx("bk.load")}</button></p>
+      <p><button type="button" class="gg-btn" data-action="bk-reset">${tx("bk.reset")}</button></p>
+      <p class="gg-note" data-bmsg role="status"></p>
+    </details>`;
+}
+
+// İlerleme yedeği: kopyala, yükle, sıfırla. Yükleme ve sıfırlama sayfayı yeniden çizer, sonra iletiyi gösterir.
+function backup(action: string) {
+  const say = (k: Key) => { const m = app.querySelector<HTMLElement>("[data-bmsg]"); if (m) m.textContent = t(k); };
+  const reopen = (k: Key) => { render(); app.querySelector<HTMLDetailsElement>(".gg-backup")!.open = true; say(k); };
+  if (action === "bk-copy") {
+    const code = app.querySelector("[data-bcode]")!.textContent!;
+    navigator.clipboard?.writeText(code).then(() => say("bk.copied"), () => say("bk.copyFail")) ?? say("bk.copyFail");
+  } else if (action === "bk-load") {
+    const got = decodeProgress(app.querySelector<HTMLInputElement>("#gg-bk")!.value, STATIONS.map((s) => s.id));
+    if (!got) return say("bk.bad");
+    setDone(got);
+    reopen("bk.loaded");
+  } else if (action === "bk-reset") {
+    if (!confirm(t("bk.confirm"))) return;
+    setDone(new Set());
+    reopen("bk.cleared");
+  }
 }
 
 // İstasyon arama: ad, mekanizma, tarih veya numara (yazarken süzer).
@@ -448,6 +474,8 @@ app.addEventListener("click", (e) => {
     history.replaceState(null, "", url);
     render();
     showNotice();
+  } else if (btn.dataset.action?.startsWith("bk-")) {
+    backup(btn.dataset.action);
   } else if (btn.dataset.action === "print") {
     window.print();
   } else if (btn.dataset.action === "theme") {
