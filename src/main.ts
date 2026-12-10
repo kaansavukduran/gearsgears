@@ -51,6 +51,9 @@ const tx = (k: Key) => esc(t(k));
 
 let stopFigure: (() => void) | null = null;
 
+// Düğme etiketi bir sonraki durumu söyler: "Açık temaya geç" / "Koyu temaya geç".
+const themeLabel = () => tx(document.body.dataset.theme === "light" ? "nav.toDark" : "nav.toLight");
+
 function shell(body: string, active: string) {
   const link = (href: string, key: Key, id: string) => `<a href="${href}"${active === id ? ' aria-current="page"' : ""}>${tx(key)}</a>`;
   return `
@@ -63,7 +66,7 @@ function shell(body: string, active: string) {
       ${link("#/workshop", "nav.workshop", "workshop")}
     </nav>
     <div class="gg-tools">
-      <button type="button" class="gg-btn" data-action="theme" aria-label="${tx("nav.theme")}">◐</button>
+      <button type="button" class="gg-btn" data-action="theme" aria-label="${themeLabel()}" title="${themeLabel()}">◐</button>
       <button type="button" class="gg-btn" data-action="lang" aria-label="${tx("nav.lang.label")}">${tx("nav.lang")}</button>
     </div>
   </header>
@@ -485,15 +488,23 @@ app.addEventListener("click", (e) => {
   } else if (btn.dataset.action === "print") {
     window.print();
   } else if (btn.dataset.action === "theme") {
-    const body = document.body;
-    const next = body.dataset.theme === "light" ? "dark" : "light";
-    body.dataset.theme = next;
+    const next = document.body.dataset.theme === "light" ? "dark" : "light";
+    applyTheme(next);
     localStorage.setItem("gearsgears.theme", next);
   }
 });
 
+// Tema: kayıtlı seçim yoksa cihazın açık/koyu ayarı izlenir.
+function applyTheme(th: "light" | "dark") {
+  document.body.dataset.theme = th;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", th === "light" ? "#f2f2ef" : "#0b0b0b");
+  const b = app.querySelector<HTMLElement>('[data-action="theme"]');
+  if (b) { const l = themeLabel(); b.setAttribute("aria-label", l); b.title = l; }
+}
 const savedTheme = localStorage.getItem("gearsgears.theme");
-if (savedTheme === "light" || savedTheme === "dark") document.body.dataset.theme = savedTheme;
+const sysLight = matchMedia("(prefers-color-scheme: light)");
+applyTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : sysLight.matches ? "light" : "dark");
+sysLight.addEventListener("change", (e) => { if (!localStorage.getItem("gearsgears.theme")) applyTheme(e.matches ? "light" : "dark"); });
 addEventListener("hashchange", () => {
   render();
   scrollTo(0, 0);

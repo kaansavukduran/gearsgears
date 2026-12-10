@@ -6,7 +6,6 @@
   "nav.workshop": "Atölye",
   "nav.lang": "EN",
   "nav.lang.label": "Switch to English",
-  "nav.theme": "Tema",
   "timeline.title": "Zaman Çizgisi",
   "timeline.lead": "39 istasyon, 6 çağ. Her istasyon bir makine, onun yeni mekanizması ve parçalarının o dönemde nasıl yapıldığıdır.",
   "era": "Çağ",
@@ -369,5 +368,7 @@
   "bk.reset": "İlerlemeyi sıfırla",
   "bk.confirm": "Bütün ilerleme silinsin mi? Bu işlem geri alınamaz.",
   "bk.cleared": "İlerleme sıfırlandı.",
-  "nav.skip": "İçeriğe geç"
+  "nav.skip": "İçeriğe geç",
+  "nav.toLight": "Açık temaya geç",
+  "nav.toDark": "Koyu temaya geç"
 }
