@@ -64,6 +64,9 @@ export function mountMachine3D(host: HTMLElement, m: Machine, o: Player3DOptions
   return mountScene(host, machineModel(m, o.title, reduce ? 1.35 : 0), o);
 }
 
+// "Görünüm:" öneki dar ekranda yalnız görsel olarak gizlenir; ekran okuyucu tam metni okur.
+const viewText = (label: Key) => `<span class="p3d-pre">${tx("iso.view")}: </span>${tx(label)}`;
+
 export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOptions): Player3D {
   host.innerHTML = `
   <div class="p3d" data-full="false">
@@ -73,7 +76,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
       ${built.timed ? `<button type="button" data-a="play" aria-pressed="true">${tx("p3d.pause")}</button>
       <button type="button" data-a="speed" aria-label="${esc(tx("p3d.speed"))}">×1</button>` : ""}
       ${built.explodable ? `<button type="button" data-a="open" aria-pressed="false">${tx("p3d.open")}</button>` : ""}
-      <button type="button" data-a="view" aria-label="${esc(tx("iso.view"))}">${tx("iso.view")}: ${tx("p3d.vAll")}</button>
+      <button type="button" data-a="view">${viewText("p3d.vAll")}</button>
       <button type="button" data-a="shot" aria-label="${esc(tx("p3d.shotLabel"))}">${tx("p3d.shot")}</button>
       <button type="button" data-a="full" aria-pressed="false">${tx("p3d.full")}</button>
     </div>
@@ -235,7 +238,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
       case "view": {
         viewAt = (viewAt + 1) % VIEW_ORDER.length;
         const [k, label] = VIEW_ORDER[viewAt]!;
-        b.textContent = `${tx("iso.view")}: ${tx(label)}`;
+        b.innerHTML = viewText(label);
         goView(k);
         break;
       }
@@ -289,7 +292,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
     else if (k === "ArrowUp" || k === "ArrowDown") orbit(0, k === "ArrowUp" ? -STEP : STEP);
     else if (k === "+" || k === "=") zoom(0.85);
     else if (k === "-" || k === "_") zoom(1 / 0.85);
-    else if (k === "0" || k === "r" || k === "R") { viewAt = 0; const vb = host.querySelector<HTMLButtonElement>('[data-a="view"]'); if (vb) vb.textContent = `${tx("iso.view")}: ${tx("p3d.vAll")}`; goView("genel"); }
+    else if (k === "0" || k === "r" || k === "R") { viewAt = 0; const vb = host.querySelector<HTMLButtonElement>('[data-a="view"]'); if (vb) vb.innerHTML = viewText("p3d.vAll"); goView("genel"); }
     else if ((k === "o" || k === "O") && built.explodable) btn("open").click();
     else if (k === "f" || k === "F") setFull(wrap.dataset.full !== "true");
     else return;

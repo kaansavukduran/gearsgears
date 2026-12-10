@@ -2,6 +2,13 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.6.0 · 2026-12-10
+
+- Telefonda 3B araç çubuğu kısaldı: "Görünüm:" öneki gizli, düğmeler tek satıra sığar ve modeli daha az kapatır. Ekran okuyucu yine tam metni okur.
+  On phones the 3D toolbar fits one row; the "View:" prefix is visually hidden but still read by screen readers.
+- Görünüm düğmesi ekran okuyucuya seçili görünümü de söyler (önce yalnız "Görünüm" diyordu).
+  The view button now announces the current view.
+
 ## 1.5.0 · 2026-12-10
 
 - Site güncellenince alt kısımda "Yeni sürüm yüklendi" bildirimi ve "Yenile" düğmesi çıkar.

@@ -225,5 +225,6 @@ body.p3d-lock{overflow:hidden}
   .p3d-brand{max-width:calc(100% - 20px)}
   .p3d-tools{top:auto;bottom:48px;left:10px;right:10px;max-width:none;justify-content:flex-start}
   .p3d-tools button{padding:7px 9px;font-size:12px}
+  .p3d-pre{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .p3d-hint{display:none}
 }
