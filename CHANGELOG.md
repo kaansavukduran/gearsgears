@@ -2,6 +2,13 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.3.0 · 2026-12-10
+
+- Antikythera düzeneği çalışırken ana iş parçacığı daha az yüklenir. Ay adı biçimleyicisi her karede yeniden kurulmaz. Okuma satırı yalnız değişince yazılır. Ölçüm: 4× yavaşlatılmış mobil işlemci, 6 saniye animasyon, 5 tekrar, medyan. `read` süresi 473 ms'den 84 ms'ye indi. Toplam JS süresi 1227 ms'den 841 ms'ye indi.
+  Antikythera runs lighter: the month formatter is built once per language and the readout is written only on change. Lab median of 5 runs, 4× CPU, 6 s: `read` 473 → 84 ms; total JS 1227 → 841 ms.
+- Kullanılmayan kod silindi: `meshPoint`, `toScreen`, `axleAt`. TypeScript artık kullanılmayan değişken ve parametreyi hata sayar.
+  Dead code removed; `noUnusedLocals` and `noUnusedParameters` are on.
+
 ## 1.2.0 · 2026-12-10
 
 - Çevrimdışı kullanım: site ilk ziyaretten sonra internet olmadan açılır, 3B sahneler dahil. PDF dosyaları önbelleğe girmez.
