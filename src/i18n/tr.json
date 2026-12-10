@@ -342,5 +342,15 @@
   "mp.ak.epoch": "Dönem: Freeth 2014 (FM1 = MÖ 205, 12 Mayıs; Jülyen takvimi). Model MÖ 208, 16 Şubat tam ay tutulmasına eşlenir; MÖ 207, 17 Temmuz parçalı güneş tutulmasını kendisi öngörür.",
   "p3d.shot": "Görüntü",
   "p3d.shotLabel": "Görüntüyü PNG olarak kaydet",
-  "p3d.shotDone": "Görüntü kaydedildi"
+  "p3d.shotDone": "Görüntü kaydedildi",
+  "prog.label": "İlerleme",
+  "prog.done": "istasyon tamamlandı",
+  "prog.continue": "Devam et",
+  "prog.start": "Başla",
+  "prog.all": "Bütün istasyonlar tamamlandı.",
+  "prog.eraLabel": "Bu çağda tamamlanan",
+  "find.label": "İstasyon ara",
+  "find.ph": "ad, mekanizma, tarih",
+  "find.count": "Sonuç: {n}",
+  "find.none": "Bu aramaya uyan istasyon yok."
 }
