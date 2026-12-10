@@ -352,5 +352,8 @@
   "find.label": "Find a station",
   "find.ph": "name, mechanism, date",
   "find.count": "Matches: {n}",
-  "find.none": "No station matches this search."
+  "find.none": "No station matches this search.",
+  "sw.update": "A new version is ready.",
+  "sw.reload": "Reload",
+  "sw.offline": "You are offline. Pages you opened before still work."
 }

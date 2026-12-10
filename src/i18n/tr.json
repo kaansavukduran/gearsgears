@@ -352,5 +352,8 @@
   "find.label": "İstasyon ara",
   "find.ph": "ad, mekanizma, tarih",
   "find.count": "Sonuç: {n}",
-  "find.none": "Bu aramaya uyan istasyon yok."
+  "find.none": "Bu aramaya uyan istasyon yok.",
+  "sw.update": "Yeni sürüm yüklendi.",
+  "sw.reload": "Yenile",
+  "sw.offline": "Çevrimdışısın. Önceden açılan sayfalar çalışır."
 }

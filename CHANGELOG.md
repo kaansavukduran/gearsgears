@@ -2,6 +2,13 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.5.0 · 2026-12-10
+
+- Site güncellenince alt kısımda "Yeni sürüm yüklendi" bildirimi ve "Yenile" düğmesi çıkar.
+  When the site updates, a notice with a "Reload" button appears.
+- Ağ kesilince "Çevrimdışısın" bildirimi çıkar. Ağ gelince kaybolur.
+  An offline notice appears while the network is down.
+
 ## 1.4.0 · 2026-12-10
 
 - Ana sayfada ilerleme çubuğu: kaç istasyonun tamamlandığını gösterir. Her çağ başlığında o çağın sayısı var.

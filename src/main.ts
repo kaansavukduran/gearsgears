@@ -447,6 +447,7 @@ app.addEventListener("click", (e) => {
     url.searchParams.delete("lang");
     history.replaceState(null, "", url);
     render();
+    showNotice();
   } else if (btn.dataset.action === "print") {
     window.print();
   } else if (btn.dataset.action === "theme") {
@@ -466,6 +467,29 @@ addEventListener("hashchange", () => {
 render();
 
 // Çevrimdışı kullanım: yalnız yayın derlemesinde.
+// Durum bildirimi: çevrimdışı ve yeni sürüm. Sayfa yeniden çizilse de kalır (app dışında).
+const notice = document.createElement("div");
+notice.className = "gg-notice";
+notice.setAttribute("role", "status");
+notice.hidden = true;
+document.body.append(notice);
+let updateReady = false;
+function showNotice() {
+  if (updateReady) {
+    notice.innerHTML = `<span>${tx("sw.update")}</span> <button type="button" class="gg-btn" data-reload>${tx("sw.reload")}</button>`;
+    notice.hidden = false;
+  } else if (!navigator.onLine) {
+    notice.innerHTML = `<span>${tx("sw.offline")}</span>`;
+    notice.hidden = false;
+  } else notice.hidden = true;
+}
+notice.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("[data-reload]")) location.reload(); });
+addEventListener("online", showNotice);
+addEventListener("offline", showNotice);
+showNotice();
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  // İlk kurulumda denetleyici yoktur; denetleyici değişirse yeni sürüm gelmiştir.
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController) { updateReady = true; showNotice(); } });
   addEventListener("load", () => { navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {}); });
 }
