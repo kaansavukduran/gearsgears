@@ -162,10 +162,5 @@ export function linksOf(m: Machine): { links: Link[]; collisions: Collision[] } 
 }
 
 /** Bir dişlinin, b'ye göre kavrama konumuna oturacağı nokta. */
-export function meshPoint(from: { x: number; y: number }, fromRadius: number, toRadius: number, angle: number) {
-  const d = fromRadius + toRadius;
-  return { x: from.x + d * Math.cos(angle), y: from.y + d * Math.sin(angle) };
-}
-
 export const pendulumPeriod = (lengthMm: number) => 2 * Math.PI * Math.sqrt(lengthMm / G_MM);
 export const beltRadius = (e: Element) => (e.kind === "gear" ? pitchRadius(e.teeth!) : e.radius ?? 20);

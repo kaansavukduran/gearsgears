@@ -294,10 +294,6 @@ export function mountWorkshop(host: HTMLElement, opts: MountOptions = {}) {
   };
   let drag: { axle: string; dx: number; dy: number; moved: boolean } | null = null;
 
-  const axleAt = (x: number, y: number) => {
-    const el = hitElement(m, x, y);
-    return el ? m.axles.find((a) => a.id === el.axle) ?? null : null;
-  };
 
   const place = (kind: ElementKind, x: number, y: number) => {
     const hit = hitElement(m, x, y);

@@ -296,8 +296,9 @@ function canvasWidget(host: HTMLElement, spec: Spec, onSolved: (() => void) | un
     ctx.fillStyle = P.card;
     ctx.fillRect(0, 0, spec.W, spec.H);
     spec.draw(c);
-    read.textContent = spec.read();
-    pub({ ...spec.live?.(), read: read.textContent });
+    const text = spec.read();
+    if (text !== read.textContent) read.textContent = text; // DOM yalnız değişince
+    pub({ ...spec.live?.(), read: text });
     if (!solvedOnce && spec.solved?.()) { solvedOnce = true; onSolved?.(); }
   };
   const resize = () => {
@@ -529,6 +530,13 @@ function antikytheraSpec(): Spec {
     c.circle(q.x, q.y, 3, P.strong, P.strong);
     c.circle(cx, cy, 3, P.hi, P.hi);
   };
+  // Ay adı: biçimleyici her karede kurulmaz (Intl kurulumu pahalı); dil başına bir kez.
+  const fmts = new Map<string, Intl.DateTimeFormat>();
+  const monthName = (lang: string, m: number) => {
+    let f = fmts.get(lang);
+    if (!f) fmts.set(lang, (f = new Intl.DateTimeFormat(lang, { month: "long", timeZone: "UTC" })));
+    return f.format(new Date(Date.UTC(2000, m - 1, 1)));
+  };
   const glyphOf = (cell: number, cycleStart: number) => {
     const e = sarosGlyph(cycleStart + cell);
     return (e.solar ? "Η" : "") + (e.lunar ? "Σ" : "");
@@ -556,7 +564,7 @@ function antikytheraSpec(): Spec {
       const ecl = [e.solar ? t("mp.ak.solar") : "", e.lunar ? t("mp.ak.lunar") : ""].filter(Boolean).join(", ") || t("mp.ak.none");
       const d = sarosMonthDate(s.month);
       // Ay adı: Jülyen takvimi; Intl yalnız ad için (yıl kullanılmaz).
-      const mon = new Intl.DateTimeFormat(getLang(), { month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2000, d.m - 1, 1)));
+      const mon = monthName(getLang(), d.m);
       const date = getLang() === "tr" ? `${t("mp.ak.bc")} ${1 - d.y}, ${d.d} ${mon}` : `${d.d} ${mon} ${1 - d.y} ${t("mp.ak.bc")}`;
       return `${t("mp.ak.year")} ${years.toFixed(2)} · ${t("mp.ak.month")} ${s.month} · ${t("mp.ak.date")} ${date} · Meton ${s.metonic + 1}/235 · Saros ${s.saros + 1}/223 · ${ecl}`;
     },

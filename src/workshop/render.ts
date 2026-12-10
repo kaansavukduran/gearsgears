@@ -65,7 +65,6 @@ export function boundsOf(m: Machine, margin = 24) {
   return { x0: x0 - margin, y0: y0 - margin, x1: x1 + margin, y1: y1 + margin };
 }
 
-export const toScreen = (v: View, x: number, y: number) => [v.ox + x * v.scale, v.oy + y * v.scale] as const;
 export const toWorld = (v: View, sx: number, sy: number) => [(sx - v.ox) / v.scale, (sy - v.oy) / v.scale] as const;
 
 export interface DrawState {
