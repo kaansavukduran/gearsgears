@@ -74,6 +74,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
       <button type="button" data-a="speed" aria-label="${esc(tx("p3d.speed"))}">×1</button>` : ""}
       ${built.explodable ? `<button type="button" data-a="open" aria-pressed="false">${tx("p3d.open")}</button>` : ""}
       <button type="button" data-a="view" aria-label="${esc(tx("iso.view"))}">${tx("iso.view")}: ${tx("p3d.vAll")}</button>
+      <button type="button" data-a="shot" aria-label="${esc(tx("p3d.shotLabel"))}">${tx("p3d.shot")}</button>
       <button type="button" data-a="full" aria-pressed="false">${tx("p3d.full")}</button>
     </div>
     <div class="p3d-tip" hidden></div>
@@ -246,6 +247,7 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
         b.setAttribute("aria-pressed", String(!!explodeGoal));
         wake();
         break;
+      case "shot": snapshot(); break;
       case "full": setFull(wrap.dataset.full !== "true"); break;
     }
   });
@@ -259,10 +261,51 @@ export function mountScene(host: HTMLElement, built: SceneModel, o: Player3DOpti
   };
   const onKey = (e: KeyboardEvent) => { if (e.key === "Escape" && wrap.dataset.full === "true") setFull(false); };
   document.addEventListener("keydown", onKey);
+  // Klavye: fare olmadan da tüm denetimler (WCAG 2.1.1).
+  const orbit = (dAz: number, dEl: number) => {
+    camGoal = null;
+    const off = camera.position.clone().sub(controls.target);
+    const sph = new THREE.Spherical().setFromVector3(off);
+    sph.theta += dAz;
+    sph.phi = Math.min(controls.maxPolarAngle, Math.max(0.15, sph.phi + dEl));
+    camera.position.copy(controls.target).add(off.setFromSpherical(sph));
+    camera.lookAt(controls.target);
+    wake();
+  };
+  const zoom = (f: number) => {
+    camGoal = null;
+    const off = camera.position.clone().sub(controls.target);
+    const d = Math.min(controls.maxDistance, Math.max(controls.minDistance, off.length() * f));
+    camera.position.copy(controls.target).add(off.setLength(d));
+    wake();
+  };
+  const STEP = Math.PI / 24;
   canvas.addEventListener("keydown", (e) => {
-    if (e.key === " ") { e.preventDefault(); setPlay(!playing); }
-    else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && built.nudge) { e.preventDefault(); built.nudge(e.key === "ArrowRight" ? 0.1 : -0.1); wake(); }
+    const k = e.key;
+    const time = built.nudge && !e.shiftKey;
+    if (k === " ") setPlay(!playing);
+    else if ((k === "ArrowRight" || k === "ArrowLeft") && time) { built.nudge!(k === "ArrowRight" ? 0.1 : -0.1); wake(); }
+    else if (k === "ArrowRight" || k === "ArrowLeft") orbit(k === "ArrowRight" ? -STEP : STEP, 0);
+    else if (k === "ArrowUp" || k === "ArrowDown") orbit(0, k === "ArrowUp" ? -STEP : STEP);
+    else if (k === "+" || k === "=") zoom(0.85);
+    else if (k === "-" || k === "_") zoom(1 / 0.85);
+    else if (k === "0" || k === "r" || k === "R") { viewAt = 0; const vb = host.querySelector<HTMLButtonElement>('[data-a="view"]'); if (vb) vb.textContent = `${tx("iso.view")}: ${tx("p3d.vAll")}`; goView("genel"); }
+    else if ((k === "o" || k === "O") && built.explodable) btn("open").click();
+    else if (k === "f" || k === "F") setFull(wrap.dataset.full !== "true");
+    else return;
+    e.preventDefault();
   });
+
+  // Görüntü kaydet: aynı görevde çiz ve oku (preserveDrawingBuffer gerekmez).
+  const snapshot = () => {
+    renderer.render(scene, camera);
+    const a = document.createElement("a");
+    const slug = o.title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "scene";
+    a.download = `gearsgears-${slug}.png`;
+    a.href = canvas.toDataURL("image/png");
+    a.click();
+    status.textContent = tx("p3d.shotDone");
+  };
 
   // ---------- döngü ----------
   const frame = (now: number) => {

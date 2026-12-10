@@ -66,7 +66,8 @@ function shell(body: string, active: string) {
       <button type="button" class="gg-btn" data-action="lang" aria-label="${tx("nav.lang.label")}">${tx("nav.lang")}</button>
     </div>
   </header>
-  <main class="gg-main">${body}</main>`;
+  <main class="gg-main">${body}</main>
+  <footer class="gg-foot"><a href="https://github.com/kaansavukduran/gearsgears/blob/main/CHANGELOG.md">v${__APP_VERSION__}</a></footer>`;
 }
 
 function statusBadge(status: string) {

@@ -293,7 +293,7 @@
   "p3d.stopped": "Durdu",
   "p3d.tools": "Düzenek denetimleri",
   "p3d.hint": "Sürükle: döndür · tekerlek: yakınlaş · parçaya tıkla: odakla",
-  "p3d.keys": "Boşluk çalıştırır veya durdurur. Sol ve sağ ok zamanı kaydırır.",
+  "p3d.keys": "Boşluk çalıştırır veya durdurur. Sol ve sağ ok zamanı kaydırır; Shift ile döndürür. Yukarı ve aşağı ok eğer. Artı ve eksi yakınlaştırır. R görünümü sıfırlar. O içini açar. F tam ekran yapar.",
   "p3d.nogl": "Bu tarayıcı 3B çizim (WebGL) desteklemiyor. İzometrik görünüm açıldı.",
   "p3d.loading": "3B sahne yükleniyor…",
   "iso.vgl": "3B",
@@ -339,5 +339,8 @@
   "ws.glEmpty": "Önce tahtaya bir parça yerleştir.",
   "mp.ak.date": "dolunay ≈",
   "mp.ak.bc": "MÖ",
-  "mp.ak.epoch": "Dönem: Freeth 2014 (FM1 = MÖ 205, 12 Mayıs; Jülyen takvimi). Model MÖ 208, 16 Şubat tam ay tutulmasına eşlenir; MÖ 207, 17 Temmuz parçalı güneş tutulmasını kendisi öngörür."
+  "mp.ak.epoch": "Dönem: Freeth 2014 (FM1 = MÖ 205, 12 Mayıs; Jülyen takvimi). Model MÖ 208, 16 Şubat tam ay tutulmasına eşlenir; MÖ 207, 17 Temmuz parçalı güneş tutulmasını kendisi öngörür.",
+  "p3d.shot": "Görüntü",
+  "p3d.shotLabel": "Görüntüyü PNG olarak kaydet",
+  "p3d.shotDone": "Görüntü kaydedildi"
 }
