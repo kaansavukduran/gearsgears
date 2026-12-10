@@ -6,7 +6,6 @@
   "nav.workshop": "Workshop",
   "nav.lang": "TR",
   "nav.lang.label": "Türkçeye geç",
-  "nav.theme": "Theme",
   "timeline.title": "Timeline",
   "timeline.lead": "39 stations, 6 eras. Each station is one machine, its new mechanism, and how its parts were made in that period.",
   "era": "Era",
@@ -369,5 +368,7 @@
   "bk.reset": "Reset progress",
   "bk.confirm": "Delete all progress? This cannot be undone.",
   "bk.cleared": "Progress reset.",
-  "nav.skip": "Skip to content"
+  "nav.skip": "Skip to content",
+  "nav.toLight": "Switch to light theme",
+  "nav.toDark": "Switch to dark theme"
 }

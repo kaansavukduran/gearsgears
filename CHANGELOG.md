@@ -2,6 +2,15 @@
 
 Sürüm numaraları [SemVer](https://semver.org/) kuralına uyar. Version numbers follow SemVer.
 
+## 1.9.0 · 2026-12-10
+
+- Tema ilk açılışta cihazın açık/koyu ayarını izler. Düğmeyle seçilen tema kaydedilir ve cihaz ayarından önce gelir.
+  The theme follows the system setting until you pick one; your choice is saved and wins.
+- Tema düğmesinin etiketi ne yapacağını söyler ("Açık temaya geç").
+  The theme button says what it does ("Switch to light theme").
+- Tarayıcı çubuğu rengi (theme-color) sayfa rengini izler.
+  The browser bar colour follows the page.
+
 ## 1.8.0 · 2026-12-10
 
 - "İçeriğe geç" bağlantısı: Tab ile ilk odaklanan öğe, menüyü atlar.
